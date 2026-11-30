@@ -46,6 +46,19 @@
   .sign { grid-template-columns: 1fr; gap: 16px; }
   .sign img { width: 180px; margin-top: 24px; }
 }
+
+/* orijinal: turuncu kesit numaraları, büyük harf kesit adları, üç maddede büyük rakamlar */
+.mat .corner { align-items: flex-end; border-top: 1px solid var(--rule); padding-top: 8px; margin-bottom: 8px; }
+.mat .numeral { font-size: 48px; line-height: 0.85; }
+.mat .title { font-stretch: 62%; font-weight: 700; text-transform: uppercase; font-size: 28px; line-height: 30px; }
+.do { align-items: center; }
+.do .numeral { font-size: clamp(72px, 7vw, 104px); }
+.band .do .title { font-stretch: 62%; font-weight: 700; text-transform: uppercase; font-size: clamp(32px, 3.4vw, 48px); line-height: 0.95; }
+@media (max-width: 860px) {
+  .do .numeral { font-size: 72px; }
+  .mat .numeral { font-size: 40px; }
+  .mat .title { font-size: 22px; line-height: 24px; }
+}
 </style>
 </head>
 <body>
@@ -61,7 +74,7 @@
 <header>
   <div class="strip">
     <div class="wrap">
-      <span class="meta meta--on">Köfte, tavuk, çorba</span>
+      <span class="meta meta--on">Köfte — Tavuk — Çorba</span>
       <span class="meta meta--addr">[Adres]</span>
       <span class="meta meta--addr">[Telefon]</span>
       <span class="meta meta--on">Bugün açık · [00:00 – 00:00]</span>
@@ -71,15 +84,15 @@
     <div class="wrap">
       <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53"></a>
       <nav class="nav__links" aria-label="Ana menü">
-        <a href="menu.html">Menü</a>
-        <a href="kahvalti.html">Kahvaltı</a>
-        <a href="hikayemiz.html" aria-current="page">Hikâyemiz</a>
-        <a href="mekan.html">Mekân</a>
-        <a href="blog.html">Blog</a>
-        <a href="iletisim.html">İletişim</a>
+        <a href="menu.html"><span class="nav__n">01</span>Menü</a>
+        <a href="kahvalti.html"><span class="nav__n">02</span>Kahvaltı</a>
+        <a href="hikayemiz.html" aria-current="page"><span class="nav__n">03</span>Hikâyemiz</a>
+        <a href="mekan.html"><span class="nav__n">04</span>Mekân</a>
+        <a href="blog.html"><span class="nav__n">05</span>Blog</a>
+        <a href="iletisim.html"><span class="nav__n">06</span>İletişim</a>
       </nav>
       <div class="nav__end">
-        <a class="btn btn--accent btn--sm" href="iletisim.html">Rezervasyon</a>
+        <a class="btn btn--accent btn--sm nav__rez" href="iletisim.html"><span class="l">Rezervasyon</span><span class="s">Rez.</span> <svg class="i"><use href="#i-arrow"/></svg></a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
           <svg class="i"><use href="#i-menu"/></svg><span>Menü</span>
         </button>
@@ -87,12 +100,13 @@
     </div>
     <div class="nav__panel" id="nav-panel">
       <ul class="wrap">
-        <li><a href="menu.html">Menü <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="kahvalti.html">Kahvaltı <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="hikayemiz.html" aria-current="page">Hikâyemiz <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="mekan.html">Mekân <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="blog.html">Blog <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="iletisim.html">İletişim ve rezervasyon <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="./"><span><span class="nav__n">00</span>Ana sayfa</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="menu.html"><span><span class="nav__n">01</span>Menü</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="kahvalti.html"><span><span class="nav__n">02</span>Kahvaltı</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="hikayemiz.html" aria-current="page"><span><span class="nav__n">03</span>Hikâyemiz</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="mekan.html"><span><span class="nav__n">04</span>Mekân</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="blog.html"><span><span class="nav__n">05</span>Blog</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="iletisim.html"><span><span class="nav__n">06</span>İletişim</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
       </ul>
     </div>
   </div>
@@ -101,6 +115,7 @@
 <main>
 <section class="phead wrap">
     <div class="phead__meta">
+      <span class="meta">03 / Hikâyemiz</span>
       <span class="meta">Kuruluş · [Kuruluş yılı]</span>
       <span class="meta">Kurucu · [Kurucu adı]</span>
     </div>
@@ -113,7 +128,7 @@
 
   <section class="section wrap" aria-label="Fikir">
     <div class="idea">
-      <p class="head__label" style="padding-top:0">Fikir</p>
+      <p class="head__label" style="padding-top:0">01 / Fikir</p>
       <dl class="facts">
         <div><dt>Kuruluş</dt><dd>[Kuruluş yılı]</dd></div>
         <div><dt>Kurucu</dt><dd>[Kurucu adı]</dd></div>
@@ -130,7 +145,7 @@
 
   <section class="section wrap" aria-labelledby="m-h">
     <div class="head">
-      <p class="head__label">Malzemeler</p>
+      <p class="head__label">02 / Malzemeler</p>
       <div class="head__main">
         <h2 class="display display--l" id="m-h">Altı malzeme,<br>bir lokanta</h2>
         <p class="body-2 head__note">Mekânı tarif eden şeyler. Her biri renderlardan alınmış bir kesitle.</p>
@@ -138,49 +153,49 @@
     </div>
     <div class="mats">
         <figure class="mat">
+          <div class="corner"><span class="numeral" aria-hidden="true">01</span><span class="meta">Kesit 01 / 06</span></div>
           <img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Kesit: kırmızı karo duvar" width="1600" height="900" loading="lazy" style="object-position:62% 22%">
           <figcaption>
-            <span class="meta">Kesit 01 / 06</span>
             <h3 class="title">Kırmızı karo</h3>
             <p class="body-2">Mutfak duvarında, tezgâhın arkasında. Lokantanın en sıcak rengi.</p>
           </figcaption>
         </figure>
         <figure class="mat">
+          <div class="corner"><span class="numeral" aria-hidden="true">02</span><span class="meta">Kesit 02 / 06</span></div>
           <img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Kesit: ceviz lambri" width="1600" height="900" loading="lazy" style="object-position:30% 85%">
           <figcaption>
-            <span class="meta">Kesit 02 / 06</span>
             <h3 class="title">Ceviz lambri</h3>
             <p class="body-2">Salon duvarlarının alt yarısında. Elin değdiği yerler ahşap.</p>
           </figcaption>
         </figure>
         <figure class="mat">
+          <div class="corner"><span class="numeral" aria-hidden="true">03</span><span class="meta">Kesit 03 / 06</span></div>
           <img src="../assets/renders/salon-servis.jpg" alt="Kesit: opal glob lambalar" width="1600" height="900" loading="lazy" style="object-position:45% 20%">
           <figcaption>
-            <span class="meta">Kesit 03 / 06</span>
             <h3 class="title">Opal glob lamba</h3>
             <p class="body-2">Tezgâhın ve masaların üstünde, yumuşak ve eşit bir ışık.</p>
           </figcaption>
         </figure>
         <figure class="mat">
+          <div class="corner"><span class="numeral" aria-hidden="true">04</span><span class="meta">Kesit 04 / 06</span></div>
           <img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Kesit: bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:72% 62%">
           <figcaption>
-            <span class="meta">Kesit 04 / 06</span>
             <h3 class="title">Bakır kazan</h3>
             <p class="body-2">Açık mutfakta, çorbanın piştiği yerde. Salondan görünür.</p>
           </figcaption>
         </figure>
         <figure class="mat">
+          <div class="corner"><span class="numeral" aria-hidden="true">05</span><span class="meta">Kesit 05 / 06</span></div>
           <img src="../assets/renders/salon-kasa.jpg" alt="Kesit: çizgili mermer zemin" width="1600" height="900" loading="lazy" style="object-position:50% 95%">
           <figcaption>
-            <span class="meta">Kesit 05 / 06</span>
             <h3 class="title">Çizgili mermer</h3>
             <p class="body-2">Zeminde, girişten salona uzanan çizgiler.</p>
           </figcaption>
         </figure>
         <figure class="mat">
+          <div class="corner"><span class="numeral" aria-hidden="true">06</span><span class="meta">Kesit 06 / 06</span></div>
           <img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Kesit: renkli kavanoz duvarı" width="1600" height="900" loading="lazy" style="object-position:22% 55%">
           <figcaption>
-            <span class="meta">Kesit 06 / 06</span>
             <h3 class="title">Turşu kavanozu</h3>
             <p class="body-2">Renkli kavanozlardan bir duvar. Kapıdan girince ilk gördüğün.</p>
           </figcaption>
@@ -191,20 +206,20 @@
   <section class="band on-night" aria-labelledby="d-h">
     <div class="wrap">
     <div class="head">
-      <p class="head__label">Ne yapıyoruz</p>
+      <p class="head__label">03 / Ne yapıyoruz</p>
       <div class="head__main"><h2 class="display display--l" id="d-h">Üç madde</h2></div>
     </div>
     <div class="does">
-      <div class="do"><span class="meta">Sabah</span><h3 class="title">Sabah çorbası</h3><p>On çeşit çorba, kahvaltı saatinden itibaren ocakta. Kapı açıldığında ilk kâseler hazır; yanında limon, pul biber ve taze ekmek.</p></div>
-      <div class="do"><span class="meta">Izgara</span><h3 class="title">Izgarada köfte ve tavuk</h3><p>Altı klasik, beş özel gün köftesi. Kaşarlı, bademli, fıstıklı sarmalar; Tire’den Akçaabat’a şehir köfteleri. Yanında Harbiye usulü tavuk ızgara.</p></div>
-      <div class="do"><span class="meta">Sofra</span><h3 class="title">Esnaf sofrası</h3><p>Meze, turşu, ayran ve şerbetli tatlı. Lokanta sofrasının tamamı, aynı masada.</p></div>
+      <div class="do"><span class="numeral" aria-hidden="true">01</span><h3 class="title">Sabah çorbası</h3><p>On çeşit çorba, kahvaltı saatinden itibaren ocakta. Kapı açıldığında ilk kâseler hazır; yanında limon, pul biber ve taze ekmek.</p></div>
+      <div class="do"><span class="numeral" aria-hidden="true">02</span><h3 class="title">Izgarada köfte ve tavuk</h3><p>Altı klasik, beş özel gün köftesi. Kaşarlı, bademli, fıstıklı sarmalar; Tire’den Akçaabat’a şehir köfteleri. Yanında Harbiye usulü tavuk ızgara.</p></div>
+      <div class="do"><span class="numeral" aria-hidden="true">03</span><h3 class="title">Esnaf sofrası</h3><p>Meze, turşu, ayran ve şerbetli tatlı. Lokanta sofrasının tamamı, aynı masada.</p></div>
     </div>
     </div>
   </section>
 
   <section class="section wrap" aria-label="Not">
     <div class="sign">
-      <p class="head__label" style="padding-top:4px">Not</p>
+      <p class="head__label" style="padding-top:4px">04 / Not</p>
       <div>
         <blockquote>“[İmza sahibinin kendi cümlesi, işletmeden gelecek]”</blockquote>
         <img src="../assets/logo/imza.png" alt="İmza" width="687" height="108" loading="lazy">
@@ -233,42 +248,44 @@
 
 <footer class="foot on-night">
   <div class="wrap">
-    <div class="foot__top">
-      <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
-      <span class="meta">Köfte, tavuk ve çorba. Sabahları kahvaltı</span>
+    <div class="foot__cta">
+      <a class="foot__big" href="iletisim.html">Masanı ayırt <svg viewBox="0 0 120 40" aria-hidden="true"><path d="M2 20h112M96 4l18 16-18 16"/></svg></a>
+      <p class="meta">Rezervasyon formu ya da telefon: [Telefon]</p>
     </div>
     <div class="foot__grid">
-      <div>
-        <p class="foot__label">Rezervasyon</p>
-        <p class="foot__list">Formdan ya da telefonla: [Telefon]</p>
+      <div class="foot__brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı.</p>
       </div>
       <div>
-        <p class="foot__label">İletişim</p>
+        <p class="foot__label">A / İletişim</p>
         <p class="foot__list">[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
       </div>
       <div class="foot__hours">
-        <p class="foot__label">Saatler</p>
+        <p class="foot__label">B / Saatler</p>
         <div><span>Her gün</span><span class="meta">[00:00 – 00:00]</span></div>
         <div><span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div>
       </div>
       <nav aria-label="Alt menü">
-        <p class="foot__label">Dizin</p>
-        <ul class="foot__list">
-          <li><a href="./">Ana sayfa</a></li>
-          <li><a href="menu.html">Menü</a></li>
-          <li><a href="kahvalti.html">Kahvaltı</a></li>
-          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
-          <li><a href="mekan.html">Mekân</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
+        <p class="foot__label">C / Dizin</p>
+        <ul class="foot__dizin">
+            <li><a href="./"><span>00</span>Ana sayfa</a></li>
+            <li><a href="menu.html"><span>01</span>Menü</a></li>
+            <li><a href="kahvalti.html"><span>02</span>Kahvaltı</a></li>
+            <li><a href="hikayemiz.html"><span>03</span>Hikâyemiz</a></li>
+            <li><a href="mekan.html"><span>04</span>Mekân</a></li>
+            <li><a href="blog.html"><span>05</span>Blog</a></li>
+            <li><a href="iletisim.html"><span>06</span>İletişim</a></li>
         </ul>
       </nav>
     </div>
     <div class="foot__bottom">
       <span class="meta">© PIAZ [Yıl]</span>
-      <span class="meta">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="meta">Köfte — Tavuk — Çorba</span>
       <span class="meta" id="kvkk">[KVKK aydınlatma metni]</span>
     </div>
+    <p class="meta foot__note">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</p>
+    <p class="foot__word" aria-hidden="true">PIAZ</p>
   </div>
 </footer>
 

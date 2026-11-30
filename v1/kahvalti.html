@@ -19,6 +19,13 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12.5l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5.5 1-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.2 7 19l1.2-5.6L4 9.6 9.6 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2M14 18h2v2M18 18h2v2h-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16M9 3v4M15 3v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
 </svg>
@@ -60,23 +67,23 @@
 </header>
 
 <main id="icerik">
-  <section class="page-head walnut on-walnut on-dark">
+  <section class="page-head walnut on-dark">
     <div class="wrap page-head__split">
       <div class="page-head__text enter">
-        <p class="meta">Kahvaltı</p>
+        <p class="eyebrow">Kahvaltı<span class="sep"></span>Sabah</p>
         <h1 class="display">Güne çorbayla başla</h1>
-        <p class="lead" style="color:var(--on-walnut-2)">Ocak erkenden yanar; kapı açıldığında ilk kâseler hazırdır. On çeşit sabah çorbası, Balkan Kahvaltısı ve bir yudum baharatlı kemik suyu.</p>
+        <p class="lead">Ocak erkenden yanar; kapı açıldığında ilk kâseler hazırdır. On çeşit sabah çorbası, Balkan Kahvaltısı ve bir yudum baharatlı kemik suyu.</p>
         <div class="hero__actions">
-          <a class="btn btn--light" href="iletisim.html">Masanı ayırt</a>
-          <a class="btn btn--ghost-dark" href="menu.html#kahvalti">Menüde kahvaltı</a>
+          <a class="btn btn--cream" href="iletisim.html">Masanı ayırt</a>
+          <a class="btn btn--ghost-light" href="menu.html#kahvalti">Menüde kahvaltı</a>
         </div>
       </div>
       <figure class="hero__figure">
         <img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" fetchpriority="high">
-        <figcaption class="ticket" style="color:var(--text)">
-          <span class="meta">Kahvaltı saatleri</span>
+        <figcaption class="ticket">
+          <span class="ticket__label">Kahvaltı saatleri</span>
           <span class="ticket__title num">[00:00 – 00:00]</span>
-          <span class="meta">[Hafta sonu saatleri]</span>
+          <span class="ticket__note">[Hafta sonu saatleri]</span>
         </figcaption>
       </figure>
     </div>
@@ -86,14 +93,12 @@
   <section class="section" aria-labelledby="on-kase">
     <div class="wrap">
       <div class="section__head">
-        <div>
-          <p class="meta">On kâse</p>
+        <div class="stack" style="gap:16px">
+          <p class="eyebrow">On kâse</p>
           <h2 class="h2" id="on-kase">10 Çeşit Sabah Çorbası</h2>
-        </div>
-        <div class="stack" style="gap:8px">
           <p>Her günün çorbalarından yumuşak tatlara, oradan güçlü kâselere. Hangisinin hangi gün ocakta olduğunu servis ekibimizden öğrenebilirsin.</p>
-          <p class="price-tag">Kâse · 000 ₺</p>
         </div>
+        <p class="price-big"><span>Kâse</span><strong>000 ₺</strong></p>
       </div>
       <ol class="numbered">
         <li><span class="n">01</span><h3 class="h3">Lebeniye Çorbası</h3><p>Yumuşak bir tat</p></li>
@@ -115,14 +120,14 @@
     <div class="wrap split">
       <img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy">
       <div class="stack">
-        <p class="meta">Sabah masası</p>
+        <p class="eyebrow">Sabah masası</p>
         <h2 class="h2" id="balkan">Balkan Kahvaltısı</h2>
-        <p class="price-tag">000 ₺</p>
-        <p class="muted">[Tabağın içeriği ve kaç kişilik olduğu işletmeden gelecek]</p>
+        <p class="price-tag" style="font-size:24px">000 ₺</p>
+        <div class="fill-note"><strong>[İçerik işletmeden gelecek]</strong>Tabağın içeriği ve kaç kişilik olduğu burada yer alacak.</div>
         <a class="link" href="blog-yazi.html">Balkan Kahvaltısı’na yakından bakış <svg class="ic"><use href="#i-arrow"/></svg></a>
-        <div style="border-top:1px solid var(--line-strong);padding-top:24px;margin-top:12px" class="stack">
-          <p class="meta">Bir yudum</p>
-          <h3 class="h3">Baharatlı Kemik Suyu Shot</h3>
+        <div class="sign stack" style="gap:10px;margin-top:16px">
+          <p class="eyebrow">Bir yudum</p>
+          <h3 class="h3" style="font-size:26px">Baharatlı Kemik Suyu Shot</h3>
           <p class="price-tag">000 ₺</p>
           <p>Daha güçlü bir başlangıç isteyenlere. Çorbadan önce ya da kahvaltının yanında.</p>
         </div>
@@ -133,16 +138,16 @@
   <section class="section" aria-labelledby="cay">
     <div class="wrap split split--rev">
       <div class="stack">
-        <p class="meta">Sabah sıcakları</p>
+        <p class="eyebrow">Sabah sıcakları</p>
         <h2 class="h2" id="cay">Çay demlendi</h2>
         <p>Kahvaltının yanına çay, kahve ya da kış sabahları için sıcak paluze.</p>
-        <ul class="plist">
-          <li><span class="name">Çay</span><span class="price">000 ₺</span></li>
-          <li><span class="name">Türk Kahvesi</span><span class="price">000 ₺</span></li>
-          <li><span class="name">Filtre ve Makine Kahveleri</span><span class="price">000 ₺</span></li>
-          <li><span class="name">Bitki Çayı</span><span class="price">000 ₺</span></li>
-          <li><span class="name">Sıcak Paluze Çeşitleri</span><span class="price">000 ₺</span></li>
-        </ul>
+        <ul class="printed__list">
+                <li><span class="name">Çay</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Türk Kahvesi</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Filtre ve Makine Kahveleri</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Bitki Çayı</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Sıcak Paluze Çeşitleri</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+              </ul>
       </div>
       <img src="../assets/renders/salon-bar.jpg" alt="Salon ve bar tezgâhı" width="1600" height="900" loading="lazy">
     </div>
@@ -151,7 +156,8 @@
   <section class="reserve bordo on-dark" aria-labelledby="rez">
     <div class="wrap reserve__grid">
       <div>
-        <h2 class="h2" id="rez">Kahvaltıya kalabalık mı geliyorsun?</h2>
+        <p class="eyebrow">Sabah masası</p>
+        <h2 class="h2" id="rez" style="margin-top:16px">Kahvaltıya kalabalık mı geliyorsun?</h2>
         <p class="lead">Masanı önceden ayırt; iç salon ya da teras, sen seç.</p>
       </div>
       <div class="reserve__actions">
@@ -162,16 +168,17 @@
   </section>
 </main>
 
-<div class="karo karo--band" aria-hidden="true"></div>
+<div class="karo karo--sm" aria-hidden="true"></div>
 <footer class="footer on-walnut">
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
+        <p class="eyebrow">Köfte<span class="sep"></span>Tavuk<span class="sep"></span>Çorba</p>
         <p>Sabah çorbasından akşam köftesine, esnaf lokantası sıcaklığında.</p>
       </div>
       <div>
-        <h2>Ziyaret</h2>
+        <h2 class="eyebrow">Ziyaret</h2>
         <ul>
           <li>[Adres]</li>
           <li><a href="iletisim.html">[Telefon]</a></li>
@@ -180,14 +187,14 @@
         </ul>
       </div>
       <div>
-        <h2>Saatler</h2>
+        <h2 class="eyebrow">Saatler</h2>
         <dl>
           <div><dt>Her gün</dt><dd>[00:00 – 00:00]</dd></div>
           <div><dt>Kahvaltı</dt><dd>[00:00 – 00:00]</dd></div>
         </dl>
       </div>
       <nav class="footer__pages" aria-label="Sayfalar">
-        <h2>Sayfalar</h2>
+        <h2 class="eyebrow">Sayfalar</h2>
         <ul>
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>

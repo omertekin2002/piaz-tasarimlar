@@ -35,6 +35,41 @@
 @media (max-width: 860px) {
   .crowd { grid-template-columns: 1fr; gap: 16px; padding-bottom: 32px; }
 }
+
+/* orijinal: çerçeveli form kutusu ve başlık şeridi, numaralı alan etiketleri, bölmeli seçim, numaralı saat tablosu, turuncu kalabalık sofra */
+.formbox { border: 1px solid var(--rule); background: var(--paper-raised); padding: 0 24px 24px; }
+.formbox__top { margin: 0 -24px 24px; padding: 12px 24px; border-bottom: 1px solid var(--rule); }
+.field label, .field legend { font-family: var(--mono); font-size: 12px; line-height: 16px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+.fno { color: var(--ink-3); }
+.input { background: #fff; }
+.radios { gap: 0; }
+.radio { border-radius: 0; }
+.radio + .radio { border-left: 0; }
+.radio:has(input:checked) { background: var(--ink); color: var(--paper); box-shadow: none; }
+.radio:has(input:checked) input { accent-color: var(--paper); }
+.side__h { display: flex; justify-content: space-between; align-items: baseline; }
+.side__h .head__label { margin-bottom: 16px; }
+.side .facts div { grid-template-columns: 1fr auto; }
+.side .facts dd { text-align: right; }
+.hours .hd { display: inline-flex; align-items: baseline; gap: 12px; }
+.hours .hd .meta { color: var(--ink-3); width: 20px; }
+.hours .sq { width: 10px; height: 10px; background: var(--signal); align-self: center; margin-right: 10px; }
+.crowd.signal { grid-template-columns: 1.6fr 1fr; padding: 40px; border: 0; align-items: end; }
+.crowd.signal h2 { font-size: clamp(56px, 8vw, 120px); line-height: 0.86; color: #000; margin-top: 16px; }
+.crowd.signal .crowd__side { border-left: 1px solid rgba(0,0,0,.4); padding: 0 0 0 24px; gap: 16px; }
+.crowd.signal .crowd__side p { font-size: 17px; line-height: 26px; font-weight: 500; }
+.crowd.signal .facts { border-top-color: #000; }
+.crowd.signal .facts div { border-bottom-color: rgba(0,0,0,.3); grid-template-columns: 1fr auto; }
+.crowd.signal .facts dt { color: #000; }
+.crowd.signal .btn--accent { background: #000; border-color: #000; color: var(--paper); }
+@media (max-width: 860px) {
+  .formbox { padding: 0 16px 20px; }
+  .formbox__top { margin: 0 -16px 20px; padding: 12px 16px; }
+  .crowd.signal { grid-template-columns: 1fr; padding: 24px; }
+  .crowd.signal h2 { font-size: 52px; }
+  .crowd.signal .crowd__side { border-left: 0; padding-left: 0; }
+}
+.foot__word { display: none !important; }
 </style>
 </head>
 <body>
@@ -50,7 +85,7 @@
 <header>
   <div class="strip">
     <div class="wrap">
-      <span class="meta meta--on">Köfte, tavuk, çorba</span>
+      <span class="meta meta--on">Köfte — Tavuk — Çorba</span>
       <span class="meta meta--addr">[Adres]</span>
       <span class="meta meta--addr">[Telefon]</span>
       <span class="meta meta--on">Bugün açık · [00:00 – 00:00]</span>
@@ -60,15 +95,15 @@
     <div class="wrap">
       <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53"></a>
       <nav class="nav__links" aria-label="Ana menü">
-        <a href="menu.html">Menü</a>
-        <a href="kahvalti.html">Kahvaltı</a>
-        <a href="hikayemiz.html">Hikâyemiz</a>
-        <a href="mekan.html">Mekân</a>
-        <a href="blog.html">Blog</a>
-        <a href="iletisim.html" aria-current="page">İletişim</a>
+        <a href="menu.html"><span class="nav__n">01</span>Menü</a>
+        <a href="kahvalti.html"><span class="nav__n">02</span>Kahvaltı</a>
+        <a href="hikayemiz.html"><span class="nav__n">03</span>Hikâyemiz</a>
+        <a href="mekan.html"><span class="nav__n">04</span>Mekân</a>
+        <a href="blog.html"><span class="nav__n">05</span>Blog</a>
+        <a href="iletisim.html" aria-current="page"><span class="nav__n">06</span>İletişim</a>
       </nav>
       <div class="nav__end">
-        <a class="btn btn--accent btn--sm" href="iletisim.html">Rezervasyon</a>
+        <a class="btn btn--accent btn--sm nav__rez" href="iletisim.html"><span class="l">Rezervasyon</span><span class="s">Rez.</span> <svg class="i"><use href="#i-arrow"/></svg></a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
           <svg class="i"><use href="#i-menu"/></svg><span>Menü</span>
         </button>
@@ -76,12 +111,13 @@
     </div>
     <div class="nav__panel" id="nav-panel">
       <ul class="wrap">
-        <li><a href="menu.html">Menü <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="kahvalti.html">Kahvaltı <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="hikayemiz.html">Hikâyemiz <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="mekan.html">Mekân <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="blog.html">Blog <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="iletisim.html" aria-current="page">İletişim ve rezervasyon <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="./"><span><span class="nav__n">00</span>Ana sayfa</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="menu.html"><span><span class="nav__n">01</span>Menü</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="kahvalti.html"><span><span class="nav__n">02</span>Kahvaltı</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="hikayemiz.html"><span><span class="nav__n">03</span>Hikâyemiz</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="mekan.html"><span><span class="nav__n">04</span>Mekân</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="blog.html"><span><span class="nav__n">05</span>Blog</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="iletisim.html" aria-current="page"><span><span class="nav__n">06</span>İletişim</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
       </ul>
     </div>
   </div>
@@ -90,10 +126,11 @@
 <main>
 <section class="phead wrap">
     <div class="phead__meta">
-      <span class="meta">Rezervasyon talebi · iç salon, teras</span>
+      <span class="meta">06 / İletişim</span>
+      <span class="meta">Rezervasyon talebi · iç salon / teras</span>
       <span class="meta">Telefon · [Telefon]</span>
     </div>
-    <h1 class="display display--xl enter">Masanı ayırt<span class="dot" aria-hidden="true">.</span></h1>
+    <h1 class="display display--xl enter">Masanı<br>ayırt<span class="dot" aria-hidden="true">.</span></h1>
     <div class="phead__row">
       <p class="head__label">Nasıl işler</p>
       <p class="lead enter enter--2">Formu doldur, talebin bize ulaşsın. Seni arayıp onaylayalım. Acelen varsa doğrudan ara.</p>
@@ -103,37 +140,37 @@
   <section class="section wrap" style="margin-top:80px">
     <div class="contact">
       <div class="formbox">
-        <div class="formbox__top"><h2 class="head__label" style="padding-top:0">Rezervasyon talebi</h2><span class="meta">* zorunlu alan</span></div>
+        <div class="formbox__top"><h2 class="head__label" style="padding-top:0">Form 01 / Rezervasyon talebi</h2><span class="meta">* Zorunlu</span></div>
         <form id="form" class="form" novalidate aria-label="Rezervasyon formu">
           <div class="field">
-            <label for="r-ad">Ad soyad <span class="req">*</span></label>
+            <label for="r-ad"><span class="fno">01 —</span> Ad soyad <span class="req">*</span></label>
             <input class="input" id="r-ad" name="ad" type="text" autocomplete="name" placeholder="Adın ve soyadın" required>
           </div>
           <div class="field">
-            <label for="r-tel">Telefon <span class="req">*</span></label>
+            <label for="r-tel"><span class="fno">02 —</span> Telefon <span class="req">*</span></label>
             <input class="input" id="r-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" required>
           </div>
           <div class="field">
-            <label for="r-tarih">Tarih <span class="req">*</span></label>
+            <label for="r-tarih"><span class="fno">03 —</span> Tarih <span class="req">*</span></label>
             <input class="input" id="r-tarih" name="tarih" type="date" required>
           </div>
           <div class="field">
-            <label for="r-saat">Saat <span class="req">*</span></label>
+            <label for="r-saat"><span class="fno">04 —</span> Saat <span class="req">*</span></label>
             <input class="input" id="r-saat" name="saat" type="time" required>
           </div>
           <div class="field">
-            <label for="r-kisi">Kişi sayısı <span class="req">*</span></label>
+            <label for="r-kisi"><span class="fno">05 —</span> Kişi sayısı <span class="req">*</span></label>
             <select class="input" id="r-kisi" name="kisi" required><option value="">Seç</option><option value="1">1 kişi</option><option value="2">2 kişi</option><option value="3">3 kişi</option><option value="4">4 kişi</option><option value="5">5 kişi</option><option value="6">6 kişi</option><option value="7">7 kişi</option><option value="8">8 kişi</option><option value="9">9 kişi</option><option value="10">10 kişi</option><option value="10+">10+ kişi</option></select>
           </div>
           <fieldset class="field">
-            <legend>Alan <span class="req">*</span></legend>
+            <legend><span class="fno">06 —</span> Alan <span class="req">*</span></legend>
             <div class="radios" style="margin-top:8px">
               <label class="radio" for="r-alan-ic"><input id="r-alan-ic" type="radio" name="alan" value="ic" checked> İç salon</label>
               <label class="radio" for="r-alan-teras"><input id="r-alan-teras" type="radio" name="alan" value="teras"> Teras</label>
             </div>
           </fieldset>
           <div class="field form__full">
-            <label for="r-not">Not</label>
+            <label for="r-not"><span class="fno">07 —</span> Not</label>
             <textarea class="input" id="r-not" name="not" rows="4" placeholder="Doğum günü, bebek sandalyesi, toplu yemek…"></textarea>
           </div>
           <div class="form__full">
@@ -153,7 +190,7 @@
 
       <aside class="side">
         <div class="side__block">
-          <h2 class="head__label">İletişim</h2>
+          <h2 class="head__label">A / İletişim</h2>
           <dl class="facts">
             <div><dt>Adres</dt><dd>[Adres]</dd></div>
             <div><dt>Telefon</dt><dd>[Telefon]</dd></div>
@@ -162,8 +199,8 @@
           </dl>
         </div>
         <div class="side__block">
-          <h2 class="head__label">Çalışma saatleri</h2>
-          <div class="hours"><div><span>Pazartesi</span><span class="meta">[00:00 – 00:00]</span></div><div><span>Salı</span><span class="meta">[00:00 – 00:00]</span></div><div><span>Çarşamba</span><span class="meta">[00:00 – 00:00]</span></div><div><span>Perşembe</span><span class="meta">[00:00 – 00:00]</span></div><div><span>Cuma</span><span class="meta">[00:00 – 00:00]</span></div><div><span>Cumartesi</span><span class="meta">[00:00 – 00:00]</span></div><div><span>Pazar</span><span class="meta">[00:00 – 00:00]</span></div><div class="hours__bf"><span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div></div>
+          <div class="side__h"><h2 class="head__label">B / Çalışma saatleri</h2><span class="meta">Tablo 02</span></div>
+          <div class="hours"><div><span class="hd"><span class="meta">01</span>Pazartesi</span><span class="meta">[00:00 – 00:00]</span></div><div><span class="hd"><span class="meta">02</span>Salı</span><span class="meta">[00:00 – 00:00]</span></div><div><span class="hd"><span class="meta">03</span>Çarşamba</span><span class="meta">[00:00 – 00:00]</span></div><div><span class="hd"><span class="meta">04</span>Perşembe</span><span class="meta">[00:00 – 00:00]</span></div><div><span class="hd"><span class="meta">05</span>Cuma</span><span class="meta">[00:00 – 00:00]</span></div><div><span class="hd"><span class="meta">06</span>Cumartesi</span><span class="meta">[00:00 – 00:00]</span></div><div><span class="hd"><span class="meta">07</span>Pazar</span><span class="meta">[00:00 – 00:00]</span></div><div class="hours__bf"><span class="hd"><span class="sq" aria-hidden="true"></span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div></div>
         </div>
         <figure class="fig">
           <div class="slot" role="img" aria-label="Harita alanı, işletmeden gelecek"></div>
@@ -173,64 +210,64 @@
     </div>
   </section>
 
-  <section class="band on-night" aria-labelledby="k-h">
-    <div class="wrap">
-    <div class="crowd">
-      <p class="head__label">Toplu yemek ve özel gün</p>
+  <section class="section wrap" aria-labelledby="k-h">
+    <div class="crowd signal">
       <div>
-        <h2 class="display display--l" id="k-h">Kalabalık sofra</h2>
-        <p class="body-2">Doğum günü, iş yemeği, aile sofrası. Tarihi ve kişi sayısını yaz; menüyü birlikte kuralım.</p>
+        <p class="head__label">C / Toplu yemek ve özel gün</p>
+        <h2 class="display" id="k-h">Kalabalık<br>sofra</h2>
       </div>
       <div class="crowd__side">
+        <p>Doğum günü, iş yemeği, aile sofrası. Tarihi ve kişi sayısını yaz; menüyü birlikte kuralım.</p>
         <dl class="facts">
           <div><dt>Telefon</dt><dd>[Telefon]</dd></div>
           <div><dt>E-posta</dt><dd>[E-posta]</dd></div>
         </dl>
-        <div><a class="btn btn--line" href="mekan.html">Kapasite ve kat planı <svg class="i"><use href="#i-arrow"/></svg></a></div>
+        <a class="btn btn--accent" href="mekan.html">Kapasite ve kat planı <svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
-    </div>
     </div>
   </section>
 </main>
 
 <footer class="foot on-night">
   <div class="wrap">
-    <div class="foot__top">
-      <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
-      <span class="meta">Köfte, tavuk ve çorba. Sabahları kahvaltı</span>
+    <div class="foot__cta">
+      <a class="foot__big" href="./">PIAZ <svg viewBox="0 0 120 40" aria-hidden="true"><path d="M2 20h112M96 4l18 16-18 16"/></svg></a>
+      <p class="meta">Köfte, tavuk ve çorba. Sabahları kahvaltı</p>
     </div>
     <div class="foot__grid">
-      <div>
-        <p class="foot__label">Rezervasyon</p>
-        <p class="foot__list">Formdan ya da telefonla: [Telefon]</p>
+      <div class="foot__brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı.</p>
       </div>
       <div>
-        <p class="foot__label">İletişim</p>
+        <p class="foot__label">A / İletişim</p>
         <p class="foot__list">[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
       </div>
       <div class="foot__hours">
-        <p class="foot__label">Saatler</p>
+        <p class="foot__label">B / Saatler</p>
         <div><span>Her gün</span><span class="meta">[00:00 – 00:00]</span></div>
         <div><span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div>
       </div>
       <nav aria-label="Alt menü">
-        <p class="foot__label">Dizin</p>
-        <ul class="foot__list">
-          <li><a href="./">Ana sayfa</a></li>
-          <li><a href="menu.html">Menü</a></li>
-          <li><a href="kahvalti.html">Kahvaltı</a></li>
-          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
-          <li><a href="mekan.html">Mekân</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
+        <p class="foot__label">C / Dizin</p>
+        <ul class="foot__dizin">
+            <li><a href="./"><span>00</span>Ana sayfa</a></li>
+            <li><a href="menu.html"><span>01</span>Menü</a></li>
+            <li><a href="kahvalti.html"><span>02</span>Kahvaltı</a></li>
+            <li><a href="hikayemiz.html"><span>03</span>Hikâyemiz</a></li>
+            <li><a href="mekan.html"><span>04</span>Mekân</a></li>
+            <li><a href="blog.html"><span>05</span>Blog</a></li>
+            <li><a href="iletisim.html"><span>06</span>İletişim</a></li>
         </ul>
       </nav>
     </div>
     <div class="foot__bottom">
       <span class="meta">© PIAZ [Yıl]</span>
-      <span class="meta">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="meta">Köfte — Tavuk — Çorba</span>
       <span class="meta" id="kvkk">[KVKK aydınlatma metni]</span>
     </div>
+    <p class="meta foot__note">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</p>
+    <p class="foot__word" aria-hidden="true">PIAZ</p>
   </div>
 </footer>
 

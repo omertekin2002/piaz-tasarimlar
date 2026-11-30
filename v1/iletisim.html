@@ -19,6 +19,13 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12.5l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5.5 1-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.2 7 19l1.2-5.6L4 9.6 9.6 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2M14 18h2v2M18 18h2v2h-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16M9 3v4M15 3v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
 </svg>
@@ -62,14 +69,16 @@
 <main id="icerik">
   <section class="page-head bordo on-dark" style="padding-bottom:72px">
     <div class="wrap">
-      <div class="page-head__text enter" style="max-width:52rem">
-        <p class="meta">İletişim</p>
-        <h1 class="display">Masanı ayırt</h1>
+      <div class="page-head__split" style="align-items:end">
+        <div class="page-head__text enter">
+          <p class="eyebrow">İletişim<span class="sep"></span>Rezervasyon</p>
+          <h1 class="display">Masanı ayırt</h1>
+        </div>
         <p class="lead">Formu doldur, talebin bize ulaşsın. Seni arayıp onaylayacağız. Acelen varsa doğrudan ara: <a href="tel:+90" class="num">[Telefon]</a></p>
       </div>
     </div>
   </section>
-  <div class="karo karo--band" aria-hidden="true"></div>
+  <div class="karo karo--sm" aria-hidden="true"></div>
 
   <section class="section" style="padding-top:64px">
     <div class="wrap contact-grid">
@@ -77,11 +86,11 @@
         <h2 id="talep">Rezervasyon talebi</h2>
         <p class="meta" style="margin-top:6px">Yıldızlı alanlar zorunlu</p>
         <form class="form" id="rez-form" novalidate>
-          <div class="field field--full">
+          <div class="field">
             <label for="f-ad">Ad Soyad <span class="req">*</span></label>
             <input class="input" id="f-ad" name="ad" type="text" autocomplete="name" placeholder="Adın ve soyadın" required>
           </div>
-          <div class="field field--full">
+          <div class="field">
             <label for="f-tel">Telefon <span class="req">*</span></label>
             <input class="input num" id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" required>
           </div>
@@ -131,7 +140,7 @@
       </section>
 
       <div class="side">
-        <section class="box" aria-labelledby="iletisim-h">
+        <section class="box contact-card on-dark" aria-labelledby="iletisim-h">
           <h2 id="iletisim-h">İletişim</h2>
           <dl class="dl">
             <div><dt>Adres</dt><dd>[Adres]</dd></div>
@@ -158,47 +167,41 @@
   </section>
 
   <section class="section section--cream" aria-labelledby="yol">
-    <div class="wrap split">
-      <div class="map-slot" aria-hidden="true"></div>
-      <div class="stack">
-        <h2 class="h2" id="yol">Yol tarifi</h2>
-        <p>[Adres]</p>
-        <p class="muted">[Ulaşım notu: en yakın durak, otopark bilgisi]</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section bordo on-dark" aria-labelledby="toplu">
     <div class="wrap">
-      <div class="frame frame--plain">
-        <div class="stack">
-          <p class="meta">Toplu yemek ve özel gün</p>
-          <h2 class="h2" id="toplu">Kalabalık bir sofra mı?</h2>
-          <p>Doğum günü, iş yemeği ya da aile buluşması. Kişi sayısını ve tarihi yaz, masa düzenini ve menüyü birlikte planlayalım.</p>
+      <h2 class="h2" id="yol" style="margin-bottom:32px">Yol tarifi</h2>
+      <div class="contact-grid" style="align-items:start">
+        <div class="stack" style="gap:12px">
+          <div class="map-slot" aria-hidden="true"></div>
+          <p>[Adres]</p>
+          <p class="muted">[Ulaşım notu: en yakın durak, otopark bilgisi]</p>
         </div>
-        <div class="stack">
+        <aside class="sign stack" style="gap:16px" aria-labelledby="toplu">
+          <p class="eyebrow">Toplu yemek ve özel gün</p>
+          <h2 class="h2" id="toplu" style="font-size:44px">Kalabalık bir sofra mı?</h2>
+          <p>Doğum günü, iş yemeği ya da aile buluşması. Kişi sayısını ve tarihi yaz, masa düzenini ve menüyü birlikte planlayalım.</p>
           <dl class="dl">
             <div><dt>Telefon</dt><dd><a href="tel:+90">[Telefon]</a></dd></div>
             <div><dt>E-posta</dt><dd>[E-posta]</dd></div>
             <div><dt>Kapasite</dt><dd>[Kapasite: 00 kişi]</dd></div>
           </dl>
-          <a class="link" href="mekan.html">Mekânı gör <svg class="ic"><use href="#i-arrow"/></svg></a>
-        </div>
+          <a class="btn btn--ghost btn--sm" href="mekan.html" style="justify-self:start">Mekânı gör</a>
+        </aside>
       </div>
     </div>
   </section>
 </main>
 
-<div class="karo karo--band" aria-hidden="true"></div>
+<div class="karo karo--sm" aria-hidden="true"></div>
 <footer class="footer on-walnut">
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
+        <p class="eyebrow">Köfte<span class="sep"></span>Tavuk<span class="sep"></span>Çorba</p>
         <p>Sabah çorbasından akşam köftesine, esnaf lokantası sıcaklığında.</p>
       </div>
       <div>
-        <h2>Ziyaret</h2>
+        <h2 class="eyebrow">Ziyaret</h2>
         <ul>
           <li>[Adres]</li>
           <li><a href="iletisim.html">[Telefon]</a></li>
@@ -207,14 +210,14 @@
         </ul>
       </div>
       <div>
-        <h2>Saatler</h2>
+        <h2 class="eyebrow">Saatler</h2>
         <dl>
           <div><dt>Her gün</dt><dd>[00:00 – 00:00]</dd></div>
           <div><dt>Kahvaltı</dt><dd>[00:00 – 00:00]</dd></div>
         </dl>
       </div>
       <nav class="footer__pages" aria-label="Sayfalar">
-        <h2>Sayfalar</h2>
+        <h2 class="eyebrow">Sayfalar</h2>
         <ul>
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>

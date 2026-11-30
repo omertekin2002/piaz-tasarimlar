@@ -363,3 +363,82 @@ h3,h4{font-weight:600}
   .page-title{font-size:48px}
   .actions .btn{flex:1}
 }
+
+/* ============ Özgün öğeler (orijinal tasarımdan geri gelenler) ============ */
+:root{--tint:#eef3e4}
+
+/* Navigasyon: orijinaldeki gibi tek kutuda bağlantılar */
+.nav-links{background:var(--raised);padding:var(--s1);border-radius:16px}
+.nav-links a{height:40px;border-radius:12px}
+.nav-links a:hover{background:var(--card)}
+.nav-links a[aria-current="page"]{background:var(--green);color:var(--on-green)}
+
+/* Kavanoz kapağı, yandan: kategori başlıklarının üstündeki sekme */
+.lidtab{display:block;width:56px;height:16px;border-radius:6px 6px 4px 4px;background:var(--green);box-shadow:inset 0 -3px 0 rgba(0,0,0,.12)}
+.lidtab.m{background:var(--lid)}
+.lidtab.l{background:var(--leaf)}
+.band-green .lidtab{background:var(--lid)}
+
+/* Etiket: gerçek kategori adları için, kontrol yarıçapında */
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:8px;background:var(--leaf);color:var(--green);font:500 13px/1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color var(--t-fast) var(--ease)}
+a.chip:hover{background:#bfd99f}
+.chip-white{background:var(--card);border:1px solid var(--line)}
+.chip .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+
+/* İkon dairesi */
+.icirc{display:inline-grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:var(--leaf);color:var(--green)}
+.icirc .ico{width:24px;height:24px}
+.icirc.g{background:var(--green);color:var(--on-green)}
+.icirc.m{background:var(--lid);color:var(--green)}
+.icirc.w{background:var(--card);color:var(--green)}
+
+/* Kemerdeki kapak: gerçek bir sayıyı etiketler ve ona bağlanır */
+.arch-wrap{position:relative}
+.lid-on{position:absolute;z-index:2;text-decoration:none;flex-direction:column;display:flex;align-items:center;justify-content:center;gap:2px;text-align:center;transition:background-color var(--t-fast) var(--ease)}
+a.lid-on:hover{background:var(--lid-hover)}
+.lid-on b{line-height:.9}
+.lid-on .lb{font:500 13px/16px var(--sans);color:var(--green);max-width:76%}
+.lid-on.leaf{background:var(--leaf);box-shadow:inset 0 0 0 8px var(--leaf),inset 0 0 0 10px rgba(31,74,44,.18)}
+a.lid-on.leaf:hover{background:#bfd99f}
+
+/* Hardal panel */
+.panel-mustard{background:var(--lid)}
+.panel-mustard .body,.panel-mustard .lead{color:var(--ink)}
+.panel-mustard .btn-primary{background:var(--green);color:var(--on-green)}
+.panel-mustard .btn-primary:hover{background:var(--green-deep)}
+.panel-mustard .btn-secondary{border-color:rgba(31,74,44,.45)}
+.panel-mustard .btn-secondary:hover{background:rgba(31,74,44,.08)}
+.panel-mustard :focus-visible{outline-color:var(--green)}
+
+/* Yuvarlak omuzlu alanlar */
+.band-round{border-radius:48px 48px 0 0}
+.panel-tint{background:var(--tint)}
+
+/* Altbilgi: yuvarlak omuz, büyük çağrı */
+.footer{border-radius:48px 48px 0 0}
+.f-cta{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s8);padding-bottom:var(--s12);margin-bottom:var(--s12);border-bottom:1px solid var(--on-green-line)}
+.f-cta img{height:56px;width:auto}
+.f-big{margin-top:var(--s6);font:700 clamp(56px,7vw,104px)/.92 var(--display);letter-spacing:-.045em;color:var(--on-green)}
+.f-cta .actions{margin-top:0}
+.footer .btn-secondary{color:var(--on-green);border-color:rgba(255,253,248,.4)}
+.footer .btn-secondary:hover{background:rgba(255,253,248,.08);border-color:var(--on-green);text-decoration:none}
+.f-top{grid-template-columns:repeat(4,1fr)}
+.f-tag{color:var(--on-green-2);max-width:16rem}
+
+/* Sayfalama: önceki / sonraki */
+.pager .prev{color:var(--ink-3)}
+.pager .next{background:var(--lid);color:var(--green)}
+.pager .next:hover{background:var(--lid-hover);color:var(--green)}
+
+@media (max-width:960px){
+  .nav-in{gap:var(--s2)}
+  .nav-cta{display:inline-flex;margin-left:auto}
+  .menu-btn{background:var(--green);color:var(--on-green);border-color:var(--green)}
+  .footer{border-radius:32px 32px 0 0}
+  .band-round{border-radius:32px 32px 0 0}
+  .f-cta{flex-direction:column;align-items:flex-start}
+  .f-big{font-size:52px}
+  .f-top{grid-template-columns:1fr 1fr}
+  .lid-on .lb{font-size:11px;line-height:13px}
+}
+@media (max-width:520px){.f-cta .actions{width:100%}.f-cta .actions .btn{flex:1}}

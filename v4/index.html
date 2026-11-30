@@ -26,7 +26,7 @@
       <a href="iletisim.html">İletişim</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <a class="rez" href="iletisim.html"><span class="rez-label">Rezervasyon</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
         <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -44,6 +44,7 @@
     </ul>
     <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
   </nav>
+  <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
 </header>
 
 <main>
@@ -64,6 +65,10 @@
         <defs><clipPath id="plate"><circle cx="310" cy="560" r="260"/></clipPath></defs>
         <rect width="720" height="880" fill="#2340b5"/>
         <rect y="640" width="720" height="240" fill="#f7f5f0"/>
+        <!-- the three-shape cluster from the original, one shape per dish -->
+        <circle cx="76" cy="76" r="20" fill="#d2381f"/>
+        <path d="M108 96V56a40 40 0 0 1 40 40Z" fill="#f6c343"/>
+        <path d="M164 72h40a20 20 0 0 1-40 0Z" fill="#f7f5f0"/>
         <!-- tavuk: quarter circle -->
         <path d="M720 0H452a268 268 0 0 0 268 268Z" fill="#f6c343"/>
         <!-- the plate, seen from above -->
@@ -88,21 +93,21 @@
     <div class="pillar-blocks">
       <article class="pblock band-kofte">
         <svg class="shape" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#f7f5f0"/></svg>
-        <p class="kind">Daire</p>
+        <p class="kind">01 · Daire</p>
         <h3>Köfte</h3>
         <p>11 çeşit: altı klasik köfte ve beş özel gün köftesi. Kaşarlı, bademli, fıstıklı sarmalar da burada.</p>
         <a class="link" href="menu.html#kofteler">Köftelere bak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
       <article class="pblock band-tavuk">
         <svg class="shape" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#121212"/></svg>
-        <p class="kind">Çeyrek daire</p>
+        <p class="kind">02 · Çeyrek daire</p>
         <h3>Tavuk</h3>
         <p>Harbiye Tavuk Izgara ve Izgara Tavuk Kanat. Çorbada da var: tavuk suyu ve tavuklu tarhana.</p>
         <a class="link" href="menu.html#ana-yemek">Ana yemeklere bak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
       <article class="pblock band-corba">
         <svg class="shape" viewBox="0 0 200 200" aria-hidden="true"><rect y="44" width="200" height="12" fill="#121212"/><path d="M4 56h192a96 96 0 0 1-192 0Z" fill="#f7f5f0"/></svg>
-        <p class="kind">Yarım daire</p>
+        <p class="kind">03 · Yarım daire</p>
         <h3>Çorba</h3>
         <p>10 çeşit çorba: süzme mercimekten beyrana, lebeniyeden kelle paçaya. Sabahları kahvaltı saatlerinde de ocakta.</p>
         <a class="link" href="menu.html#corbalar">Çorbalara bak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -110,26 +115,29 @@
     </div>
   </section>
 
-  <!-- Morning: çorba territory, a cobalt band -->
-  <section class="band band-corba" style="margin-top:var(--section-y)" aria-labelledby="sabah-baslik">
+  <!-- Morning: yellow band, the jar wall sitting in a cobalt bowl (çorba) -->
+  <section class="band band-tavuk" style="margin-top:var(--section-y)" aria-labelledby="sabah-baslik">
     <div class="wrap split">
       <div class="split-text">
         <h2 class="h2" id="sabah-baslik">Sabahları çorba ve kahvaltı</h2>
         <p class="body-2">Kapı açıldığında ilk kâseler hazır. On çeşit sabah çorbası, uzun bir sabah için Balkan Kahvaltısı, güçlü bir başlangıç için Baharatlı Kemik Suyu Shot.</p>
         <ul class="price-list">
-          <li><span class="name">10 Çeşit Sabah Çorbası</span><span class="price">000 ₺</span></li>
-          <li><span class="name">Balkan Kahvaltısı</span><span class="price">000 ₺</span></li>
-          <li><span class="name">Baharatlı Kemik Suyu Shot</span><span class="price">000 ₺</span></li>
+          <li><span class="name with-shape"><svg class="shape-b" viewBox="0 0 24 24" aria-hidden="true"><rect y="5" width="24" height="3" fill="#121212"/><path d="M1 8h22a11 11 0 0 1-22 0Z" fill="#2340b5"/></svg>10 Çeşit Sabah Çorbası</span><span class="price">000 ₺</span></li>
+          <li><span class="name with-shape"><svg class="shape-b" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#121212"/></svg>Balkan Kahvaltısı</span><span class="price">000 ₺</span></li>
+          <li><span class="name with-shape"><svg class="shape-b" viewBox="0 0 24 24" aria-hidden="true"><rect y="5" width="24" height="3" fill="#121212"/><path d="M1 8h22a11 11 0 0 1-22 0Z" fill="#2340b5"/></svg>Baharatlı Kemik Suyu Shot</span><span class="price">000 ₺</span></li>
         </ul>
-        <p class="hours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Kahvaltı saatleri [00:00 – 00:00]</p>
-        <div class="btn-row"><a class="btn btn-paper" href="kahvalti.html">Kahvaltıya bak</a></div>
+        <div class="btn-row" style="align-items:center;gap:20px">
+          <a class="btn btn-primary" href="kahvalti.html">Kahvaltıya bak</a>
+          <p class="hours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Kahvaltı saatleri [00:00 – 00:00]</p>
+        </div>
       </div>
       <figure class="bowl-art" style="margin:0">
-        <svg viewBox="0 0 600 320" role="img" aria-labelledby="bowl-t">
-          <title id="bowl-t">Renkli kavanozlarla kaplı ÇORBA duvarı ve giriş kapısı, bir kâse biçiminde</title>
-          <defs><clipPath id="bowl"><path d="M12 16h576a288 288 0 0 1-576 0Z"/></clipPath></defs>
-          <image href="../assets/renders/corba-kavanoz-duvari.jpg" x="12" y="16" width="576" height="304" preserveAspectRatio="xMidYMin slice" clip-path="url(#bowl)"/>
-          <rect width="600" height="16" fill="#121212"/>
+        <svg viewBox="0 0 600 620" role="img" aria-labelledby="bowl-t">
+          <title id="bowl-t">Renkli kavanozlarla kaplı ÇORBA duvarı ve giriş kapısı, bir kâsenin içinde</title>
+          <defs><clipPath id="sun"><circle cx="300" cy="250" r="200"/></clipPath></defs>
+          <image href="../assets/renders/corba-kavanoz-duvari.jpg" x="40" y="50" width="520" height="400" preserveAspectRatio="xMidYMid slice" clip-path="url(#sun)"/>
+          <rect x="0" y="310" width="600" height="16" fill="#121212"/>
+          <path d="M8 326h584a292 292 0 0 1-584 0Z" fill="#2340b5"/>
         </svg>
       </figure>
     </div>
@@ -166,70 +174,75 @@
         <h2 class="h2" id="mekan-baslik">Kırmızı karo, ceviz, opal lamba</h2>
         <a class="link" href="mekan.html">Mekânı gez <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <div class="gallery">
-        <figure><img src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı ve opal glob lambalar" width="1600" height="900" loading="lazy"><figcaption>Servis tezgâhı</figcaption></figure>
-        <figure><img src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras, önden" width="1600" height="900" loading="lazy"><figcaption>Teras</figcaption></figure>
-        <figure><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"><figcaption>Pencere önü</figcaption></figure>
-        <figure><img src="../assets/renders/salon-bar.jpg" alt="Salondaki bar tezgâhı" width="1600" height="900" loading="lazy"><figcaption>Bar</figcaption></figure>
+      <div class="shape-row">
+        <figure><img class="crop-circle" src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı ve opal glob lambalar" width="1600" height="900" loading="lazy"><figcaption>Servis tezgâhı</figcaption></figure>
+        <figure><img class="crop-q-tl" src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras, önden" width="1600" height="900" loading="lazy"><figcaption>Teras</figcaption></figure>
+        <figure><img class="crop-arch" src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"><figcaption>Pencere önü</figcaption></figure>
+        <figure><img class="crop-q-tr" src="../assets/renders/salon-bar.jpg" alt="Salondaki bar tezgâhı" width="1600" height="900" loading="lazy"><figcaption>Bar</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <!-- Blog -->
-  <section class="section" aria-labelledby="blog-baslik">
+  <!-- Blog: arch-cropped cards on a second paper -->
+  <section class="band paper-2" aria-labelledby="blog-baslik">
     <div class="wrap">
       <div class="sec-head with-link">
         <h2 class="h2" id="blog-baslik">Blogdan son yazılar</h2>
         <a class="link" href="blog.html">Tüm yazılar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <div class="posts">
-        <a class="post post-lg" href="blog-yazi.html">
-          <img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="" width="1600" height="900" loading="lazy">
-          <span class="cat-line"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
+      <div class="arch-cards">
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-corba"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
           <h3 class="h3">Güne çorbayla başlamak</h3>
-          <p>Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
+          <p class="ex">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
           <span class="meta">[Tarih] · 4 dk okuma</span>
         </a>
-        <div class="post-list">
-          <a class="post post-sm" href="blog-yazi.html">
-            <img src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy">
-            <div>
-              <span class="cat-line"><span class="mk mk-kofte" aria-hidden="true"></span>Köfte Haritası</span>
-              <h3 class="h3">Tire, Akçaabat, Manisa: Özel gün köftelerinin izinde</h3>
-              <p class="meta">[Tarih] · 5 dk okuma</p>
-            </div>
-          </a>
-          <a class="post post-sm" href="blog-yazi.html">
-            <img src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy">
-            <div>
-              <span class="cat-line">Kahvaltı</span>
-              <h3 class="h3">Balkan Kahvaltısı’na yakından bakış</h3>
-              <p class="meta">[Tarih] · 3 dk okuma</p>
-            </div>
-          </a>
-        </div>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-kofte"><span class="mk mk-kofte" aria-hidden="true"></span>Köfte Haritası</span>
+          <h3 class="h3">Tire, Akçaabat, Manisa: Özel gün köftelerinin izinde</h3>
+          <p class="ex">Menümüzdeki beş özel gün köftesinin her biri bir şehrin sofrasından geliyor. Haritada kısa bir tur.</p>
+          <span class="meta">[Tarih] · 5 dk okuma</span>
+        </a>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-ink">Kahvaltı</span>
+          <h3 class="h3">Balkan Kahvaltısı’na yakından bakış</h3>
+          <p class="ex">Kahvaltı tabağımızın arkasındaki fikir ve sabah masasının sırası.</p>
+          <span class="meta">[Tarih] · 3 dk okuma</span>
+        </a>
       </div>
     </div>
   </section>
 
 </main>
 
-<!-- Reservation: dark band running into the footer -->
-<section class="cta-dark" aria-labelledby="rez-baslik">
+<!-- Reservation: yellow band running into the cobalt footer -->
+<section class="cta-y" aria-labelledby="rez-baslik">
+  <div class="cta-art" aria-hidden="true">
+    <svg viewBox="0 0 560 420"><circle cx="420" cy="150" r="84" fill="#d2381f"/><rect x="180" y="236" width="380" height="16" fill="#121212"/><path d="M190 252h370v0a185 185 0 0 1-370 0Z" fill="#2340b5"/></svg>
+  </div>
   <div class="wrap">
-    <div>
+    <div class="cta-copy">
       <h2 class="h2" id="rez-baslik">Masan hazır olsun</h2>
       <p class="lead">Formu doldur; talebin bize ulaşınca seni arayıp onaylayacağız. Toplu yemek ve özel gün için İletişim sayfasında ayrı bir kutu var.</p>
-    </div>
-    <div class="btn-row">
-      <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
-      <a class="btn btn-ghost btn-lg" href="iletisim.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>[Telefon]</a>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
+        <a class="btn btn-secondary btn-lg" href="iletisim.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>[Telefon]</a>
+      </div>
     </div>
   </div>
 </section>
 
 <footer class="site-footer">
+  <svg class="foot-shape foot-kofte" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#d2381f"/></svg>
+  <svg class="foot-shape foot-tavuk" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#f6c343"/></svg>
   <div class="wrap">
+    <div class="foot-cta">
+      <a class="foot-big" href="iletisim.html">Masanı ayırt</a>
+      <a class="rez rez-yellow" href="iletisim.html"><span class="rez-label">Rezervasyon talebi</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44">
@@ -245,7 +258,7 @@
       </div>
       <nav class="footer-col" aria-label="Sayfalar">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="two">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
@@ -256,8 +269,8 @@
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© PIAZ [Yıl]</span>
-      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span>© PIAZ [Yıl] · Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="sig"><span>Köfte</span><span class="mk mk-kofte" aria-hidden="true"></span><span>Tavuk</span><span class="mk mk-tavuk" aria-hidden="true"></span><span>Çorba</span><span class="mk mk-corba-paper" aria-hidden="true"></span></span>
     </div>
   </div>
 </footer>

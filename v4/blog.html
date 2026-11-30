@@ -26,7 +26,7 @@
       <a href="iletisim.html">İletişim</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <a class="rez" href="iletisim.html"><span class="rez-label">Rezervasyon</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
         <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -44,6 +44,7 @@
     </ul>
     <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
   </nav>
+  <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
 </header>
 
 <main>
@@ -68,7 +69,7 @@
   <section class="band band-corba feature-band" aria-label="Öne çıkan yazı">
     <div class="wrap">
       <a class="feature-post" href="blog-yazi.html">
-        <img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı" width="1600" height="900" fetchpriority="high">
+        <img class="crop-circle" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı" width="1600" height="900" fetchpriority="high">
         <div class="t">
           <p class="label">Öne çıkan yazı</p>
           <span class="cat-line"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
@@ -83,47 +84,67 @@
   <section class="section" style="padding-top:var(--section-y)" aria-labelledby="tum-baslik">
     <div class="wrap">
       <div class="sec-sub"><h2 class="h2" id="tum-baslik">Tüm yazılar</h2></div>
-      <div class="post-rows">
-        <a class="post-row" href="blog-yazi.html">
-          <img src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy">
-          <div class="t"><span class="cat-line"><span class="mk mk-kofte" aria-hidden="true"></span>Köfte Haritası</span><h3 class="h3">Tire, Akçaabat, Manisa: Özel gün köftelerinin izinde</h3><p class="ex">Menümüzdeki beş özel gün köftesinin her biri bir şehrin sofrasından geliyor. Haritada kısa bir tur.</p></div>
+      <div class="arch-cards">
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-kofte"><span class="mk mk-kofte" aria-hidden="true"></span>Köfte Haritası</span>
+          <h3 class="h3">Tire, Akçaabat, Manisa: Özel gün köftelerinin izinde</h3>
+          <p class="ex">Menümüzdeki beş özel gün köftesinin her biri bir şehrin sofrasından geliyor. Haritada kısa bir tur.</p>
           <span class="meta">[Tarih] · 5 dk okuma</span>
         </a>
-        <a class="post-row" href="blog-yazi.html">
-          <img src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy">
-          <div class="t"><span class="cat-line">Kahvaltı</span><h3 class="h3">Balkan Kahvaltısı’na yakından bakış</h3><p class="ex">Kahvaltı tabağımızın arkasındaki fikir ve sabah masasının sırası.</p></div>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-ink">Kahvaltı</span>
+          <h3 class="h3">Balkan Kahvaltısı’na yakından bakış</h3>
+          <p class="ex">Kahvaltı tabağımızın arkasındaki fikir ve sabah masasının sırası.</p>
           <span class="meta">[Tarih] · 3 dk okuma</span>
         </a>
-        <a class="post-row" href="blog-yazi.html">
-          <img src="../assets/renders/salon-servis.jpg" alt="" width="1600" height="900" loading="lazy">
-          <div class="t"><span class="cat-line">Mekândan</span><h3 class="h3">Kırmızı karo, ceviz ve opal lambalar</h3><p class="ex">PIAZ’ın iç mekânı nasıl düşünüldü? Malzemeler, renkler ve lokanta hissi.</p></div>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-servis.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-ink">Mekândan</span>
+          <h3 class="h3">Kırmızı karo, ceviz ve opal lambalar</h3>
+          <p class="ex">PIAZ’ın iç mekânı nasıl düşünüldü? Malzemeler, renkler ve lokanta hissi.</p>
           <span class="meta">[Tarih] · 4 dk okuma</span>
         </a>
-        <a class="post-row" href="blog-yazi.html">
-          <img src="../assets/renders/salon-bar.jpg" alt="" width="1600" height="900" loading="lazy">
-          <div class="t"><span class="cat-line">Sofra Kültürü</span><h3 class="h3">Turşulu ayran ve reyhan şerbeti</h3><p class="ex">Sofranın serin tarafı: yemeğin yanına ne içilir?</p></div>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-bar.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-ink">Sofra Kültürü</span>
+          <h3 class="h3">Turşulu ayran ve reyhan şerbeti</h3>
+          <p class="ex">Sofranın serin tarafı: yemeğin yanına ne içilir?</p>
           <span class="meta">[Tarih] · 3 dk okuma</span>
         </a>
-        <a class="post-row" href="blog-yazi.html">
-          <img src="../assets/renders/salon-cerceve-duvar.jpg" alt="" width="1600" height="900" loading="lazy">
-          <div class="t"><span class="cat-line">Sofra Kültürü</span><h3 class="h3">Kalburabastı mı, şekerpare mi?</h3><p class="ex">Şerbetli tatlıların ikisi, iki ayrı karakter. Yemeğin sonunu nasıl bağlamalı?</p></div>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-cerceve-duvar.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-ink">Sofra Kültürü</span>
+          <h3 class="h3">Kalburabastı mı, şekerpare mi?</h3>
+          <p class="ex">Şerbetli tatlıların ikisi, iki ayrı karakter. Yemeğin sonunu nasıl bağlamalı?</p>
           <span class="meta">[Tarih] · 3 dk okuma</span>
         </a>
-        <a class="post-row" href="blog-yazi.html">
-          <img src="../assets/renders/salon-uzun-masa.jpg" alt="" width="1600" height="900" loading="lazy">
-          <div class="t"><span class="cat-line"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span><h3 class="h3">Ezogelin’in adı nereden geliyor?</h3><p class="ex">Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p></div>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-uzun-masa.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-corba"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
+          <h3 class="h3">Ezogelin’in adı nereden geliyor?</h3>
+          <p class="ex">Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p>
           <span class="meta">[Tarih] · 3 dk okuma</span>
         </a>
       </div>
       <nav class="pager" aria-label="Sayfalar">
+        <span class="prev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
         <a href="blog.html" aria-current="page">1</a><a href="blog.html">2</a><a href="blog.html">3</a>
+        <a class="next" href="blog.html" aria-label="Sonraki sayfa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </nav>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
+  <svg class="foot-shape foot-kofte" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#d2381f"/></svg>
+  <svg class="foot-shape foot-tavuk" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#f6c343"/></svg>
   <div class="wrap">
+    <div class="foot-cta">
+      <a class="foot-big" href="iletisim.html">Masanı ayırt</a>
+      <a class="rez rez-yellow" href="iletisim.html"><span class="rez-label">Rezervasyon talebi</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44">
@@ -139,7 +160,7 @@
       </div>
       <nav class="footer-col" aria-label="Sayfalar">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="two">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
@@ -150,8 +171,8 @@
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© PIAZ [Yıl]</span>
-      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span>© PIAZ [Yıl] · Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="sig"><span>Köfte</span><span class="mk mk-kofte" aria-hidden="true"></span><span>Tavuk</span><span class="mk mk-tavuk" aria-hidden="true"></span><span>Çorba</span><span class="mk mk-corba-paper" aria-hidden="true"></span></span>
     </div>
   </div>
 </footer>

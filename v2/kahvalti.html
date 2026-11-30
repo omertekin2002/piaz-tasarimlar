@@ -15,34 +15,49 @@
 .k-hero .ph-grid{grid-template-columns:6fr 5fr}
 .k-hero .arch{height:clamp(520px,calc(100vh - 200px),680px)}
 .k-hero .arch img{object-position:26% 50%}
-.k-hero .meta-row li{color:var(--green)}
-.soup-head{display:flex;align-items:center;gap:var(--s6)}
-.soup-head h2{font-size:clamp(40px,4.4vw,64px);line-height:.96;letter-spacing:-.035em}
-.soup-price{margin-top:var(--s8);display:flex;align-items:baseline;gap:var(--s3)}
-.soup-price b{font:700 40px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--green)}
+.k-hero .chips{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:var(--s6)}
+.k-hero .chips .chip{height:32px;padding:0 12px;font-size:14px}
+.kl{bottom:112px;left:-48px}
+.soup-top{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s6);margin-bottom:var(--s10)}
+.soup-top .body{margin-top:var(--s4)}
+.soup-top .chip{height:40px;padding:0 var(--s4);font:700 20px/1 var(--display);letter-spacing:-.02em}
+.jars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:var(--s8) var(--s4)}
+.jar{display:flex;flex-direction:column;align-items:center}
+.jar .lidtab{width:64%;height:18px;margin-bottom:-2px;position:relative;z-index:1}
+.jar .glass{width:100%;min-height:148px;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4);padding:var(--s5);border:2px solid var(--green);border-radius:var(--r-card);background:var(--card)}
+.jar .no{font:700 32px/1 var(--display);letter-spacing:-.03em;color:var(--green)}
+.jar .nm{font:600 18px/1.2 var(--display);color:var(--ink)}
 .duo{display:grid;grid-template-columns:7fr 5fr;gap:var(--s6);align-items:stretch}
-.duo .feature{border-radius:var(--r-panel);padding:var(--s16);display:flex;flex-direction:column}
-.duo .feature h2{margin-top:var(--s4);font-size:clamp(48px,5.4vw,80px);line-height:.94;letter-spacing:-.04em}
-.duo .feature .body{margin-top:var(--s5);max-width:30rem;font-size:18px;line-height:28px}
-.duo .card{padding:var(--s12);display:flex;flex-direction:column;background:var(--leaf);border:0}
-.duo .card h2{margin-top:var(--s4)}
-.duo .card .body{margin-top:var(--s4);color:var(--leaf-ink-2)}
+.duo > article{border-radius:var(--r-panel);padding:var(--s12);display:flex;flex-direction:column}
+.duo .card{border-radius:var(--r-panel)}
+.duo h2{margin-top:var(--s5)}
+.duo .big{font-size:clamp(48px,5.4vw,80px);line-height:.94;letter-spacing:-.04em}
+.duo .body{margin-top:var(--s5);max-width:30rem;font-size:18px;line-height:28px}
 .duo .foot{margin-top:auto;padding-top:var(--s12);display:flex;align-items:center;justify-content:space-between;gap:var(--s4)}
-.duo .foot b{font:700 36px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
-.duo .card .foot b{color:var(--green)}
-.side-note{display:grid;grid-template-columns:7fr 5fr;gap:var(--s12);align-items:center}
-.side-note figure{margin:0;border-radius:var(--r-panel);overflow:hidden;aspect-ratio:16/10;background:var(--raised)}
-.side-note img{width:100%;height:100%;object-fit:cover}
-.side-note .body{margin-top:var(--s5);max-width:26rem;font-size:18px;line-height:28px}
-.side-note .link{margin-top:var(--s6)}
+.duo .foot b{font:700 36px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--green)}
+.duo .band-green .foot b{color:var(--on-green)}
+.drinks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:var(--s4)}
+.drink{padding:var(--s6);display:flex;flex-direction:column;gap:var(--s4);border:0;min-height:208px}
+.drink .pr{margin-top:auto;font:500 17px/24px var(--sans)}
+.side-note{display:grid;grid-template-columns:7fr 4fr;gap:var(--s6);align-items:stretch}
+.side-note .card{border-radius:var(--r-panel);padding:var(--s12);display:flex;flex-direction:column;justify-content:center}
+.side-note .say{margin-top:var(--s5);font:700 clamp(32px,3.4vw,48px)/1.02 var(--display);letter-spacing:-.03em;color:var(--green)}
+.side-note .link{margin-top:var(--s8);align-self:flex-start}
+.side-note .arch{min-height:360px;height:100%}
 @media (max-width:960px){
   .k-hero .ph-grid{grid-template-columns:1fr}
   .k-hero .arch{height:420px;border-radius:50% 50% var(--r-card) var(--r-card) / 22% 22% var(--r-card) var(--r-card)}
-  .soup-head h2{font-size:36px}
-  .duo,.side-note{grid-template-columns:1fr;gap:var(--s6)}
-  .duo .feature,.duo .card{padding:var(--s10) var(--s6);border-radius:var(--r-card)}
-  .duo .feature h2{font-size:44px}
-  .side-note figure{border-radius:var(--r-card)}
+  .kl{bottom:56px;left:-4px}
+  .soup-top{flex-direction:column;align-items:flex-start}
+  .jars{grid-template-columns:1fr 1fr;gap:var(--s6) var(--s3)}
+  .jar .glass{min-height:120px;padding:var(--s4)}
+  .jar .nm{font-size:16px}
+  .duo,.side-note{grid-template-columns:1fr;gap:var(--s4)}
+  .duo > article,.side-note .card{padding:var(--s8) var(--s6);border-radius:var(--r-card)}
+  .duo .big{font-size:44px}
+  .drinks{grid-template-columns:1fr 1fr;gap:var(--s3)}
+  .drink{min-height:0;padding:var(--s5)}
+  .side-note .arch{min-height:320px;order:-1;border-radius:50% 50% var(--r-card) var(--r-card) / 22% 22% var(--r-card) var(--r-card)}
 }
 </style>
 </head>
@@ -58,6 +73,17 @@
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 17c0-4 1-7 5-9M13 17c0-4 1-7 5-9"/><path d="M5 17h4v-4H5zM13 17h4v-4h-4z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3.5c0 1.2 1 1.3 1 2.5M12 3.5c0 1.2 1 1.3 1 2.5"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M6 3h12l-1.5 17a1.5 1.5 0 0 1-1.5 1.4H9a1.5 1.5 0 0 1-1.5-1.4z"/><path d="M6.6 9h10.8"/></symbol>
+  <symbol id="i-kofte" viewBox="0 0 24 24"><circle cx="7.5" cy="14" r="4"/><circle cx="16.5" cy="14" r="4"/><circle cx="12" cy="7.5" r="4"/></symbol>
+  <symbol id="i-tavuk" viewBox="0 0 24 24"><path d="M14.5 4.5a5 5 0 0 1 5 5c0 3.5-3.5 6-7 6.5l-3 3"/><path d="M14.5 4.5c-3.5 0-6 3-6.5 6.5l-3 3"/><path d="M5 14l-1.5 1.5a1.8 1.8 0 1 0 2.5 2.5 1.8 1.8 0 1 0 2.5 2.5L10 19"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M9 4c0 1.5 1.5 1.5 1.5 3M13.5 4c0 1.5 1.5 1.5 1.5 3"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -73,7 +99,7 @@
         <li><a href="iletisim.html">İletişim</a></li>
       </ul>
     </nav>
-    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon</a>
+    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menüyü aç">
       <svg class="ico ico-m"><use href="#i-menu"/></svg><svg class="ico ico-x"><use href="#i-x"/></svg>
     </button>
@@ -95,73 +121,75 @@
 <section class="page-head band-leaf k-hero">
     <div class="wrap ph-grid">
       <div class="ph-copy">
-        <p class="kicker rise">Kahvaltı</p>
+        <div class="chips rise"><span class="chip chip-white">Kahvaltı</span><span class="chip" style="background:var(--lid)"><svg class="ico ico-16"><use href="#i-clock"/></svg>Kahvaltı saatleri [00:00 – 00:00]</span></div>
         <h1 class="page-title rise rise-2">Sabah bir kâse çorbayla başlar</h1>
         <p class="lead rise rise-3">Erken açılan lokantaların en eski alışkanlığı. Ocakta on çeşit çorba, yanında Balkan Kahvaltısı ve bir yudum kemik suyu.</p>
         <div class="actions rise rise-3">
           <a class="btn btn-primary" href="iletisim.html">Sabah için masa ayırt <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-secondary" href="menu.html">Tüm menü</a>
         </div>
-        <ul class="meta-row"><li><svg class="ico ico-16"><use href="#i-clock"/></svg>Kahvaltı saatleri [00:00 – 00:00]</li></ul>
       </div>
-      <figure class="figure">
+      <figure class="figure arch-wrap">
         <div class="arch"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" fetchpriority="high"></div>
+        <a class="lid lid-lg lid-on kl" href="#corbalar"><b>10</b><span class="lb">çeşit sabah çorbası</span></a>
       </figure>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="h-soup">
-    <div class="wrap split">
-      <div class="split-intro">
-        <div class="soup-head"><h2 id="h-soup">10 Çeşit Sabah Çorbası</h2></div>
-        <p class="body">Hangisinin hangi gün ocakta olduğunu servis ekibimizden öğrenebilirsin.</p>
-        <p class="soup-price"><b>000 ₺</b><span class="meta">bir kâse</span></p>
+  <section class="section" id="corbalar" aria-labelledby="h-soup" style="scroll-margin-top:80px">
+    <div class="wrap">
+      <div class="soup-top">
+        <div>
+          <h2 class="h2" id="h-soup">10 Çeşit Sabah Çorbası</h2>
+          <p class="body">Hangisinin hangi gün ocakta olduğunu servis ekibimizden öğrenebilirsin.</p>
+        </div>
+        <span class="chip num" aria-label="Bir kâse 000 ₺">000 ₺</span>
       </div>
-      <ol class="shelf" style="padding:0"><li><span class="nm"><span class="no">01</span>Lebeniye Çorbası</span></li><li><span class="nm"><span class="no">02</span>Sütlü Badem Çorbası</span></li><li><span class="nm"><span class="no">03</span>Süzme Mercimek Çorbası</span></li><li><span class="nm"><span class="no">04</span>Beyran</span></li><li><span class="nm"><span class="no">05</span>Tavuk Suyu Çorbası</span></li><li><span class="nm"><span class="no">06</span>Tavuklu Tarhana Çorbası</span></li><li><span class="nm"><span class="no">07</span>Enginar Çorbası</span></li><li><span class="nm"><span class="no">08</span>Ezogelin Çorbası</span></li><li><span class="nm"><span class="no">09</span>İşkembe</span></li><li><span class="nm"><span class="no">10</span>Kelle Paça</span></li></ol>
+      <ol class="jars"><li class="jar"><span class="lidtab " aria-hidden="true"></span><div class="glass"><span class="no num">01</span><span class="nm">Lebeniye Çorbası</span></div></li><li class="jar"><span class="lidtab m" aria-hidden="true"></span><div class="glass"><span class="no num">02</span><span class="nm">Sütlü Badem Çorbası</span></div></li><li class="jar"><span class="lidtab l" aria-hidden="true"></span><div class="glass"><span class="no num">03</span><span class="nm">Süzme Mercimek Çorbası</span></div></li><li class="jar"><span class="lidtab " aria-hidden="true"></span><div class="glass"><span class="no num">04</span><span class="nm">Beyran</span></div></li><li class="jar"><span class="lidtab m" aria-hidden="true"></span><div class="glass"><span class="no num">05</span><span class="nm">Tavuk Suyu Çorbası</span></div></li><li class="jar"><span class="lidtab l" aria-hidden="true"></span><div class="glass"><span class="no num">06</span><span class="nm">Tavuklu Tarhana Çorbası</span></div></li><li class="jar"><span class="lidtab " aria-hidden="true"></span><div class="glass"><span class="no num">07</span><span class="nm">Enginar Çorbası</span></div></li><li class="jar"><span class="lidtab m" aria-hidden="true"></span><div class="glass"><span class="no num">08</span><span class="nm">Ezogelin Çorbası</span></div></li><li class="jar"><span class="lidtab l" aria-hidden="true"></span><div class="glass"><span class="no num">09</span><span class="nm">İşkembe</span></div></li><li class="jar"><span class="lidtab " aria-hidden="true"></span><div class="glass"><span class="no num">10</span><span class="nm">Kelle Paça</span></div></li></ol>
     </div>
   </section>
 
   <section class="section" style="padding-top:0">
     <div class="wrap duo">
-      <article class="feature band-green">
-        <p class="kicker">Kahvaltı tabağı</p>
-        <h2 class="h2">Balkan Kahvaltısı</h2>
-        <p class="body">Uzun bir sabah için. Çorbanın yanına da olur, tek başına da.</p>
-        <div class="foot"><b>000 ₺</b><a class="link" href="blog-yazi.html">Blogda oku <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></div>
-      </article>
       <article class="card">
-        <p class="kicker">Güçlü başlangıç</p>
+        <span class="chip" style="align-self:flex-start">Kahvaltı tabağı</span>
+        <h2 class="big">Balkan Kahvaltısı</h2>
+        <p class="body">Uzun bir sabah için. Çorbanın yanına da olur, tek başına da.</p>
+        <div class="foot"><b class="num">000 ₺</b><a class="link" href="blog-yazi.html">Blogda oku <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></div>
+      </article>
+      <article class="band-green">
+        <span class="chip" style="align-self:flex-start">Güçlü başlangıç</span>
         <h2 class="h3" style="font-size:40px;line-height:1">Baharatlı Kemik Suyu Shot</h2>
         <p class="body">Daha güçlü bir başlangıç isteyenler için tek yudumluk sıcak kemik suyu.</p>
-        <div class="foot"><b>000 ₺</b></div>
+        <div class="foot"><b class="num">000 ₺</b><span class="icirc" aria-hidden="true" style="width:72px;height:72px"><svg class="ico" style="width:30px;height:30px"><use href="#i-glass"/></svg></span></div>
       </article>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-drinks">
-    <div class="wrap split">
-      <div class="split-intro">
+  <section class="band band-round panel-tint" aria-labelledby="h-drinks">
+    <div class="wrap">
+      <div class="sec-head">
         <h2 class="h2" id="h-drinks">Sabahın sıcak içecekleri</h2>
         <p class="body">Çay demde, kahve hazır. Çorbadan sonra ya da yerine.</p>
       </div>
-      <ul class="shelf"><li><span class="nm">Çay</span><span class="pr">000 ₺</span></li><li><span class="nm">Türk Kahvesi</span><span class="pr">000 ₺</span></li><li><span class="nm">Filtre ve Makine Kahveleri</span><span class="pr">000 ₺</span></li><li><span class="nm">Bitki Çayı</span><span class="pr">000 ₺</span></li><li><span class="nm">Sıcak Paluze Çeşitleri</span><span class="pr">000 ₺</span></li></ul>
+      <ul class="drinks"><li class="card drink"><span class="icirc m" aria-hidden="true"><svg class="ico"><use href="#i-cup"/></svg></span><h3 class="h4">Çay</h3><p class="pr num">000 ₺</p></li><li class="card drink"><span class="icirc " aria-hidden="true"><svg class="ico"><use href="#i-cup"/></svg></span><h3 class="h4">Türk Kahvesi</h3><p class="pr num">000 ₺</p></li><li class="card drink"><span class="icirc " aria-hidden="true"><svg class="ico"><use href="#i-cup"/></svg></span><h3 class="h4">Filtre ve Makine Kahveleri</h3><p class="pr num">000 ₺</p></li><li class="card drink"><span class="icirc m" aria-hidden="true"><svg class="ico"><use href="#i-leaf"/></svg></span><h3 class="h4">Bitki Çayı</h3><p class="pr num">000 ₺</p></li><li class="card drink"><span class="icirc " aria-hidden="true"><svg class="ico"><use href="#i-bowl"/></svg></span><h3 class="h4">Sıcak Paluze Çeşitleri</h3><p class="pr num">000 ₺</p></li></ul>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-side">
+  <section class="section" aria-labelledby="h-side">
     <div class="wrap side-note">
-      <figure><img src="../assets/renders/salon-pencere.jpg" alt="Sabah ışığında cam cephe ve ceviz masa" width="1600" height="900" loading="lazy"></figure>
-      <div>
-        <h2 class="h3" id="h-side">Yanında ne olur?</h2>
-        <p class="body">Çorbanın yanına limon, pul biber ve taze ekmek yeter.</p>
+      <div class="card">
+        <span class="chip" style="align-self:flex-start" id="h-side">Yanında ne olur?</span>
+        <p class="say">Çorbanın yanına limon, pul biber ve taze ekmek yeter</p>
         <a class="link" href="blog-yazi.html">Blogda oku: Güne çorbayla başlamak <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
       </div>
+      <div class="arch"><img src="../assets/renders/salon-pencere.jpg" alt="Sabah ışığında cam cephe ve ceviz masa" width="1600" height="900" loading="lazy" style="object-position:35% 50%"></div>
     </div>
   </section>
 
   <section class="section" style="padding-top:0" aria-labelledby="h-cta">
     <div class="wrap">
-      <div class="panel cta-row">
+      <div class="panel panel-mustard cta-row">
         <div>
           <h2 class="h2" id="h-cta">Sabah masanı ayırt</h2>
           <p class="body">Kahvaltı saatlerimiz [00:00 – 00:00]. Kalabalıksanız önceden haber ver, masayı hazırlayalım.</p>
@@ -172,14 +200,19 @@
   </section>
 </main>
 
-<footer class="footer on-dark">
+<footer class="footer">
   <div class="wrap">
-    <div class="f-top">
-      <div class="f-brand">
-        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
-        <p>Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</p>
-        <a class="btn btn-primary btn-sm" href="iletisim.html">Masanı ayırt</a>
+    <div class="f-cta">
+      <div>
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="118" height="56">
+        <p class="f-big">Masanı ayırt</p>
       </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
+      </div>
+    </div>
+    <div class="f-top">
       <div class="f-col">
         <h2>Ziyaret</h2>
         <ul><li>[Adres]</li><li>[Telefon]</li><li>[E-posta]</li></ul>
@@ -190,14 +223,20 @@
       </div>
       <div class="f-col">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="f-pages">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
           <li><a href="mekan.html">Mekân</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h2>Takip et</h2>
+        <ul>
           <li><a class="row" href="#"><svg class="ico ico-16"><use href="#i-ig"/></svg>[Instagram]</a></li>
+          <li class="f-tag">Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</li>
         </ul>
       </div>
     </div>

@@ -19,6 +19,13 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12.5l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5.5 1-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.2 7 19l1.2-5.6L4 9.6 9.6 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2M14 18h2v2M18 18h2v2h-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16M9 3v4M15 3v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
 </svg>
@@ -68,55 +75,75 @@
           <li aria-current="page">Çorba defteri</li>
         </ol>
       </nav>
-      <div class="page-head__text enter" style="max-width:44rem">
-        <h1 class="display">Çorba Defteri</h1>
-        <p class="lead">On çeşit çorbamızın her birinin bir hikâyesi var. Bu defterde onları tek tek anlatıyoruz.</p>
+      <div class="page-head__split" style="align-items:end">
+        <div class="page-head__text enter">
+          <p class="eyebrow">Kategori<span class="sep"></span>4 yazı</p>
+          <h1 class="display">Çorba Defteri</h1>
+        </div>
+        <div class="stack" style="gap:16px">
+          <p class="lead">On çeşit çorbamızın her birinin bir hikâyesi var. Bu defterde onları tek tek anlatıyoruz.</p>
+          <ul class="sep-list sep-list--dark">
+            <li>Lebeniye</li>
+            <li>Sütlü Badem</li>
+            <li>Süzme Mercimek</li>
+            <li>Beyran</li>
+            <li>Tavuk Suyu</li>
+            <li>Tavuklu Tarhana</li>
+            <li>Enginar</li>
+            <li>Ezogelin</li>
+            <li>İşkembe</li>
+            <li>Kelle Paça</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
-  <div class="karo karo--band" aria-hidden="true"></div>
+  <div class="karo karo--sm" aria-hidden="true"></div>
 
   <section class="section" style="padding-top:64px" aria-label="Yazılar">
     <div class="wrap with-aside">
       <div>
         <div class="rows">
-          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba yazılı renkli kavanoz duvarı" width="1600" height="900" loading="lazy"><div class="stack"><h2 class="h3">Güne çorbayla başlamak</h2><p>Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p><span class="meta num">[Tarih] · 4 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
-          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa" width="1600" height="900" loading="lazy"><div class="stack"><h2 class="h3">Ezogelin’in adı nereden geliyor?</h2><p>Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p><span class="meta num">[Tarih] · 3 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
-          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/salon-kasa.jpg" alt="Kasa tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"><div class="stack"><h2 class="h3">Beyran: sabahın en güçlü kâsesi</h2><p>Kuzu, pirinç ve sarımsakla gelen, sabahları içilen bir Antep klasiği.</p><span class="meta num">[Tarih] · 4 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
-          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş cam cepheli salon" width="1600" height="900" loading="lazy"><div class="stack"><h2 class="h3">Lebeniye ve yoğurtlu çorbalar</h2><p>Yoğurdun çorbadaki yeri: kesilmeden pişirmenin püf noktaları.</p><span class="meta num">[Tarih] · 3 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
+          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba yazılı renkli kavanoz duvarı" width="1600" height="900" loading="lazy"><div class="stack"><span class="eyebrow">Çorba defteri<span class="sep"></span>01</span><h2 class="h3">Güne çorbayla başlamak</h2><p>Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p><span class="meta num">[Tarih]<span class="sep"></span>4 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
+          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa" width="1600" height="900" loading="lazy"><div class="stack"><span class="eyebrow">Çorba defteri<span class="sep"></span>02</span><h2 class="h3">Ezogelin’in adı nereden geliyor?</h2><p>Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p><span class="meta num">[Tarih]<span class="sep"></span>3 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
+          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/salon-kasa.jpg" alt="Kasa tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"><div class="stack"><span class="eyebrow">Çorba defteri<span class="sep"></span>03</span><h2 class="h3">Beyran: sabahın en güçlü kâsesi</h2><p>Kuzu, pirinç ve sarımsakla gelen, sabahları içilen bir Antep klasiği.</p><span class="meta num">[Tarih]<span class="sep"></span>4 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
+          <a class="row-post" href="blog-yazi.html"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş cam cepheli salon" width="1600" height="900" loading="lazy"><div class="stack"><span class="eyebrow">Çorba defteri<span class="sep"></span>04</span><h2 class="h3">Lebeniye ve yoğurtlu çorbalar</h2><p>Yoğurdun çorbadaki yeri: kesilmeden pişirmenin püf noktaları.</p><span class="meta num">[Tarih]<span class="sep"></span>3 dk okuma</span><span class="link">Oku <svg class="ic"><use href="#i-arrow"/></svg></span></div></a>
         </div>
         <nav aria-label="Sayfalar">
-          <ul class="pager" style="margin-top:40px">
-            <li><a href="blog-kategori.html" aria-current="page">1</a></li>
-            <li><a href="blog-kategori.html">2</a></li>
-          </ul>
-        </nav>
+        <ul class="pager">
+          <li class="step" aria-disabled="true"><a href="blog-kategori.html" aria-disabled="true" tabindex="-1"><svg class="ic" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg>Önceki</a></li>
+          <li><a href="blog-kategori.html" aria-current="page">1</a></li>
+          <li><a href="blog-kategori.html">2</a></li>
+          <li class="step"><a href="blog-kategori.html">Sonraki<svg class="ic"><use href="#i-arrow"/></svg></a></li>
+        </ul>
+      </nav>
       </div>
       <aside class="aside">
-        <nav class="box" aria-labelledby="diger">
+        <nav class="box" style="background:var(--cream);border-color:transparent" aria-labelledby="diger">
           <h2 id="diger">Diğer kategoriler</h2>
           <ul class="linklist">
             <li><a href="blog-kategori.html">Köfte haritası<svg class="ic"><use href="#i-chev"/></svg></a></li>
             <li><a href="blog-kategori.html">Kahvaltı<svg class="ic"><use href="#i-chev"/></svg></a></li>
             <li><a href="blog-kategori.html">Mekândan<svg class="ic"><use href="#i-chev"/></svg></a></li>
             <li><a href="blog-kategori.html">Sofra kültürü<svg class="ic"><use href="#i-chev"/></svg></a></li>
-            <li><a href="blog.html">Tüm yazılar<svg class="ic"><use href="#i-chev"/></svg></a></li>
           </ul>
+          <a class="link" href="blog.html">Tüm yazılar</a>
         </nav>
-        <div class="box box--walnut on-walnut">
-          <p class="meta">Bugün ocakta</p>
-          <h2>10 çeşit sabah çorbası</h2>
+        <div class="sign sign--center stack" style="gap:12px">
+          <p class="eyebrow">Bugün ocakta</p>
+          <h2 class="h3" style="font-size:28px;line-height:1.15">10 çeşit sabah çorbası</h2>
           <p class="num">Kahvaltı saatleri [00:00 – 00:00]</p>
-          <a class="btn btn--light btn--sm" href="menu.html#corbalar" style="justify-self:start">Çorbalara bak</a>
+          <a class="btn btn--primary btn--sm" href="menu.html#corbalar">Çorbalara bak</a>
         </div>
       </aside>
     </div>
   </section>
 
-  <section class="reserve bordo on-dark" aria-labelledby="rez">
+  <section class="reserve walnut on-dark" aria-labelledby="rez">
     <div class="wrap reserve__grid">
       <div>
-        <h2 class="h2" id="rez">Defteri oku, kâseyi ocakta bul</h2>
+        <p class="eyebrow">Sabah</p>
+        <h2 class="h2" id="rez" style="margin-top:16px">Defteri oku, kâseyi ocakta bul</h2>
         <p class="lead">Kapı açıldığında ilk kâseler hazır.</p>
       </div>
       <div class="reserve__actions">
@@ -127,16 +154,17 @@
   </section>
 </main>
 
-<div class="karo karo--band" aria-hidden="true"></div>
+<div class="karo karo--sm" aria-hidden="true"></div>
 <footer class="footer on-walnut">
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
+        <p class="eyebrow">Köfte<span class="sep"></span>Tavuk<span class="sep"></span>Çorba</p>
         <p>Sabah çorbasından akşam köftesine, esnaf lokantası sıcaklığında.</p>
       </div>
       <div>
-        <h2>Ziyaret</h2>
+        <h2 class="eyebrow">Ziyaret</h2>
         <ul>
           <li>[Adres]</li>
           <li><a href="iletisim.html">[Telefon]</a></li>
@@ -145,14 +173,14 @@
         </ul>
       </div>
       <div>
-        <h2>Saatler</h2>
+        <h2 class="eyebrow">Saatler</h2>
         <dl>
           <div><dt>Her gün</dt><dd>[00:00 – 00:00]</dd></div>
           <div><dt>Kahvaltı</dt><dd>[00:00 – 00:00]</dd></div>
         </dl>
       </div>
       <nav class="footer__pages" aria-label="Sayfalar">
-        <h2>Sayfalar</h2>
+        <h2 class="eyebrow">Sayfalar</h2>
         <ul>
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>

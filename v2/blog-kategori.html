@@ -12,19 +12,56 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.cats-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
-.cats-list li + li{border-left:1px solid var(--line)}
-.cats-list a{display:flex;flex-direction:column;gap:var(--s1);padding:var(--s8) var(--s6);font:600 26px/1.1 var(--display);letter-spacing:-.02em;color:var(--green);color:var(--ink);text-decoration:none;transition:background-color var(--t-fast) var(--ease)}
-.cats-list a:hover{background:var(--raised)}
-.cats-list li:first-child a{border-radius:var(--r-card) 0 0 var(--r-card)}
-.cats-list li:last-child a{border-radius:0 var(--r-card) var(--r-card) 0}
-.cat-meta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s6);margin-top:var(--s8)}
+.bcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:var(--s3)}
+.bcard .post-img{display:block;aspect-ratio:4/3;border-radius:12px}
+.post-img.ar{border-radius:50% 50% 12px 12px / 34% 34% 12px 12px}
+.bc-body{padding:var(--s5) var(--s3) var(--s3);display:flex;flex-direction:column;flex:1}
+.bc-body .row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s3)}
+.bc-body h3{font-size:26px;line-height:1.1;letter-spacing:-.02em;margin-top:var(--s4)}
+.bc-body .small{margin-top:var(--s3)}
+.bc-body .link{margin-top:auto;padding-top:var(--s5);align-self:flex-start;border:0;text-decoration:underline;text-underline-offset:4px}
+.pager{justify-content:center}
+.pager .prev{display:inline-flex;align-items:center;gap:var(--s2);height:44px;padding:0 var(--s4);border-radius:var(--r-ctl);border:1px solid var(--line);font:500 15px/1 var(--sans);margin-right:var(--s2)}
 @media (max-width:960px){
-  .cats-list{grid-template-columns:1fr}
-  .cats-list li + li{border-left:0;border-top:1px solid var(--line)}
-  .cats-list a{flex-direction:row;justify-content:space-between;align-items:center;padding:var(--s4) var(--s5)}
-  .cats-list li:first-child a{border-radius:var(--r-card) var(--r-card) 0 0}
-  .cats-list li:last-child a{border-radius:0 0 var(--r-card) var(--r-card)}
+  .bc-body h3{font-size:22px}
+  .pager .prev{display:none}
+}
+
+.k-panel{display:grid;grid-template-columns:7fr 5fr;gap:var(--s12);align-items:center;background:var(--tint);border-radius:var(--r-panel);padding:var(--s12) var(--s12) var(--s12) var(--s16)}
+.k-panel .lidtab{margin-bottom:var(--s6);width:72px;height:20px}
+.k-panel .chips{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s8)}
+.k-panel .chips .chip{height:32px;padding:0 12px;font-size:14px}
+.k-panel .arch{height:380px}
+.kk{bottom:24px;left:-40px}
+.dlist{display:grid;grid-template-columns:1fr 1fr;gap:var(--s6)}
+.dcard{display:grid;grid-template-columns:2fr 3fr;gap:var(--s2);background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:var(--s3)}
+.dcard .post-img{display:block;height:100%;min-height:240px;border-radius:12px}
+.dcard .bc-body{padding:var(--s4)}
+.cts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4)}
+.ct a{display:flex;flex-direction:column;gap:var(--s3);padding:var(--s6);border-radius:var(--r-card);text-decoration:none;min-height:152px;transition:background-color var(--t-fast) var(--ease)}
+.ct .nm{font:700 28px/1.05 var(--display);letter-spacing:-.025em;margin-top:var(--s2)}
+.ct .c{font-size:14px;margin-top:auto}
+.ct.m a{background:var(--lid);color:var(--green)}
+.ct.m a:hover{background:var(--lid-hover)}
+.ct.l a{background:var(--leaf);color:var(--green)}
+.ct.l a:hover{background:#bfd99f}
+.ct.g a{background:var(--green);color:var(--on-green)}
+.ct.g a:hover{background:var(--green-deep)}
+.ct.w a{background:var(--card);color:var(--green);border:1px solid var(--line)}
+.ct.w a:hover{background:var(--raised)}
+.lidtab.w{background:var(--card)}
+.lidtab.g{background:var(--green)}
+.ct.g .lidtab.m{background:var(--lid)}
+@media (max-width:960px){
+  .k-panel{grid-template-columns:1fr;gap:var(--s8);padding:var(--s8) var(--s6);border-radius:var(--r-card)}
+  .k-panel .arch{height:300px;border-radius:50% 50% var(--r-card) var(--r-card) / 22% 22% var(--r-card) var(--r-card)}
+  .kk{bottom:16px;left:-4px}
+  .dlist{grid-template-columns:1fr;gap:var(--s4)}
+  .dcard{grid-template-columns:1fr}
+  .dcard .post-img{min-height:0;aspect-ratio:4/3}
+  .cts{grid-template-columns:1fr 1fr;gap:var(--s3)}
+  .ct a{min-height:120px;padding:var(--s5)}
+  .ct .nm{font-size:22px}
 }
 </style>
 </head>
@@ -40,6 +77,17 @@
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 17c0-4 1-7 5-9M13 17c0-4 1-7 5-9"/><path d="M5 17h4v-4H5zM13 17h4v-4h-4z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3.5c0 1.2 1 1.3 1 2.5M12 3.5c0 1.2 1 1.3 1 2.5"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M6 3h12l-1.5 17a1.5 1.5 0 0 1-1.5 1.4H9a1.5 1.5 0 0 1-1.5-1.4z"/><path d="M6.6 9h10.8"/></symbol>
+  <symbol id="i-kofte" viewBox="0 0 24 24"><circle cx="7.5" cy="14" r="4"/><circle cx="16.5" cy="14" r="4"/><circle cx="12" cy="7.5" r="4"/></symbol>
+  <symbol id="i-tavuk" viewBox="0 0 24 24"><path d="M14.5 4.5a5 5 0 0 1 5 5c0 3.5-3.5 6-7 6.5l-3 3"/><path d="M14.5 4.5c-3.5 0-6 3-6.5 6.5l-3 3"/><path d="M5 14l-1.5 1.5a1.8 1.8 0 1 0 2.5 2.5 1.8 1.8 0 1 0 2.5 2.5L10 19"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M9 4c0 1.5 1.5 1.5 1.5 3M13.5 4c0 1.5 1.5 1.5 1.5 3"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -55,7 +103,7 @@
         <li><a href="iletisim.html">İletişim</a></li>
       </ul>
     </nav>
-    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon</a>
+    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menüyü aç">
       <svg class="ico ico-m"><use href="#i-menu"/></svg><svg class="ico ico-x"><use href="#i-x"/></svg>
     </button>
@@ -74,76 +122,85 @@
 </header>
 
 <main id="icerik">
-<section class="page-head band-leaf">
+<section class="page-head" style="padding-top:var(--s8);padding-bottom:var(--s12)">
     <div class="wrap">
       <ol class="crumbs"><li><a href="blog.html">Blog</a></li><li><span aria-current="page">Çorba Defteri</span></li></ol>
-      <div class="ph-grid">
+      <div class="k-panel">
         <div class="ph-copy">
-          <h1 class="page-title rise">Çorba Defteri</h1>
-          <p class="lead rise rise-2">On çeşit çorbamızın her birinin bir hikâyesi var. Bu defterde onları tek tek anlatıyoruz.</p>
-          <div class="cat-meta rise rise-3"><span class="meta num">4 yazı · 10 çeşit çorba</span><a class="link" href="menu.html#corbalar">Menüde: Çorba Çeşitleri <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></div>
+          <span class="lidtab rise" aria-hidden="true"></span>
+          <h1 class="page-title rise rise-2">Çorba Defteri</h1>
+          <p class="lead rise rise-3">On çeşit çorbamızın her birinin bir hikâyesi var. Bu defterde onları tek tek anlatıyoruz.</p>
+          <div class="chips rise rise-3"><span class="chip chip-white num">4 yazı</span><a class="chip" href="menu.html#corbalar">Menüde: Çorba Çeşitleri</a></div>
         </div>
-        <figure class="ph-img arch" style="aspect-ratio:1/1"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak" width="1600" height="900" fetchpriority="high" style="object-position:70% 50%"></figure>
+        <figure class="figure arch-wrap">
+          <div class="arch"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak" width="1600" height="900" fetchpriority="high" style="object-position:70% 50%"></div>
+          <a class="lid lid-lg lid-on kk" href="menu.html#corbalar"><b>10</b><span class="lb">çeşit çorba</span></a>
+        </figure>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="h-list">
+  <section class="section" style="padding-top:var(--s12)" aria-labelledby="h-list">
     <div class="wrap">
       <div class="sec-head"><h2 class="h2" id="h-list">Defterdeki yazılar</h2></div>
-      <div><article class="post post-line">
-          <a class="post-img" href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli turşu kavanozu duvarı" width="1600" height="900" loading="lazy"></a>
-          <div>
-            <div class="row"><a class="post-cat" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 4 dk okuma</span></div>
+      <div class="dlist"><article class="post dcard">
+          <a class="post-img ar" href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli turşu kavanozu duvarı" width="1600" height="900" loading="lazy"></a>
+          <div class="bc-body">
+            <div class="row"><a class="chip" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 4 dk okuma</span></div>
             <h3><a href="blog-yazi.html">Güne çorbayla başlamak</a></h3>
-            <p class="body">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
+            <p class="small">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
             <a class="link" href="blog-yazi.html">Yazıyı oku <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
           </div>
-        </article><article class="post post-line">
+        </article><article class="post dcard">
           <a class="post-img" href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun masa" width="1600" height="900" loading="lazy"></a>
-          <div>
-            <div class="row"><a class="post-cat" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 3 dk okuma</span></div>
+          <div class="bc-body">
+            <div class="row"><a class="chip" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 3 dk okuma</span></div>
             <h3><a href="blog-yazi.html">Ezogelin’in adı nereden geliyor?</a></h3>
-            <p class="body">Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p>
+            <p class="small">Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p>
             <a class="link" href="blog-yazi.html">Yazıyı oku <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
           </div>
-        </article><article class="post post-line">
-          <a class="post-img" href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-kasa.jpg" alt="Kasa tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"></a>
-          <div>
-            <div class="row"><a class="post-cat" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 4 dk okuma</span></div>
+        </article><article class="post dcard">
+          <a class="post-img ar" href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-kasa.jpg" alt="Kasa tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"></a>
+          <div class="bc-body">
+            <div class="row"><a class="chip" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 4 dk okuma</span></div>
             <h3><a href="blog-yazi.html">Beyran: Sabahın en güçlü kâsesi</a></h3>
-            <p class="body">Kuzu, pirinç ve sarımsakla gelen, sabahları içilen bir Antep klasiği.</p>
+            <p class="small">Kuzu, pirinç ve sarımsakla gelen, sabahları içilen bir Antep klasiği.</p>
             <a class="link" href="blog-yazi.html">Yazıyı oku <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
           </div>
-        </article><article class="post post-line">
+        </article><article class="post dcard">
           <a class="post-img" href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş cam cepheli salon" width="1600" height="900" loading="lazy"></a>
-          <div>
-            <div class="row"><a class="post-cat" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 3 dk okuma</span></div>
+          <div class="bc-body">
+            <div class="row"><a class="chip" href="blog-kategori.html">Çorba Defteri</a><span class="meta">[Tarih] · 3 dk okuma</span></div>
             <h3><a href="blog-yazi.html">Lebeniye ve yoğurtlu çorbalar</a></h3>
-            <p class="body">Yoğurdun çorbadaki yeri: kesilmeden pişirmenin püf noktaları.</p>
+            <p class="small">Yoğurdun çorbadaki yeri: kesilmeden pişirmenin püf noktaları.</p>
             <a class="link" href="blog-yazi.html">Yazıyı oku <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
           </div>
         </article></div>
-      <nav aria-label="Sayfalar"><ul class="pager"><li><a href="blog-kategori.html" aria-current="page">1</a></li><li><a href="blog-kategori.html">2</a></li><li><a class="next" href="blog-kategori.html">Sonraki <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></li></ul></nav>
+      <nav aria-label="Sayfalar"><ul class="pager"><li><span class="prev" aria-disabled="true"><svg class="ico ico-16"><use href="#i-left"/></svg>Önceki</span></li><li><a href="blog-kategori.html" aria-current="page">1</a></li><li><a href="blog-kategori.html">2</a></li><li><a class="next" href="blog-kategori.html">Sonraki <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></li></ul></nav>
     </div>
   </section>
 
   <section class="section" style="padding-top:0" aria-labelledby="h-others">
     <div class="wrap">
-      <div class="sec-head"><h2 class="h3" id="h-others">Diğer kategoriler</h2><a class="link" href="blog.html">Tüm yazılar <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></div>
-      <ul class="card cats-list"><li><a href="blog-kategori.html"><span>Köfte Haritası</span><span class="meta num">1 yazı</span></a></li><li><a href="blog-kategori.html"><span>Kahvaltı</span><span class="meta num">1 yazı</span></a></li><li><a href="blog-kategori.html"><span>Mekândan</span><span class="meta num">1 yazı</span></a></li><li><a href="blog-kategori.html"><span>Sofra Kültürü</span><span class="meta num">2 yazı</span></a></li></ul>
+      <div class="sec-head"><h2 class="h2" id="h-others">Diğer kategoriler</h2><a class="btn btn-secondary btn-sm" href="blog.html">Tüm yazılar</a></div>
+      <ul class="cts"><li class="ct m"><a href="blog-kategori.html"><span class="lidtab w" aria-hidden="true"></span><span class="nm">Köfte Haritası</span><span class="c num">1 yazı</span></a></li><li class="ct l"><a href="blog-kategori.html"><span class="lidtab g" aria-hidden="true"></span><span class="nm">Kahvaltı</span><span class="c num">1 yazı</span></a></li><li class="ct g"><a href="blog-kategori.html"><span class="lidtab m" aria-hidden="true"></span><span class="nm">Mekândan</span><span class="c num">1 yazı</span></a></li><li class="ct w"><a href="blog-kategori.html"><span class="lidtab l" aria-hidden="true"></span><span class="nm">Sofra Kültürü</span><span class="c num">2 yazı</span></a></li></ul>
     </div>
   </section>
 </main>
 
-<footer class="footer on-dark">
+<footer class="footer">
   <div class="wrap">
-    <div class="f-top">
-      <div class="f-brand">
-        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
-        <p>Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</p>
-        <a class="btn btn-primary btn-sm" href="iletisim.html">Masanı ayırt</a>
+    <div class="f-cta">
+      <div>
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="118" height="56">
+        <p class="f-big">Masanı ayırt</p>
       </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
+      </div>
+    </div>
+    <div class="f-top">
       <div class="f-col">
         <h2>Ziyaret</h2>
         <ul><li>[Adres]</li><li>[Telefon]</li><li>[E-posta]</li></ul>
@@ -154,14 +211,20 @@
       </div>
       <div class="f-col">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="f-pages">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
           <li><a href="mekan.html">Mekân</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h2>Takip et</h2>
+        <ul>
           <li><a class="row" href="#"><svg class="ico ico-16"><use href="#i-ig"/></svg>[Instagram]</a></li>
+          <li class="f-tag">Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</li>
         </ul>
       </div>
     </div>

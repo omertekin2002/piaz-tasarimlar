@@ -656,3 +656,111 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
   .prose h2 { font-size: 26px; line-height: 30px; margin-top: 40px; }
   .prose .sec { margin-top: 40px; }
 }
+
+/* ======================================================================
+   Özgün Endeks parçaları (orijinal tasarımdan geri getirilenler)
+   Dizin sistemi: küçük mono etiketler, numaralı gezinme, A/B/C köşe
+   etiketleri, FIG. altyazıları. Büyük harf yalnızca bu dizin etiketlerinde
+   ve büyük başlıklarda; düğmeler ve gövde metni cümle düzeninde.
+   ====================================================================== */
+
+.meta, .head__label, .foot__label, .ixl {
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.meta { font-weight: 400; }
+.head__label, .ixl { color: var(--ink); }
+.on-night .head__label, .on-night .foot__label { color: var(--on-night-2); }
+.strip .meta { font-weight: 500; }
+
+/* numaralı gezinme */
+.nav__links { gap: 28px; }
+.nav__links a { display: inline-flex; align-items: baseline; gap: 6px; }
+.nav__n { font-family: var(--mono); font-size: 12px; line-height: 16px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.nav__links a[aria-current="page"] { border-bottom: 2px solid var(--signal); }
+.nav__links a[aria-current="page"]::before { content: ""; width: 6px; height: 6px; background: var(--signal); align-self: center; margin-right: 2px; }
+.nav__panel a .nav__n { margin-right: 12px; }
+.nav__panel a > span:first-child { display: inline-flex; align-items: baseline; }
+.nav__rez .s { display: none; }
+@media (max-width: 520px) {
+  .nav__end .btn.nav__rez { display: inline-flex; height: 40px; padding: 0 12px; gap: 8px; }
+  .nav__rez .l { display: none; }
+  .nav__rez .s { display: inline; }
+}
+
+/* alt bilgi: dev bağlantı + turuncu ok, A/B/C sütunları, numaralı dizin */
+.foot__cta { padding-bottom: 40px; border-bottom: 1px solid var(--hair-night); }
+.foot__big {
+  display: inline-flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  font-stretch: 62%; font-weight: 700; text-transform: uppercase; letter-spacing: -0.01em;
+  font-size: clamp(64px, 12vw, 176px); line-height: 0.84; color: var(--on-night);
+  transition: color var(--fast) var(--ease);
+}
+.foot__big:hover { color: #fff; }
+.foot__big svg { width: clamp(72px, 9vw, 136px); height: auto; stroke: var(--signal); stroke-width: 3; fill: none; flex: none; transition: transform var(--fast) var(--ease); }
+.foot__big:hover svg { transform: translateX(6px); }
+.foot__cta .meta { margin-top: 20px; color: var(--on-night-2); max-width: 320px; }
+.foot__grid { grid-template-columns: 2fr 1fr 1.2fr 1fr; }
+.foot__brand img { width: 128px; height: auto; }
+.foot__brand p { margin-top: 16px; color: var(--on-night-2); font-size: 15px; line-height: 22px; max-width: 280px; }
+.foot__label { margin-bottom: 16px; }
+.foot__dizin a { display: flex; gap: 10px; font-family: var(--mono); font-size: 13px; line-height: 24px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: var(--on-night); transition: color var(--fast) var(--ease); }
+.foot__dizin a span { color: var(--on-night-3); }
+.foot__dizin a:hover { color: var(--on-night-2); }
+.foot__note { margin-top: 12px; }
+.foot__word { display: none; }
+@media (max-width: 860px) {
+  .foot__word { display: block; margin: 40px 0 0; font-stretch: 62%; font-weight: 700; font-size: 34vw; line-height: 0.8; letter-spacing: -0.02em; color: var(--on-night); }
+}
+
+/* köşe etiketi: A / ÇEŞİT */
+.corner { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+
+/* kutulu süzgeç düğmeleri (orijinal: TÜMÜ — 55) */
+.chip { font: 500 12px/16px var(--mono); text-transform: uppercase; letter-spacing: 0.04em; height: 40px; border-color: var(--ink); color: var(--ink); }
+.chip .n { font-size: 12px; margin-left: 0; opacity: 1; }
+.chip .n::before { content: " — "; }
+.chip:hover { background: var(--paper-step); }
+
+/* lejant etiketleri (orijinal: dolu turuncu ACILI, çerçeveli VEJETARYEN) */
+.tag { font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; font-size: 11px; height: 18px; padding: 0 6px; border-color: var(--ink); color: var(--ink); }
+.tag--hot { background: var(--signal); border-color: var(--signal); color: #000; }
+
+/* kutulu sayfalama */
+.pager__nums a, .pager__nums span { border: 1px solid var(--ink); }
+.pager__nums [aria-current] { background: var(--ink); color: var(--paper); }
+.pager .pbtn { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border: 1px solid var(--ink); font: 500 12px/16px var(--mono); text-transform: uppercase; letter-spacing: 0.04em; transition: background-color var(--fast) var(--ease); }
+.pager .pbtn:hover { background: var(--paper-step); }
+.pager .pbtn.is-off { border-color: var(--hair); }
+
+/* kapanış kutusu, kâğıt çeşidi (orijinal: çerçeveli krem kutu) */
+.book--paper { background: var(--paper-raised); color: var(--ink); box-shadow: none; clip-path: none; border: 1px solid var(--rule); padding: 40px; }
+.book--paper h2, .book--paper .head__label, .book--paper .meta, .book--paper .lead { color: var(--ink); }
+.book--paper .btn--accent { background: var(--ink); border-color: var(--ink); }
+.book--paper .btn--line { border-color: var(--ink); color: var(--ink); }
+@media (max-width: 860px) { .book--paper { padding: 24px; } }
+
+/* turuncu alan (sayfada tek gürültülü renk) */
+.signal { background: var(--signal); color: #000; }
+.signal .meta, .signal .head__label, .signal .body-2, .signal p { color: #000; }
+.signal .no { color: #000; opacity: .7; }
+.signal :focus-visible { outline-color: #000; }
+
+/* konum yolu (orijinal: mono büyük harf) */
+.crumbs { font-family: var(--mono); font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink); }
+.crumbs a { color: var(--ink-2); }
+.prose .sec { text-transform: uppercase; letter-spacing: .04em; font-weight: 500; }
+.field .radio { font: 400 17px/24px var(--font); text-transform: none; letter-spacing: 0; }
+.chip .n { margin-left: 6px; }
+.chip .n::before { content: "— "; }
+@media (max-width: 860px) {
+  .foot__grid { grid-template-columns: 1fr 1fr; }
+  .foot__grid > :first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 520px) {
+  .foot__grid { grid-template-columns: 1fr; }
+}

@@ -12,33 +12,49 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.m-imgs{display:grid;grid-template-columns:8fr 4fr;gap:var(--s6);margin-top:var(--s12)}
-.m-imgs figure{margin:0;border-radius:var(--r-panel);overflow:hidden;background:var(--raised)}
-.m-imgs .one{aspect-ratio:16/9}
-.m-imgs .two{aspect-ratio:auto}
-.m-imgs img{width:100%;height:100%;object-fit:cover}
-.gal-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s6);margin-bottom:var(--s8)}
-.gallery{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s8) var(--s6)}
+.m-head .ph-grid{grid-template-columns:6fr 6fr}
+.areas{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s8)}
+.areas .chip{cursor:pointer;border:0;height:32px;padding:0 12px;font-size:14px}
+.areas .chip:hover{background:var(--tint)}
+.areas .chip:nth-child(1) .dot{color:var(--green)}
+.areas .chip:nth-child(2) .dot{color:var(--lid-rim)}
+.areas .chip:nth-child(3) .dot{color:#7aa356}
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);align-items:end}
+.twin .arch{height:clamp(420px,calc(100vh - 260px),560px)}
+.twin .arch + .arch{height:clamp(360px,calc(100vh - 320px),480px)}
+.tl{top:-24px;right:calc(50% - 40px)}
+.gal-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s6);margin-bottom:var(--s10);scroll-margin-top:96px}
+.gallery{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s8) var(--s5)}
 .gallery li[hidden]{display:none}
 .gallery figure{margin:0}
-.gi{border-radius:var(--r-card);overflow:hidden;background:var(--raised);aspect-ratio:4/3}
+.gi{border-radius:var(--r-card);overflow:hidden;background:var(--raised);aspect-ratio:4/5}
+.gi.ar{border-radius:50% 50% var(--r-card) var(--r-card) / 30% 30% var(--r-card) var(--r-card)}
 .gi img{width:100%;height:100%;object-fit:cover}
-.gallery figcaption{display:flex;justify-content:space-between;gap:var(--s4);margin-top:var(--s3);font:500 15px/20px var(--sans)}
+.gallery figcaption{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);margin-top:var(--s3);font:500 15px/20px var(--sans)}
 .plan{display:grid;grid-template-columns:7fr 5fr;gap:var(--s12);align-items:center}
-.plan figure{margin:0;border-radius:var(--r-panel);overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.plan figure{margin:0;border-radius:var(--r-panel);overflow:hidden;background:var(--card);padding:var(--s6)}
 .plan img{width:100%;height:auto}
-.plan h2{margin-top:var(--s3)}
+.plan h2{margin-top:var(--s4)}
 .plan .body{margin-top:var(--s4)}
-.plan .facts{margin-top:var(--s8);padding-top:var(--s6);border-top:1px solid var(--line)}
+.cap{display:flex;gap:var(--s4);margin-top:var(--s8)}
+.cap div{width:144px;height:144px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:var(--s4)}
+.cap span{font:500 13px/16px var(--sans)}
+.cap b{font:700 18px/1.1 var(--display);margin-top:var(--s1)}
+.cap .g{background:var(--green);color:var(--on-green)}
+.cap .m{background:var(--lid);color:var(--green)}
+.green-panel{border-radius:var(--r-panel);padding:var(--s16)}
 @media (max-width:960px){
-  .m-imgs{grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s8)}
-  .m-imgs .one{grid-column:1/-1;border-radius:var(--r-card)}
-  .m-imgs .two{display:none}
+  .m-head .ph-grid{grid-template-columns:1fr}
+  .twin .arch{height:300px;border-radius:50% 50% var(--r-card) var(--r-card) / 22% 22% var(--r-card) var(--r-card)}
+  .twin .arch + .arch{height:240px}
+  .tl{top:-16px;right:calc(50% - 36px)}
   .gal-head{flex-direction:column;align-items:flex-start}
   .gallery{grid-template-columns:1fr 1fr;gap:var(--s6) var(--s3)}
-  .gallery figcaption{flex-direction:column;gap:0;font-size:14px}
+  .gallery figcaption{flex-direction:column;align-items:flex-start;gap:var(--s2);font-size:14px}
   .plan{grid-template-columns:1fr;gap:var(--s8)}
-  .plan figure{border-radius:var(--r-card)}
+  .plan figure{border-radius:var(--r-card);padding:var(--s3)}
+  .cap div{width:128px;height:128px}
+  .green-panel{padding:var(--s10) var(--s6);border-radius:var(--r-card)}
 }
 </style>
 </head>
@@ -54,6 +70,17 @@
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 17c0-4 1-7 5-9M13 17c0-4 1-7 5-9"/><path d="M5 17h4v-4H5zM13 17h4v-4h-4z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3.5c0 1.2 1 1.3 1 2.5M12 3.5c0 1.2 1 1.3 1 2.5"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M6 3h12l-1.5 17a1.5 1.5 0 0 1-1.5 1.4H9a1.5 1.5 0 0 1-1.5-1.4z"/><path d="M6.6 9h10.8"/></symbol>
+  <symbol id="i-kofte" viewBox="0 0 24 24"><circle cx="7.5" cy="14" r="4"/><circle cx="16.5" cy="14" r="4"/><circle cx="12" cy="7.5" r="4"/></symbol>
+  <symbol id="i-tavuk" viewBox="0 0 24 24"><path d="M14.5 4.5a5 5 0 0 1 5 5c0 3.5-3.5 6-7 6.5l-3 3"/><path d="M14.5 4.5c-3.5 0-6 3-6.5 6.5l-3 3"/><path d="M5 14l-1.5 1.5a1.8 1.8 0 1 0 2.5 2.5 1.8 1.8 0 1 0 2.5 2.5L10 19"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M9 4c0 1.5 1.5 1.5 1.5 3M13.5 4c0 1.5 1.5 1.5 1.5 3"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -69,7 +96,7 @@
         <li><a href="iletisim.html">İletişim</a></li>
       </ul>
     </nav>
-    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon</a>
+    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menüyü aç">
       <svg class="ico ico-m"><use href="#i-menu"/></svg><svg class="ico ico-x"><use href="#i-x"/></svg>
     </button>
@@ -88,67 +115,74 @@
 </header>
 
 <main id="icerik">
-<section class="page-head band-leaf">
-    <div class="wrap">
-      <div class="ph-copy" style="max-width:52rem">
+<section class="page-head band-leaf m-head">
+    <div class="wrap ph-grid">
+      <div class="ph-copy">
         <p class="kicker rise">Mekân ve galeri</p>
         <h1 class="page-title rise rise-2">Kırmızı karo, ceviz ve bol ışık</h1>
         <p class="lead rise rise-3">İçeride açık mutfak, bakır kazanlar ve duvar boyu turşu kavanozları. Dışarıda şemsiyeli bir teras. Aşağıda mekânı kat kat gezebilirsin.</p>
+        <div class="areas rise rise-3" aria-label="Alanlar"><button type="button" class="chip chip-white" data-go="salon"><span class="dot"></span>İç salon</button><button type="button" class="chip chip-white" data-go="mutfak"><span class="dot"></span>Açık mutfak</button><button type="button" class="chip chip-white" data-go="teras"><span class="dot"></span>Teras</button></div>
       </div>
-      <div class="m-imgs">
-        <figure class="one"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş cam cepheli salon" width="1600" height="900" fetchpriority="high"></figure>
-        <figure class="two"><img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş" width="1600" height="900" style="object-position:30% 50%"></figure>
+      <div class="twin arch-wrap">
+        <div class="arch"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş cam cepheli salon" width="1600" height="900" fetchpriority="high" style="object-position:40% 50%"></div>
+        <div class="arch"><img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş" width="1600" height="900" style="object-position:30% 50%"></div>
+        <a class="lid lid-lg lid-on tl" href="#galeri"><b>12</b><span class="lb">kare mekân</span></a>
       </div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="h-gal">
     <div class="wrap">
-      <div class="gal-head">
+      <div class="gal-head" id="galeri">
         <h2 class="h2" id="h-gal">Galeri</h2>
         <div class="tabs" role="group" aria-label="Galeriyi süz"><button type="button" aria-pressed="true" data-f="all">Tümü <span class="c">12</span></button><button type="button" aria-pressed="false" data-f="salon">Salon <span class="c">7</span></button><button type="button" aria-pressed="false" data-f="mutfak">Açık mutfak <span class="c">2</span></button><button type="button" aria-pressed="false" data-f="teras">Teras <span class="c">3</span></button></div>
       </div>
-      <ul class="gallery" aria-live="polite"><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-servis.jpg" alt="Opal lambaların altında servis tezgâhı" width="1600" height="900" loading="lazy"></div><figcaption><span>Servis tezgâhı</span><span class="meta">Salon</span></figcaption></figure></li><li data-g="mutfak"><figure><div class="gi"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak ve kırmızı karo duvar" width="1600" height="900" loading="lazy"></div><figcaption><span>Bakır kazanlar</span><span class="meta">Açık mutfak</span></figcaption></figure></li><li data-g="teras"><figure><div class="gi"><img src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras önden" width="1600" height="900" loading="lazy"></div><figcaption><span>Şemsiyeli teras</span><span class="meta">Teras</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar ve opal lambalar" width="1600" height="900" loading="lazy"></div><figcaption><span>Çerçeveli duvar</span><span class="meta">Salon</span></figcaption></figure></li><li data-g="mutfak"><figure><div class="gi"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş" width="1600" height="900" loading="lazy"></div><figcaption><span>Kavanoz duvarı</span><span class="meta">Açık mutfak</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-kasa.jpg" alt="KASA tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"></div><figcaption><span>Kasa ve uzun masa</span><span class="meta">Salon</span></figcaption></figure></li><li data-g="teras"><figure><div class="gi"><img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş kapısı" width="1600" height="900" loading="lazy"></div><figcaption><span>Teras girişi</span><span class="meta">Teras</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption><span>Pencere önü</span><span class="meta">Salon</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-bar.jpg" alt="Salon ve bar" width="1600" height="900" loading="lazy"></div><figcaption><span>Bar</span><span class="meta">Salon</span></figcaption></figure></li><li data-g="teras"><figure><div class="gi"><img src="../assets/renders/teras.jpg" alt="Bitkilerle çevrili teras, yandan" width="1600" height="900" loading="lazy"></div><figcaption><span>Bitkili köşe</span><span class="meta">Teras</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption><span>Uzun masa</span><span class="meta">Salon</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş cam cepheli salon" width="1600" height="900" loading="lazy"></div><figcaption><span>Geniş cam cephe</span><span class="meta">Salon</span></figcaption></figure></li></ul>
+      <ul class="gallery" aria-live="polite"><li data-g="salon"><figure><div class="gi ar"><img src="../assets/renders/salon-servis.jpg" alt="Opal lambaların altında servis tezgâhı" width="1600" height="900" loading="lazy"></div><figcaption><span>Servis tezgâhı</span><span class="chip">Salon</span></figcaption></figure></li><li data-g="mutfak"><figure><div class="gi"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak ve kırmızı karo duvar" width="1600" height="900" loading="lazy"></div><figcaption><span>Bakır kazanlar</span><span class="chip">Açık mutfak</span></figcaption></figure></li><li data-g="teras"><figure><div class="gi"><img src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras önden" width="1600" height="900" loading="lazy"></div><figcaption><span>Şemsiyeli teras</span><span class="chip">Teras</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi ar"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar ve opal lambalar" width="1600" height="900" loading="lazy"></div><figcaption><span>Çerçeveli duvar</span><span class="chip">Salon</span></figcaption></figure></li><li data-g="mutfak"><figure><div class="gi"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş" width="1600" height="900" loading="lazy"></div><figcaption><span>Kavanoz duvarı</span><span class="chip">Açık mutfak</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-kasa.jpg" alt="KASA tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"></div><figcaption><span>Kasa ve uzun masa</span><span class="chip">Salon</span></figcaption></figure></li><li data-g="teras"><figure><div class="gi ar"><img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş kapısı" width="1600" height="900" loading="lazy"></div><figcaption><span>Teras girişi</span><span class="chip">Teras</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption><span>Pencere önü</span><span class="chip">Salon</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-bar.jpg" alt="Salon ve bar" width="1600" height="900" loading="lazy"></div><figcaption><span>Bar</span><span class="chip">Salon</span></figcaption></figure></li><li data-g="teras"><figure><div class="gi ar"><img src="../assets/renders/teras.jpg" alt="Bitkilerle çevrili teras, yandan" width="1600" height="900" loading="lazy"></div><figcaption><span>Bitkili köşe</span><span class="chip">Teras</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption><span>Uzun masa</span><span class="chip">Salon</span></figcaption></figure></li><li data-g="salon"><figure><div class="gi"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş cam cepheli salon" width="1600" height="900" loading="lazy"></div><figcaption><span>Geniş cam cephe</span><span class="chip">Salon</span></figcaption></figure></li></ul>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-plan">
+  <section class="band band-round panel-tint" aria-labelledby="h-plan">
     <div class="wrap plan">
       <figure><img src="../assets/renders/kat-plani.jpg" alt="PIAZ kat planı, üstten görünüm" width="1600" height="900" loading="lazy"></figure>
       <div>
-        <p class="kicker">Kat planı</p>
+        <span class="chip chip-white">Kat planı</span>
         <h2 class="h2" id="h-plan">Kapıdan terasa, tek bakışta</h2>
         <p class="body">Girişte kavanoz duvarı karşılar. Sağda açık mutfak ve servis tezgâhı, ortada uzun ceviz masalar, cam cephenin önünde pencere masaları. Dışarıda şemsiyeli teras.</p>
-        <dl class="facts">
-          <dt>İç salon</dt><dd class="num">[İç salon: 00 kişi]</dd>
-          <dt>Teras</dt><dd class="num">[Teras: 00 kişi]</dd>
+        <dl class="cap">
+          <div class="g"><dt>İç salon</dt><dd style="margin:0"><b class="num">[İç salon: 00 kişi]</b></dd></div>
+          <div class="m"><dt>Teras</dt><dd style="margin:0"><b class="num">[Teras: 00 kişi]</b></dd></div>
         </dl>
       </div>
     </div>
   </section>
 
-  <section class="band band-green" aria-labelledby="h-cta">
+  <section class="section" aria-labelledby="h-cta">
     <div class="wrap">
-      <div class="cta-row">
+      <div class="band-green green-panel cta-row">
         <div>
-          <p class="kicker" style="margin-bottom:var(--s3)">Toplu yemek ve özel gün</p>
+          <span class="chip" style="background:var(--lid);margin-bottom:var(--s4)">Toplu yemek ve özel gün</span>
           <h2 class="h2" id="h-cta">Kalabalık bir sofra mı kuruyorsun?</h2>
           <p class="body">Doğum günü, iş yemeği, aile buluşması. Tarihi ve kişi sayısını yaz, uzun masayı ya da terası senin için hazırlayalım.</p>
         </div>
-        <div class="actions"><a class="btn btn-primary" href="iletisim.html">Talep gönder <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></div>
+        <div class="actions"><a class="btn btn-primary" href="iletisim.html">Talep gönder <svg class="ico ico-16"><use href="#i-arrow"/></svg></a><a class="btn btn-secondary" href="tel:+90"><svg class="ico ico-16"><use href="#i-phone"/></svg>[Telefon]</a></div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer on-dark">
+<footer class="footer">
   <div class="wrap">
-    <div class="f-top">
-      <div class="f-brand">
-        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
-        <p>Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</p>
-        <a class="btn btn-primary btn-sm" href="iletisim.html">Masanı ayırt</a>
+    <div class="f-cta">
+      <div>
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="118" height="56">
+        <p class="f-big">Masanı ayırt</p>
       </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
+      </div>
+    </div>
+    <div class="f-top">
       <div class="f-col">
         <h2>Ziyaret</h2>
         <ul><li>[Adres]</li><li>[Telefon]</li><li>[E-posta]</li></ul>
@@ -159,14 +193,20 @@
       </div>
       <div class="f-col">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="f-pages">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
           <li><a href="mekan.html">Mekân</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h2>Takip et</h2>
+        <ul>
           <li><a class="row" href="#"><svg class="ico ico-16"><use href="#i-ig"/></svg>[Instagram]</a></li>
+          <li class="f-tag">Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</li>
         </ul>
       </div>
     </div>
@@ -206,6 +246,12 @@
       var f = b.getAttribute('data-f');
       Array.prototype.forEach.call(bs, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       Array.prototype.forEach.call(items, function (li) { li.hidden = !(f === 'all' || li.getAttribute('data-g') === f); });
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function (c) {
+    c.addEventListener('click', function () {
+      document.querySelector('.tabs [data-f="' + c.getAttribute('data-go') + '"]').click();
+      document.getElementById('galeri').scrollIntoView({ behavior: 'smooth' });
     });
   });
 })();

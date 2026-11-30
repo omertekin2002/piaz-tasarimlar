@@ -12,38 +12,68 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.idea{display:grid;grid-template-columns:5fr 7fr;gap:var(--s16);align-items:start}
-.idea-mark{background:var(--leaf);border-radius:var(--r-panel);padding:var(--s12) var(--s10)}
-.idea-mark img{width:min(280px,100%);height:auto;margin:0 auto}
-.idea-mark p{margin-top:var(--s8);text-align:center}
+.h-head .ph-grid{grid-template-columns:7fr 5fr}
+.h-head .arch{height:clamp(480px,calc(100vh - 220px),620px)}
+.idea{display:grid;grid-template-columns:5fr 7fr;gap:var(--s6);align-items:stretch}
+.idea-mark{margin:0;background:var(--leaf);border-radius:var(--r-panel);padding:var(--s12);display:flex;flex-direction:column;justify-content:space-between;gap:var(--s12)}
+.idea-mark img{width:min(260px,100%);height:auto}
+.idea-mark p{font:700 clamp(32px,3.2vw,44px)/1.02 var(--display);letter-spacing:-.03em;color:var(--green)}
+.idea-r{display:grid;gap:var(--s6);grid-template-rows:1fr auto}
+.idea-r .card{padding:var(--s12);border-radius:var(--r-panel)}
+.idea-r h2{margin-bottom:var(--s5)}
 .idea .body + .body{margin-top:var(--s4)}
-.idea h2{margin-bottom:var(--s5)}
-.idea .facts{margin-top:var(--s8);padding-top:var(--s6);border-top:1px solid var(--line)}
-.idea .todo{margin-top:var(--s5)}
-.mats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s10) var(--s6)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:var(--s6)}
+.tile{border-radius:var(--r-card);padding:var(--s6) var(--s8)}
+.tile dt{font:500 14px/20px var(--sans)}
+.tile dd{margin:var(--s2) 0 0;font:700 32px/1.05 var(--display);letter-spacing:-.02em}
+.tile.g{background:var(--green);color:var(--on-green)}
+.tile.g dt{color:var(--on-green-2)}
+.tile.l{background:var(--leaf);color:var(--green)}
+.idea .todo{grid-column:2;margin-top:calc(var(--s2) * -1)}
+.mats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s6)}
+.mat{background:var(--card);border-radius:var(--r-card);padding:var(--s3) var(--s3) var(--s6)}
 .mat.big{grid-column:span 2}
-.mat figure{margin:0 0 var(--s4);border-radius:var(--r-card);overflow:hidden;background:var(--raised);aspect-ratio:4/3}
+.mat figure{margin:0 0 var(--s5);border-radius:12px;overflow:hidden;background:var(--raised);aspect-ratio:4/3}
+.mat.ar figure{border-radius:50% 50% 12px 12px / 34% 34% 12px 12px}
 .mat.big figure{aspect-ratio:16/10}
+.mat h3,.mat .small{padding:0 var(--s3)}
 .mat img{width:100%;height:100%;object-fit:cover}
-.mat .small{margin-top:var(--s1)}
+.mat .small{margin-top:var(--s2)}
 .mat h3{font-size:26px;letter-spacing:-.02em}
 .mat.big h3{font-size:36px;letter-spacing:-.03em;font-weight:700}
-.note{display:grid;grid-template-columns:6fr 5fr;border-radius:var(--r-panel);overflow:hidden;background:var(--leaf)}
-.note-copy{padding:var(--s16) var(--s12);display:flex;flex-direction:column;justify-content:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s6)}
+.step{padding:var(--s10) var(--s8);border-radius:var(--r-panel);border:1px solid var(--line);background:var(--card)}
+.step .lid{margin-bottom:var(--s8)}
+.step h3{font-size:32px;line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.step .body{margin-top:var(--s4)}
+.note{display:grid;grid-template-columns:5fr 7fr;gap:var(--s6)}
+.note-img{min-height:440px}
+.note-copy{background:var(--leaf);border-radius:var(--r-panel);padding:var(--s16) var(--s12);display:flex;flex-direction:column;justify-content:center}
 .note-copy blockquote{margin:0;font:700 44px/1.05 var(--display);letter-spacing:-.03em;color:var(--green)}
 .note-copy .sign{margin-top:var(--s8);display:flex;align-items:center;gap:var(--s4)}
 .note-copy .sign img{height:32px;width:auto}
-.note-img{position:relative;min-height:420px}
-.note-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 @media (max-width:960px){
-  .idea{grid-template-columns:1fr;gap:var(--s8)}
-  .idea-mark{padding:var(--s10) var(--s6);border-radius:var(--r-card)}
-  .mats{grid-template-columns:1fr 1fr;gap:var(--s8) var(--s4)}
+  .h-head .ph-grid{grid-template-columns:1fr}
+  .h-head .arch{height:420px;border-radius:50% 50% var(--r-card) var(--r-card) / 22% 22% var(--r-card) var(--r-card)}
+  .idea{grid-template-columns:1fr;gap:var(--s4)}
+  .idea-mark,.idea-r .card{padding:var(--s8) var(--s6);border-radius:var(--r-card)}
+  .idea .todo{grid-column:1}
+  .tiles{gap:var(--s3)}
+  .tile{padding:var(--s5)}
+  .tile dd{font-size:22px}
+  .mats{grid-template-columns:1fr 1fr;gap:var(--s3)}
   .mat.big{grid-column:1/-1}
-  .note{grid-template-columns:1fr;border-radius:var(--r-card)}
-  .note-copy{padding:var(--s10) var(--s6)}
-  .note-copy blockquote{font-size:26px}
-  .note-img{min-height:240px;order:-1}
+  .mat{padding:var(--s2) var(--s2) var(--s4)}
+  .mat h3,.mat .small{padding:0 var(--s2)}
+  .mat h3{font-size:20px}
+  .mat.big h3{font-size:28px}
+  .steps{grid-template-columns:1fr;gap:var(--s3)}
+  .step{padding:var(--s8) var(--s6);border-radius:var(--r-card)}
+  .step .lid{margin-bottom:var(--s5)}
+  .note{grid-template-columns:1fr;gap:var(--s4)}
+  .note-img{min-height:320px;border-radius:50% 50% var(--r-card) var(--r-card) / 22% 22% var(--r-card) var(--r-card)}
+  .note-copy{padding:var(--s10) var(--s6);border-radius:var(--r-card)}
+  .note-copy blockquote{font-size:30px}
 }
 </style>
 </head>
@@ -59,6 +89,17 @@
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 17c0-4 1-7 5-9M13 17c0-4 1-7 5-9"/><path d="M5 17h4v-4H5zM13 17h4v-4h-4z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3.5c0 1.2 1 1.3 1 2.5M12 3.5c0 1.2 1 1.3 1 2.5"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M6 3h12l-1.5 17a1.5 1.5 0 0 1-1.5 1.4H9a1.5 1.5 0 0 1-1.5-1.4z"/><path d="M6.6 9h10.8"/></symbol>
+  <symbol id="i-kofte" viewBox="0 0 24 24"><circle cx="7.5" cy="14" r="4"/><circle cx="16.5" cy="14" r="4"/><circle cx="12" cy="7.5" r="4"/></symbol>
+  <symbol id="i-tavuk" viewBox="0 0 24 24"><path d="M14.5 4.5a5 5 0 0 1 5 5c0 3.5-3.5 6-7 6.5l-3 3"/><path d="M14.5 4.5c-3.5 0-6 3-6.5 6.5l-3 3"/><path d="M5 14l-1.5 1.5a1.8 1.8 0 1 0 2.5 2.5 1.8 1.8 0 1 0 2.5 2.5L10 19"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M9 4c0 1.5 1.5 1.5 1.5 3M13.5 4c0 1.5 1.5 1.5 1.5 3"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -74,7 +115,7 @@
         <li><a href="iletisim.html">İletişim</a></li>
       </ul>
     </nav>
-    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon</a>
+    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menüyü aç">
       <svg class="ico ico-m"><use href="#i-menu"/></svg><svg class="ico ico-x"><use href="#i-x"/></svg>
     </button>
@@ -93,56 +134,58 @@
 </header>
 
 <main id="icerik">
-<section class="page-head band-green">
-    <div class="wrap">
-      <div class="ph-copy" style="max-width:52rem">
+<section class="page-head band-green h-head">
+    <div class="wrap ph-grid">
+      <div class="ph-copy">
         <p class="kicker rise">Hikâyemiz</p>
         <h1 class="page-title rise rise-2">Esnaf lokantası, bugünün masasında</h1>
         <p class="lead rise rise-3">Köfte, tavuk ve çorba. Bir lokantanın sofrasına yıllardır ne getirdiyse biz de onu getiriyoruz; sadece masayı biraz ferahlattık.</p>
       </div>
-      <figure class="wide-img"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Uzun ceviz masa ve salon" width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="figure"><div class="arch"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Uzun ceviz masa ve salon" width="1600" height="900" fetchpriority="high"></div></figure>
     </div>
   </section>
 
   <section class="section" aria-labelledby="h-idea">
     <div class="wrap idea">
-      <figure class="idea-mark" style="margin:0">
+      <figure class="idea-mark">
         <img src="../assets/logo/piaz-logo-tagline.png" alt="PIAZ logosu ve Köfte, Tavuk, Çorba yazısı" width="981" height="542">
-        <p class="small">Üç kavanoz: köfte, tavuk, çorba. Gerisi bunların etrafında.</p>
+        <p>Üç kavanoz: köfte, tavuk, çorba. Gerisi bunların etrafında</p>
       </figure>
-      <div>
-        <h2 class="h2" id="h-idea">Fikir</h2>
-        <p class="body">Esnaf lokantası bu şehrin en dürüst sofralarından biri: erken açılır, ocak gün boyu yanar, tabak çabuk gelir. PIAZ bu geleneği bugüne taşıma fikriyle doğdu. Menüyü üç şeyin etrafında kurduk: köfte, tavuk ve çorba.</p>
-        <p class="body">Mekânı da aynı sadelikle düşündük. Kırmızı karo, ceviz, opal lambalar ve duvar boyu turşu kavanozları. Tanıdık bir lokanta hissi, ama ferah ve aydınlık.</p>
-        <dl class="facts">
-          <dt>Kuruluş</dt><dd class="num">[Kuruluş yılı]</dd>
-          <dt>Kurucu</dt><dd>[Kurucu adı]</dd>
+      <div class="idea-r">
+        <div class="card">
+          <h2 class="h2" id="h-idea">Fikir</h2>
+          <p class="body">Esnaf lokantası bu şehrin en dürüst sofralarından biri: erken açılır, ocak gün boyu yanar, tabak çabuk gelir. PIAZ bu geleneği bugüne taşıma fikriyle doğdu. Menüyü üç şeyin etrafında kurduk: köfte, tavuk ve çorba.</p>
+          <p class="body">Mekânı da aynı sadelikle düşündük. Kırmızı karo, ceviz, opal lambalar ve duvar boyu turşu kavanozları. Tanıdık bir lokanta hissi, ama ferah ve aydınlık.</p>
+        </div>
+        <dl class="tiles" style="margin:0">
+          <div class="tile g"><dt>Kuruluş</dt><dd class="num">[Kuruluş yılı]</dd></div>
+          <div class="tile l"><dt>Kurucu</dt><dd>[Kurucu adı]</dd></div>
         </dl>
-        <p class="meta todo">[Kuruluş hikâyesi işletmeden gelecek: nasıl başladı, ilk tencere, ilk kâse.]</p>
       </div>
+      <p class="meta todo">[Kuruluş hikâyesi işletmeden gelecek: nasıl başladı, ilk tencere, ilk kâse.]</p>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-mats">
+  <section class="band band-round panel-tint" aria-labelledby="h-mats">
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <p class="kicker" style="margin-bottom:var(--s3)">Mekânın malzemeleri</p>
+          <span class="chip chip-white" style="margin-bottom:var(--s4)">Mekânın malzemeleri</span>
           <h2 class="h2" id="h-mats">Altı malzeme, bir lokanta hissi</h2>
         </div>
-        <a class="link" href="mekan.html">Galeriye bak <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-secondary btn-sm" href="mekan.html">Galeriye bak</a>
       </div>
-      <ul class="mats"><li class="mat big"><figure><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Kırmızı karo kaplı mutfak duvarı" width="1600" height="900" loading="lazy" style="object-position:50% 50%"></figure><h3 class="h4">Kırmızı karo</h3><p class="small">Mutfak duvarında, eski lokantaların silinip parlayan karosu.</p></li><li class="mat big"><figure><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy" style="object-position:40% 50%"></figure><h3 class="h4">Ceviz</h3><p class="small">Lambride ve uzun masalarda. Sıcak, koyu, dokunulası.</p></li><li class="mat"><figure><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Opal glob lambalar ve çerçeveli duvar" width="1600" height="900" loading="lazy" style="object-position:50% 40%"></figure><h3 class="h4">Opal lamba</h3><p class="small">Süt beyazı glob lambalar. Akşam ışığı yumuşak ve sarı.</p></li><li class="mat"><figure><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfakta bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:78% 60%"></figure><h3 class="h4">Bakır kazan</h3><p class="small">Açık mutfakta, göz önünde. Çorbanın kaynadığı yer.</p></li><li class="mat"><figure><img src="../assets/renders/salon-kasa.jpg" alt="Çizgili mermer zemin ve kasa tezgâhı" width="1600" height="900" loading="lazy" style="object-position:50% 70%"></figure><h3 class="h4">Çizgili mermer</h3><p class="small">Zeminde iki renk, uzun çizgiler. Salonu boydan boya bağlıyor.</p></li><li class="mat"><figure><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli turşu kavanozlarıyla dolu duvar" width="1600" height="900" loading="lazy" style="object-position:25% 50%"></figure><h3 class="h4">Turşu kavanozu</h3><p class="small">Duvar boyu renkli kavanozlar. Bu sitenin renkleri de oradan.</p></li></ul>
+      <ul class="mats"><li class="mat big ar"><figure><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Kırmızı karo kaplı mutfak duvarı" width="1600" height="900" loading="lazy" style="object-position:50% 50%"></figure><h3 class="h4">Kırmızı karo</h3><p class="small">Mutfak duvarında, eski lokantaların silinip parlayan karosu.</p></li><li class="mat big"><figure><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy" style="object-position:40% 50%"></figure><h3 class="h4">Ceviz</h3><p class="small">Lambride ve uzun masalarda. Sıcak, koyu, dokunulası.</p></li><li class="mat"><figure><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Opal glob lambalar ve çerçeveli duvar" width="1600" height="900" loading="lazy" style="object-position:50% 40%"></figure><h3 class="h4">Opal lamba</h3><p class="small">Süt beyazı glob lambalar. Akşam ışığı yumuşak ve sarı.</p></li><li class="mat ar"><figure><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfakta bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:78% 60%"></figure><h3 class="h4">Bakır kazan</h3><p class="small">Açık mutfakta, göz önünde. Çorbanın kaynadığı yer.</p></li><li class="mat"><figure><img src="../assets/renders/salon-kasa.jpg" alt="Çizgili mermer zemin ve kasa tezgâhı" width="1600" height="900" loading="lazy" style="object-position:50% 70%"></figure><h3 class="h4">Çizgili mermer</h3><p class="small">Zeminde iki renk, uzun çizgiler. Salonu boydan boya bağlıyor.</p></li><li class="mat ar"><figure><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli turşu kavanozlarıyla dolu duvar" width="1600" height="900" loading="lazy" style="object-position:25% 50%"></figure><h3 class="h4">Turşu kavanozu</h3><p class="small">Duvar boyu renkli kavanozlar. Bu sitenin renkleri de oradan.</p></li></ul>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-do">
-    <div class="wrap split">
-      <div class="split-intro"><h2 class="h2" id="h-do">Ne yapıyoruz?</h2></div>
-      <ol class="rows">
-        <li><span class="n">1</span><div><h3>Güne çorbayla başlarız</h3><p class="body">Kapı açıldığında ilk kâseler hazırdır. Sabah çorbası bizim için bir alışkanlık.</p></div></li>
-        <li><span class="n">2</span><div><h3>Üç şeye odaklanırız</h3><p class="body">Köfte, tavuk, çorba. Mezeler, tatlılar ve içecekler bu üçünü tamamlamak için orada.</p></div></li>
-        <li><span class="n">3</span><div><h3>Lokanta sofrasını bugüne taşırız</h3><p class="body">Sade, hızlı ve sıcak. Tanıdık tabaklar, ferah bir salonda.</p></div></li>
+  <section class="section" aria-labelledby="h-do">
+    <div class="wrap">
+      <div class="sec-head"><h2 class="h2" id="h-do">Ne yapıyoruz?</h2></div>
+      <ol class="steps">
+        <li class="step"><span class="lid" aria-hidden="true"><b>1</b></span><h3>Güne çorbayla başlarız</h3><p class="body">Kapı açıldığında ilk kâseler hazırdır. Sabah çorbası bizim için bir alışkanlık.</p></li>
+        <li class="step"><span class="lid lid-on leaf" style="position:static" aria-hidden="true"><b>2</b></span><h3>Üç şeye odaklanırız</h3><p class="body">Köfte, tavuk, çorba. Mezeler, tatlılar ve içecekler bu üçünü tamamlamak için orada.</p></li>
+        <li class="step"><span class="lid" style="background:var(--green);box-shadow:none" aria-hidden="true"><b style="color:var(--on-green)">3</b></span><h3>Lokanta sofrasını bugüne taşırız</h3><p class="body">Sade, hızlı ve sıcak. Tanıdık tabaklar, ferah bir salonda.</p></li>
       </ol>
     </div>
   </section>
@@ -150,18 +193,18 @@
   <section class="section" style="padding-top:0">
     <div class="wrap">
       <figure class="note" style="margin:0">
+        <div class="note-img arch"><img src="../assets/renders/teras.jpg" alt="Bitkilerle çevrili teras" width="1600" height="900" loading="lazy"></div>
         <div class="note-copy">
           <blockquote>“[Kurucunun kısa notu işletmeden gelecek.]”</blockquote>
           <figcaption class="sign"><img src="../assets/logo/imza.png" alt="İmza" width="687" height="108"><span class="small">[İmza sahibi]</span></figcaption>
         </div>
-        <div class="note-img"><img src="../assets/renders/teras.jpg" alt="Bitkilerle çevrili teras" width="1600" height="900" loading="lazy"></div>
       </figure>
     </div>
   </section>
 
   <section class="section" style="padding-top:0" aria-labelledby="h-cta">
     <div class="wrap">
-      <div class="panel cta-row">
+      <div class="panel panel-mustard cta-row">
         <div>
           <h2 class="h2" id="h-cta">Hikâyenin kalanı sofrada</h2>
           <p class="body">Bir kâse çorba, bir tabak köfte. Gel, kendin gör.</p>
@@ -175,14 +218,19 @@
   </section>
 </main>
 
-<footer class="footer on-dark">
+<footer class="footer">
   <div class="wrap">
-    <div class="f-top">
-      <div class="f-brand">
-        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
-        <p>Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</p>
-        <a class="btn btn-primary btn-sm" href="iletisim.html">Masanı ayırt</a>
+    <div class="f-cta">
+      <div>
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="118" height="56">
+        <p class="f-big">Masanı ayırt</p>
       </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="iletisim.html">Rezervasyon <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
+      </div>
+    </div>
+    <div class="f-top">
       <div class="f-col">
         <h2>Ziyaret</h2>
         <ul><li>[Adres]</li><li>[Telefon]</li><li>[E-posta]</li></ul>
@@ -193,14 +241,20 @@
       </div>
       <div class="f-col">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="f-pages">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
           <li><a href="mekan.html">Mekân</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h2>Takip et</h2>
+        <ul>
           <li><a class="row" href="#"><svg class="ico ico-16"><use href="#i-ig"/></svg>[Instagram]</a></li>
+          <li class="f-tag">Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</li>
         </ul>
       </div>
     </div>

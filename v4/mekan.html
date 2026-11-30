@@ -26,7 +26,7 @@
       <a href="iletisim.html">İletişim</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <a class="rez" href="iletisim.html"><span class="rez-label">Rezervasyon</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
         <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -44,6 +44,7 @@
     </ul>
     <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
   </nav>
+  <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
 </header>
 
 <main>
@@ -56,7 +57,7 @@
         <p class="meta">Bu sayfadaki görseller iç mimari konsept renderlarıdır.</p>
       </div>
       <figure class="head-media">
-        <img src="../assets/renders/teras-on.jpg" alt="PIAZ’ın şemsiyeli terası, önden" width="1600" height="900" fetchpriority="high">
+        <img class="crop-circle" src="../assets/renders/teras-on.jpg" alt="PIAZ’ın şemsiyeli terası, önden" width="1600" height="900" fetchpriority="high">
       </figure>
     </div>
   </section>
@@ -73,18 +74,18 @@
         </div>
       </div>
       <div class="photo-grid" aria-live="polite">
-        <figure data-a="Salon"><img src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı ve opal glob lambalar" width="1600" height="900" loading="lazy"><figcaption>Servis tezgâhı<span>Salon</span></figcaption></figure>
-        <figure data-a="Açık mutfak"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfak, bakır kazanlar, kırmızı karo ve turşu kavanozu duvarı" width="1600" height="900" loading="lazy"><figcaption>Bakır kazanlar<span>Açık mutfak</span></figcaption></figure>
-        <figure data-a="Teras"><img src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras, önden" width="1600" height="900" loading="lazy"><figcaption>Şemsiyeli teras<span>Teras</span></figcaption></figure>
-        <figure data-a="Salon"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar ve opal lambalar" width="1600" height="900" loading="lazy"><figcaption>Çerçeveli duvar<span>Salon</span></figcaption></figure>
-        <figure data-a="Salon"><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"><figcaption>Cam cephe<span>Salon</span></figcaption></figure>
-        <figure data-a="Açık mutfak"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" loading="lazy"><figcaption>Çorba duvarı<span>Açık mutfak</span></figcaption></figure>
-        <figure data-a="Salon"><img src="../assets/renders/salon-kasa.jpg" alt="KASA tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"><figcaption>Kasa<span>Salon</span></figcaption></figure>
-        <figure data-a="Teras"><img src="../assets/renders/teras.jpg" alt="Teras, yandan, bitkilerle" width="1600" height="900" loading="lazy"><figcaption>Teras ve bitkiler<span>Teras</span></figcaption></figure>
-        <figure data-a="Salon"><img src="../assets/renders/salon-bar.jpg" alt="Salondaki bar tezgâhı" width="1600" height="900" loading="lazy"><figcaption>Bar<span>Salon</span></figcaption></figure>
-        <figure data-a="Salon"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş açıdan pencere önü ve salon" width="1600" height="900" loading="lazy"><figcaption>Pencere önü<span>Salon</span></figcaption></figure>
-        <figure data-a="Teras"><img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş" width="1600" height="900" loading="lazy"><figcaption>Giriş<span>Teras</span></figcaption></figure>
-        <figure data-a="Salon"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa" width="1600" height="900" loading="lazy"><figcaption>Uzun masa<span>Salon</span></figcaption></figure>
+        <figure data-a="Salon"><div class="shape-tile"><img class="crop-q-tl" src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı ve opal glob lambalar" width="1600" height="900" loading="lazy"></div><figcaption>Servis tezgâhı<span>Salon</span></figcaption></figure>
+        <figure data-a="Açık mutfak"><div class="shape-tile"><img class="crop-circle" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfak, bakır kazanlar, kırmızı karo ve turşu kavanozu duvarı" width="1600" height="900" loading="lazy"></div><figcaption>Bakır kazanlar<span>Açık mutfak</span></figcaption></figure>
+        <figure data-a="Teras"><div class="shape-tile"><img class="crop-tomb" src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras, önden" width="1600" height="900" loading="lazy"></div><figcaption>Şemsiyeli teras<span>Teras</span></figcaption></figure>
+        <figure data-a="Salon"><div class="shape-tile"><img class="crop-q-tr" src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar ve opal lambalar" width="1600" height="900" loading="lazy"></div><figcaption>Çerçeveli duvar<span>Salon</span></figcaption></figure>
+        <figure data-a="Salon"><div class="shape-tile"><img class="crop-q-tl" src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption>Cam cephe<span>Salon</span></figcaption></figure>
+        <figure data-a="Açık mutfak"><div class="shape-tile"><img class="crop-circle" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" loading="lazy"></div><figcaption>Çorba duvarı<span>Açık mutfak</span></figcaption></figure>
+        <figure data-a="Salon"><div class="shape-tile"><img class="crop-tomb" src="../assets/renders/salon-kasa.jpg" alt="KASA tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"></div><figcaption>Kasa<span>Salon</span></figcaption></figure>
+        <figure data-a="Teras"><div class="shape-tile"><img class="crop-q-tr" src="../assets/renders/teras.jpg" alt="Teras, yandan, bitkilerle" width="1600" height="900" loading="lazy"></div><figcaption>Teras ve bitkiler<span>Teras</span></figcaption></figure>
+        <figure data-a="Salon"><div class="shape-tile"><img class="crop-q-tl" src="../assets/renders/salon-bar.jpg" alt="Salondaki bar tezgâhı" width="1600" height="900" loading="lazy"></div><figcaption>Bar<span>Salon</span></figcaption></figure>
+        <figure data-a="Salon"><div class="shape-tile"><img class="crop-circle" src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş açıdan pencere önü ve salon" width="1600" height="900" loading="lazy"></div><figcaption>Pencere önü<span>Salon</span></figcaption></figure>
+        <figure data-a="Teras"><div class="shape-tile"><img class="crop-tomb" src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş" width="1600" height="900" loading="lazy"></div><figcaption>Giriş<span>Teras</span></figcaption></figure>
+        <figure data-a="Salon"><div class="shape-tile"><img class="crop-q-tr" src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption>Uzun masa<span>Salon</span></figcaption></figure>
       </div>
     </div>
   </section>
@@ -105,21 +106,30 @@
   </section>
 </main>
 
-<section class="cta-dark" aria-labelledby="toplu-baslik">
+<section class="cta-y" aria-labelledby="toplu-baslik">
+  <div class="cta-art" aria-hidden="true">
+    <svg viewBox="0 0 560 420"><circle cx="420" cy="150" r="84" fill="#d2381f"/><rect x="180" y="236" width="380" height="16" fill="#121212"/><path d="M190 252h370v0a185 185 0 0 1-370 0Z" fill="#2340b5"/></svg>
+  </div>
   <div class="wrap">
-    <div>
+    <div class="cta-copy">
       <h2 class="h2" id="toplu-baslik">Toplu yemek ve özel gün</h2>
       <p class="lead">Bir kutlama, bir iş yemeği ya da kalabalık bir aile sofrası için önceden yaz. Kişi sayısını ve tarihi bildir, seni arayalım.</p>
-    </div>
-    <div class="btn-row">
+      <div class="btn-row">
       <a class="btn btn-primary btn-lg" href="iletisim.html">Talep gönder</a>
-      <a class="btn btn-ghost btn-lg" href="iletisim.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>[Telefon]</a>
+      <a class="btn btn-secondary btn-lg" href="iletisim.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>[Telefon]</a>
+      </div>
     </div>
   </div>
 </section>
 
 <footer class="site-footer">
+  <svg class="foot-shape foot-kofte" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#d2381f"/></svg>
+  <svg class="foot-shape foot-tavuk" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#f6c343"/></svg>
   <div class="wrap">
+    <div class="foot-cta">
+      <a class="foot-big" href="iletisim.html">Masanı ayırt</a>
+      <a class="rez rez-yellow" href="iletisim.html"><span class="rez-label">Rezervasyon talebi</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44">
@@ -135,7 +145,7 @@
       </div>
       <nav class="footer-col" aria-label="Sayfalar">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="two">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
@@ -146,8 +156,8 @@
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© PIAZ [Yıl]</span>
-      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span>© PIAZ [Yıl] · Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="sig"><span>Köfte</span><span class="mk mk-kofte" aria-hidden="true"></span><span>Tavuk</span><span class="mk mk-tavuk" aria-hidden="true"></span><span>Çorba</span><span class="mk mk-corba-paper" aria-hidden="true"></span></span>
     </div>
   </div>
 </footer>

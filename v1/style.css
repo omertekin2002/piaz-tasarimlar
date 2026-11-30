@@ -1304,3 +1304,236 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
   .ticket { left: 12px; bottom: -24px; width: 232px; padding: 16px 20px; }
   .ticket__title { font-size: 22px; }
 }
+
+/* =====================================================================
+   Original devices, restored from the PIAZ design system (v1 reference)
+   ===================================================================== */
+
+:root { --bakir-300: #e0b48d; --ceviz: #4a2e22; }
+
+/* ◆ brand label (p-eyebrow), only where the original had one */
+.eyebrow {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--karo);
+}
+.eyebrow::before { content: ""; width: 6px; height: 6px; background: currentColor; transform: rotate(45deg); flex: none; }
+.walnut .eyebrow, .bordo .eyebrow, .footer .eyebrow, .menu-field .eyebrow, .box--walnut .eyebrow, .contact-card .eyebrow { color: var(--bakir-300); }
+.eyebrow .sep { margin-inline: 0.35em; }
+
+/* ◆ separator (p-sep) */
+.sep { display: inline-block; width: 0.42em; height: 0.42em; background: currentColor; transform: rotate(45deg) translateY(-0.12em); margin-inline: 0.55em; flex: none; }
+.sep-list { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 0; list-style: none; margin: 0; padding: 0; font-size: 15px; }
+.sep-list li + li::before { content: ""; display: inline-block; width: 0.42em; height: 0.42em; background: var(--karo); transform: rotate(45deg) translateY(-0.12em); margin-inline: 0.6em; }
+
+/* Striped marble band (p-karo-band): the floor's çizgili mermer, as in the original */
+.karo, .karo--band {
+  background-color: #ece6de;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23ECE6DE'/%3E%3Cg fill='%23CFC5B8'%3E%3Crect x='0' y='2' width='20' height='2'/%3E%3Crect x='0' y='8' width='20' height='2'/%3E%3Crect x='0' y='14' width='20' height='2'/%3E%3Crect x='20' y='22' width='20' height='2'/%3E%3Crect x='20' y='28' width='20' height='2'/%3E%3Crect x='20' y='34' width='20' height='2'/%3E%3Crect x='22' y='0' width='2' height='20'/%3E%3Crect x='28' y='0' width='2' height='20'/%3E%3Crect x='34' y='0' width='2' height='20'/%3E%3Crect x='2' y='20' width='2' height='20'/%3E%3Crect x='8' y='20' width='2' height='20'/%3E%3Crect x='14' y='20' width='2' height='20'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 28px 28px;
+  border: 0;
+}
+.karo--band { height: 28px; }
+.karo--sm { height: 12px; background-size: 12px 12px; }
+
+/* Framed sign (p-frame): 10px walnut frame, cream margin, thin bordo rule */
+.sign {
+  position: relative;
+  background: var(--cream);
+  padding: 32px;
+  border: 10px solid var(--ceviz);
+  border-radius: 2px;
+  color: var(--text);
+  box-shadow:
+    inset 0 0 0 1px rgba(46, 28, 21, 0.25),
+    inset 0 0 0 7px var(--cream),
+    inset 0 0 0 8px rgba(91, 9, 35, 0.35),
+    0 6px 20px -6px rgba(46, 28, 21, 0.18),
+    0 2px 6px rgba(46, 28, 21, 0.06);
+}
+.sign .h2, .sign h2, .sign h3 { color: var(--bordo); }
+.sign p { color: var(--text-2); }
+.sign--center { text-align: center; justify-items: center; }
+
+/* The printed menu card is a sign */
+.printed, .bordo .printed, .menu-field .sheet { background: transparent; padding: 0; border-radius: 2px; box-shadow: 0 24px 48px -16px rgba(20, 4, 9, 0.45); }
+.printed__paper {
+  background: var(--cream);
+  border: 10px solid var(--ceviz);
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(46, 28, 21, 0.25), inset 0 0 0 7px var(--cream), inset 0 0 0 8px rgba(91, 9, 35, 0.35);
+}
+.printed__inner, .sheet .printed__inner, .inset-menu .printed__inner { margin: 0; border: 0; padding: 40px 40px 28px; }
+.printed__head { text-align: left; border-bottom: 2px solid var(--bordo); padding-bottom: 16px; gap: 8px; }
+.printed .printed__head .h2 { color: var(--bordo); }
+
+/* Menu items (p-menu-item): Figtree 600 names, dotted leaders, bold bordo prices */
+.printed__list .name, .mcat .printed__list .name { font-family: var(--font-sans); font-weight: 600; font-size: 18px; line-height: 24px; }
+.printed__list li, .mcat .printed__list li { padding: 14px 0; }
+.printed__list .dots { border-bottom: 1.5px dotted rgba(42, 26, 22, 0.3); transform: translateY(-5px); }
+.printed__list .price { font-weight: 700; font-size: 17px; color: var(--bordo); }
+.mcat__head { border-bottom: 2px solid var(--bordo); }
+.mcat__head h2 { color: var(--bordo); }
+.mcat__head .n { color: var(--karo); }
+.sheet__cols { column-rule: 1px solid rgba(91, 9, 35, 0.16); }
+
+/* Menu tags (p-tag): small, toned, with icon; squared, not pills */
+.mtags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.mtag { display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px; border-radius: 4px; font: 600 12px/1 var(--font-sans); letter-spacing: 0.01em; }
+.mtag svg { width: 12px; height: 12px; }
+.mtag--acili { background: #f7e3e0; color: #7e161c; }
+.mtag--veg { background: #e9efdd; color: #44601f; }
+.mtag--sef { background: var(--bordo); color: var(--on-bordo); }
+.mtag--ozel { background: transparent; color: #8a522b; box-shadow: inset 0 0 0 1.5px var(--bakir-300); }
+.legend-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-bottom: 40px; padding: 16px 20px; background: var(--card); border-radius: var(--r-card); color: var(--text-2); font-size: 14px; }
+.legend-card .eyebrow { color: var(--text); }
+.legend-card .item { display: inline-flex; align-items: center; gap: 8px; }
+.legend-card .note { margin-left: auto; color: var(--text-3); }
+
+/* Prices (p-price) */
+.price-list .price { color: var(--bakir-300); font-weight: 600; font-size: 17px; }
+.plist .price, .pick-price, .price-tag { font-weight: 600; color: var(--bordo); }
+.bordo .pick-price { color: var(--bakir-300); }
+.price-big { display: grid; justify-items: end; gap: 2px; }
+.price-big span:first-child { font-size: 13px; color: var(--text-3); }
+.price-big strong { font-family: var(--font-sans); font-weight: 700; font-size: 32px; line-height: 1; color: var(--bordo); font-variant-numeric: tabular-nums; }
+
+/* Links (p-link) */
+.link { font-weight: 600; border-bottom: 1.5px solid currentColor; }
+.link:hover { color: var(--karo); border-bottom-color: currentColor; }
+.on-dark .link, .walnut .link { border-bottom-color: currentColor; }
+
+/* Navigation (p-nav): 600 links, karo underline for the current page */
+.nav__links { gap: 32px; }
+.nav__links a { height: 36px; padding: 0; border-radius: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: var(--text); border-bottom: 2px solid transparent; }
+.nav__links a:hover, .nav__links a[aria-current="page"] { background: transparent; color: var(--bordo); border-bottom-color: var(--karo); }
+
+/* Chips (p-chip), squared */
+.catnav a, .tabs a, .filters button { height: 36px; padding: 0 14px; border: 1.5px solid var(--line-strong); border-radius: var(--r-ctl); background: var(--card); font-weight: 600; color: var(--text); }
+.catnav ul, .tabs { gap: 8px; }
+.catnav a:hover, .tabs a:hover, .filters button:hover { background: var(--card); border-color: rgba(42, 26, 22, 0.36); color: var(--text); }
+.catnav a[aria-current="true"], .tabs a[aria-current="page"], .filters button[aria-pressed="true"] { background: var(--walnut); border-color: var(--walnut); color: var(--on-walnut); }
+.bordo .tabs a { background: transparent; border-color: rgba(245, 238, 227, 0.3); color: var(--on-bordo); }
+.bordo .tabs a:hover { background: rgba(245, 238, 227, 0.08); border-color: rgba(245, 238, 227, 0.56); }
+.bordo .tabs a[aria-current="page"] { background: var(--on-bordo); border-color: var(--on-bordo); color: var(--bordo); }
+
+/* Meta lines with ◆ */
+.meta-line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; font-size: 14px; line-height: 20px; color: var(--text-3); }
+.meta-line .ic { margin-right: 6px; }
+.bordo .meta-line, .walnut .meta-line { color: var(--on-bordo-2); }
+
+/* Footer devices */
+.footer h2.eyebrow { font-size: 12px; line-height: 16px; margin-bottom: 12px; }
+.footer__brand .eyebrow { color: var(--bakir-300); }
+.footer__bottom ul { gap: 0; }
+.footer__bottom li + li::before { content: ""; display: inline-block; width: 0.42em; height: 0.42em; background: var(--bakir-300); transform: rotate(45deg) translateY(-0.12em); margin-inline: 0.7em; }
+
+/* Quote ornament (outline diamond) */
+.ornament { display: block; width: 12px; height: 12px; border: 1.5px solid var(--karo); transform: rotate(45deg); margin: 0 auto 8px; }
+.pull { border-left: 0; padding: 24px 0; border-top: 2px solid var(--bordo); border-bottom: 1px solid var(--line-strong); }
+.pull .ornament { margin: 0 0 16px 4px; }
+
+/* Dashed note for content the business will supply */
+.fill-note { padding: 12px 16px; border: 1.5px dashed var(--line-strong); border-radius: var(--r-ctl); font-size: 14px; line-height: 20px; color: var(--text-2); background: var(--card); }
+.fill-note strong { display: block; font-weight: 600; color: var(--text); }
+
+/* Walnut steps (hikâyemiz) */
+.steps3 { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.steps3 li { border-top: 2px solid var(--bakir-300); padding-top: 24px; display: grid; gap: 12px; align-content: start; }
+.steps3 .n { font-family: var(--font-display); font-weight: 700; font-size: 48px; line-height: 1; color: var(--bakir-300); font-variant-numeric: lining-nums proportional-nums; }
+.steps3 h3 { font-family: var(--font-display); font-weight: 600; font-size: 24px; line-height: 1.2; color: var(--on-walnut); }
+.steps3 p { color: var(--on-walnut-2); font-size: 15px; line-height: 23px; }
+
+/* Capacity cards (kat planı) */
+.cap { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cap div { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-card); padding: 14px 16px; display: grid; gap: 4px; }
+.cap dt { font-size: 13px; color: var(--text-3); }
+.cap dd { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 22px; color: var(--bordo); }
+
+/* Check list (mekân CTA) */
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 15px; color: var(--on-bordo); }
+.checks li { display: flex; gap: 10px; align-items: center; }
+.checks .ic { color: var(--bakir-300); }
+
+/* Walnut contact card (iletişim) */
+.contact-card { background: var(--walnut); border-color: var(--walnut); color: var(--on-walnut); }
+.contact-card h2 { color: var(--on-walnut); }
+.contact-card .dl dt { color: var(--bakir-300); }
+.contact-card .dl div { border-bottom-color: var(--line-walnut); }
+.contact-card .dl a { color: var(--on-walnut); }
+
+/* Share chips + copy link */
+.share a, .share button { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 1.5px solid var(--line-strong); border-radius: var(--r-ctl); background: var(--card); font: 600 13px/1 var(--font-sans); color: var(--text); text-decoration: none; cursor: pointer; transition: border-color 0.15s var(--ease); }
+.share a:hover, .share button:hover { border-color: rgba(42, 26, 22, 0.4); color: var(--text); }
+.share { gap: 8px; }
+.share > span { margin-right: 4px; font-weight: 600; color: var(--text); font-size: 14px; }
+
+/* Pager with previous / next */
+.pager { align-items: center; gap: 8px; }
+.pager .step a { width: auto; padding: 0 8px; border: 0; gap: 6px; font-weight: 600; color: var(--text); }
+.pager .step a:hover { background: transparent; color: var(--bordo); }
+.pager .step[aria-disabled="true"] { opacity: 0.4; }
+
+/* Featured "öne çıkan" tag */
+.tag-ozel { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 4px; box-shadow: inset 0 0 0 1.5px var(--bakir-300); color: #8a522b; font: 600 12px/1 var(--font-sans); }
+
+@media (max-width: 900px) {
+  .nav__end .btn--sm { display: inline-flex; height: 36px; padding: 0 12px; font-size: 13px; }
+  .nav__end { gap: 8px; }
+  .printed__inner, .sheet .printed__inner, .inset-menu .printed__inner { padding: 24px 16px 16px; }
+  .printed__list .name, .mcat .printed__list .name { font-size: 16px; line-height: 22px; }
+  .printed__list .price { font-size: 16px; }
+  .sign { padding: 24px 20px; }
+  .legend-card .note { margin-left: 0; }
+  .steps3 { grid-template-columns: 1fr; gap: 28px; }
+  .cap { grid-template-columns: 1fr 1fr; }
+  .price-big { justify-items: start; }
+  .karo--band { height: 20px; background-size: 20px 20px; }
+}
+
+/* Original devices: placements */
+.reserve.walnut { background: var(--walnut); color: var(--on-walnut); padding: 112px 0; }
+.reserve.walnut .h2 { font-size: 72px; color: var(--on-walnut); }
+.reserve.walnut .lead { color: var(--on-walnut-2); }
+.infobox.sign { grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px 24px; margin-top: 48px; border-radius: 2px; }
+.infobox.sign .qr { width: 32px; height: 32px; color: var(--bordo); }
+.infobox.sign .h3 { color: var(--bordo); font-size: 20px; }
+.cta-sign { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px 48px; align-items: center; padding: 48px 56px; }
+.cta-sign .h2 { font-size: 52px; }
+.sep-list--dark { color: var(--on-walnut-2); font-size: 14px; }
+.sep-list--dark li + li::before { background: var(--bakir-300); }
+.steps .n { color: var(--karo); font-weight: 600; }
+.kunye.sign { gap: 16px; padding: 28px 32px; }
+.kunye.sign dl div { border-bottom-color: rgba(91, 9, 35, 0.14); }
+.kunye.sign dt { font-weight: 600; color: var(--text); }
+.article-head__meta span { display: inline-flex; align-items: center; gap: 6px; }
+.sign .eyebrow { color: var(--karo); }
+.sign .dl div { border-bottom-color: rgba(91, 9, 35, 0.14); }
+.legend-card .mtag { flex: none; }
+.row-post .eyebrow { font-size: 11px; }
+.card-post .eyebrow { margin-top: 4px; }
+@media (max-width: 900px) {
+  .reserve.walnut { padding: 72px 0; }
+  .reserve.walnut .h2 { font-size: 40px; }
+  .infobox.sign { grid-template-columns: auto minmax(0, 1fr); }
+  .infobox.sign .btn { grid-column: 1 / -1; }
+  .cta-sign { grid-template-columns: 1fr; padding: 28px 20px; }
+  .cta-sign .h2 { font-size: 36px; }
+}
+.menu-field .infobox.sign { background: var(--cream); border-color: var(--ceviz); }
+.menu-field .infobox.sign .h3 { color: var(--bordo); }
+.menu-field .infobox.sign p { color: var(--text-2); }
+.section__head p.eyebrow, .stack > p.eyebrow { font-size: 12px; line-height: 16px; color: var(--karo); }
+.walnut .stack > p.eyebrow, .bordo .stack > p.eyebrow, .on-dark .stack > p.eyebrow, .walnut .section__head p.eyebrow, .bordo .section__head p.eyebrow { color: var(--bakir-300); }
+.sign .stack > p.eyebrow, .sign.stack > p.eyebrow { color: var(--karo); }
+/* the ◆ label keeps its size wherever it sits */
+.eyebrow.eyebrow.eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; }

@@ -19,6 +19,13 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12.5l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5.5 1-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.2 7 19l1.2-5.6L4 9.6 9.6 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2M14 18h2v2M18 18h2v2h-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16M9 3v4M15 3v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
 </svg>
@@ -63,7 +70,7 @@
   <section class="page-head walnut on-dark">
     <div class="wrap page-head__split">
       <div class="page-head__text enter">
-        <p class="meta">Mekân</p>
+        <p class="eyebrow">Mekân<span class="sep"></span>Galeri</p>
         <h1 class="display">Karo, ceviz ve opal ışık</h1>
         <p class="lead">Kırmızı karo duvarlı açık mutfak, ceviz lambrili salon, girişte turşu kavanozu duvarı ve dışarıda şemsiyeli bir teras. Görseller iç mimari konsept çalışmasından; gerçek çekimler aynı kadrajlarla gelecek.</p>
         <div class="facts"><span class="fact">[İç salon: 00 kişi]</span><span class="fact">[Teras: 00 kişi]</span><span class="fact">Açık mutfak</span></div>
@@ -71,21 +78,20 @@
       <img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş" width="1600" height="900" fetchpriority="high">
     </div>
   </section>
-  <div class="karo karo--band" aria-hidden="true"></div>
 
-  <section class="section section--cream" aria-labelledby="galeri">
+  <section class="section" aria-labelledby="galeri">
     <div class="wrap">
       <div class="section__head">
-        <div>
-          <p class="meta">Galeri</p>
+        <div class="stack" style="gap:16px">
+          <p class="eyebrow">Galeri</p>
           <h2 class="h2" id="galeri">İçeriden ve dışarıdan</h2>
         </div>
-      </div>
-      <div class="filters" role="group" aria-label="Galeri filtresi">
-        <button type="button" data-f="all" aria-pressed="true">Tümü <span class="c">12</span></button>
-        <button type="button" data-f="salon" aria-pressed="false">Salon <span class="c">7</span></button>
-        <button type="button" data-f="mutfak" aria-pressed="false">Açık mutfak <span class="c">2</span></button>
-        <button type="button" data-f="teras" aria-pressed="false">Teras <span class="c">3</span></button>
+        <div class="filters" role="group" aria-label="Galeri filtresi" style="margin:0">
+          <button type="button" data-f="all" aria-pressed="true">Tümü <span class="c">12</span></button>
+          <button type="button" data-f="salon" aria-pressed="false">Salon <span class="c">7</span></button>
+          <button type="button" data-f="mutfak" aria-pressed="false">Açık mutfak <span class="c">2</span></button>
+          <button type="button" data-f="teras" aria-pressed="false">Teras <span class="c">3</span></button>
+        </div>
       </div>
       <ul class="album">
         <li data-a="salon"><figure><img src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı ve opal lambalar" width="1600" height="900" loading="lazy"><figcaption>Servis tezgâhı<span>Salon</span></figcaption></figure></li>
@@ -103,12 +109,13 @@
       </ul>
     </div>
   </section>
+  <div class="karo karo--band" aria-hidden="true"></div>
 
-  <section class="section" aria-labelledby="plan">
+  <section class="section section--cream" aria-labelledby="plan">
     <div class="wrap split">
       <figure class="plan"><img src="../assets/renders/kat-plani.jpg" alt="PIAZ kat planı, üstten görünüm" width="1600" height="900" loading="lazy"></figure>
       <div class="stack">
-        <p class="meta">Kat planı</p>
+        <p class="eyebrow">Kat planı</p>
         <h2 class="h2" id="plan">Girişten terasa</h2>
         <p>Kapıdan girince kavanoz duvarı ve kasa karşılar. Açık mutfak ve servis tezgâhı salonun bir yanında, uzun ceviz masalar cam cephe boyunca. Teras dışarıda, girişin önünde.</p>
         <ol class="steps">
@@ -117,7 +124,7 @@
           <li><span class="n">03</span>İç salon ve uzun masalar</li>
           <li><span class="n">04</span>Şemsiyeli teras</li>
         </ol>
-        <dl class="kv">
+        <dl class="cap">
           <div><dt>İç salon</dt><dd>[İç salon: 00 kişi]</dd></div>
           <div><dt>Teras</dt><dd>[Teras: 00 kişi]</dd></div>
         </dl>
@@ -128,27 +135,36 @@
   <section class="reserve bordo on-dark" aria-labelledby="rez">
     <div class="wrap reserve__grid">
       <div>
-        <h2 class="h2" id="rez">Uzun masa sizin olsun</h2>
+        <p class="eyebrow">Toplu yemek ve özel gün</p>
+        <h2 class="h2" id="rez" style="margin-top:16px">Uzun masa sizin olsun</h2>
         <p class="lead">Doğum günü, iş yemeği, aile sofrası. Kaç kişi geleceğinizi ve tarihi yazın; masa düzenini ve menüyü birlikte planlayalım.</p>
       </div>
-      <div class="reserve__actions">
-        <a class="btn btn--cream" href="iletisim.html">Talep gönder</a>
-        <a class="btn btn--ghost-light" href="iletisim.html"><svg class="ic"><use href="#i-phone"/></svg>[Telefon]</a>
+      <div class="stack" style="gap:24px">
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-tick"/></svg>İç salon ya da teras</li>
+          <li><svg class="ic"><use href="#i-tick"/></svg>[Grup kapasitesi: 00 kişi]</li>
+          <li><svg class="ic"><use href="#i-tick"/></svg>Menü ve saat seninle birlikte</li>
+        </ul>
+        <div class="reserve__actions" style="justify-content:flex-start">
+          <a class="btn btn--cream" href="iletisim.html">Talep gönder</a>
+          <a class="btn btn--ghost-light" href="iletisim.html"><svg class="ic"><use href="#i-phone"/></svg>[Telefon]</a>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<div class="karo karo--band" aria-hidden="true"></div>
+<div class="karo karo--sm" aria-hidden="true"></div>
 <footer class="footer on-walnut">
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
+        <p class="eyebrow">Köfte<span class="sep"></span>Tavuk<span class="sep"></span>Çorba</p>
         <p>Sabah çorbasından akşam köftesine, esnaf lokantası sıcaklığında.</p>
       </div>
       <div>
-        <h2>Ziyaret</h2>
+        <h2 class="eyebrow">Ziyaret</h2>
         <ul>
           <li>[Adres]</li>
           <li><a href="iletisim.html">[Telefon]</a></li>
@@ -157,14 +173,14 @@
         </ul>
       </div>
       <div>
-        <h2>Saatler</h2>
+        <h2 class="eyebrow">Saatler</h2>
         <dl>
           <div><dt>Her gün</dt><dd>[00:00 – 00:00]</dd></div>
           <div><dt>Kahvaltı</dt><dd>[00:00 – 00:00]</dd></div>
         </dl>
       </div>
       <nav class="footer__pages" aria-label="Sayfalar">
-        <h2>Sayfalar</h2>
+        <h2 class="eyebrow">Sayfalar</h2>
         <ul>
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>

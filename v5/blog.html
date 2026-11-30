@@ -17,10 +17,20 @@
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
   <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-soup" viewBox="0 0 24 24"><path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z"/><path d="M7 21h10"/><path d="M8 3c.5 1 .5 2 0 3M12 3c.5 1 .5 2 0 3M16 3c.5 1 .5 2 0 3"/></symbol>
+  <symbol id="i-plate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M7 4h10l-1.5 16h-7z"/><path d="M7.6 10h8.8"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M17 8h1a3 3 0 0 1 0 6h-1"/><path d="M3 8h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z"/><path d="M7 2v3M11 2v3"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
 </svg>
@@ -58,7 +68,8 @@
 <main id="icerik">
   <section class="pagehead" aria-labelledby="page-title">
     <div class="wrap">
-      <div class="rise" style="max-width:44rem">
+      <div class="rise" style="max-width:56rem">
+        <span class="eyebrow">Blog</span>
         <h1 class="display display--page" id="page-title">Lokanta defteri</h1>
         <p class="lead">Çorbalar, köfteler, sabah masası ve mekânın hikâyeleri. Mutfaktan ve salondan notlar.</p>
       </div>
@@ -68,14 +79,16 @@
 
   <section class="section" aria-labelledby="one-title" style="padding-top:64px">
     <div class="wrap">
-      <a class="feature" href="blog-yazi.html">
-        <div class="shot"><img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba kavanozu duvarı" width="1600" height="900"></div>
-        <div class="feature__text">
-          <span class="label">Çorba defteri</span>
-          <h2 id="one-title">Güne çorbayla başlamak</h2>
-          <p class="dim">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
-          <span class="meta">[Tarih] · 4 dk okuma</span>
-          <span class="link">Yazıyı oku <svg class="i"><use href="#i-arrow"/></svg></span>
+      <a class="feature--over" href="blog-yazi.html">
+        <img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba kavanozu duvarı" width="1600" height="900" fetchpriority="high" style="object-position:40% 50%">
+        <div class="feature__body">
+          <div>
+            <span class="eyebrow">Öne çıkan · Çorba defteri</span>
+            <h2 id="one-title">Güne çorbayla başlamak</h2>
+            <p class="dim">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
+            <span class="meta">[Tarih] · 4 dk okuma</span>
+          </div>
+          <span class="btn btn-primary btn-lg">Yazıyı oku <svg class="i"><use href="#i-arrow"/></svg></span>
         </div>
       </a>
     </div>
@@ -84,7 +97,10 @@
   <section class="section" aria-labelledby="son-title">
     <div class="wrap">
       <div class="section__head">
-        <h2 class="title" id="son-title">Son yazılar</h2>
+        <div>
+          
+          <h2 class="title" id="son-title">Son yazılar</h2>
+        </div>
         <p class="meta">Sayfa 1 / [0]</p>
       </div>
       <div class="posts">
@@ -131,14 +147,19 @@
           <span class="meta">[Tarih] · 3 dk okuma</span>
         </a>
       </div>
-      <nav class="pager" aria-label="Sayfalar"><a href="blog.html" aria-current="page">1</a><a href="blog.html">2</a><a href="blog.html">3</a></nav>
+      <nav class="pager" aria-label="Sayfalar"><a class="arr" href="blog.html" aria-label="Önceki sayfa" aria-disabled="true"><svg class="i"><use href="#i-arrow-l"/></svg></a><a href="blog.html" aria-current="page">1</a><a href="blog.html">2</a><a href="blog.html">3</a><a class="arr" href="blog.html" aria-label="Sonraki sayfa"><svg class="i"><use href="#i-arrow"/></svg></a></nav>
     </div>
   </section>
 
   <section class="section" aria-labelledby="defter-title">
     <div class="wrap">
-      <div class="section__head"><h2 class="title" id="defter-title">Beş defter</h2></div>
-      <div class="shelves"><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="" width="1600" height="900" loading="lazy"></div><b>Çorba Defteri</b><span class="meta">4 yazı</span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy"></div><b>Köfte Haritası</b><span class="meta">1 yazı</span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy"></div><b>Kahvaltı</b><span class="meta">1 yazı</span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/salon-servis.jpg" alt="" width="1600" height="900" loading="lazy"></div><b>Mekândan</b><span class="meta">1 yazı</span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/salon-bar.jpg" alt="" width="1600" height="900" loading="lazy"></div><b>Sofra Kültürü</b><span class="meta">2 yazı</span></a></div>
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Kategoriler</span>
+          <h2 class="title" id="defter-title">Beş defter</h2>
+        </div>
+      </div>
+      <div class="shelves"><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="" width="1600" height="900" loading="lazy"></div><span class="shelf__cap"><b>Çorba Defteri</b><span class="meta">4 yazı</span></span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy"></div><span class="shelf__cap"><b>Köfte Haritası</b><span class="meta">1 yazı</span></span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy"></div><span class="shelf__cap"><b>Kahvaltı</b><span class="meta">1 yazı</span></span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/salon-servis.jpg" alt="" width="1600" height="900" loading="lazy"></div><span class="shelf__cap"><b>Mekândan</b><span class="meta">1 yazı</span></span></a><a class="shelf" href="blog-kategori.html"><div class="shot"><img class="evening" src="../assets/renders/salon-bar.jpg" alt="" width="1600" height="900" loading="lazy"></div><span class="shelf__cap"><b>Sofra Kültürü</b><span class="meta">2 yazı</span></span></a></div>
     </div>
   </section>
 </main>
@@ -148,12 +169,13 @@
     <img class="evening" src="../assets/renders/teras-on.jpg" alt="PIAZ terası, şemsiyeli masalar" width="1600" height="900" loading="lazy">
     <div class="wrap">
       <div>
+        <span class="eyebrow">Teras</span>
         <p class="title">Akşam da açığız</p>
         <p class="dim">Çalışma saatleri <span class="num">[00:00 – 00:00]</span></p>
       </div>
       <div class="acts">
-        <a class="btn btn-secondary" href="iletisim.html"><svg class="i"><use href="#i-pin"/></svg>Yol tarifi</a>
-        <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
+        <a class="btn btn-secondary btn-lg" href="iletisim.html"><svg class="i"><use href="#i-pin"/></svg>Yol tarifi</a>
+        <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt <svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </div>
@@ -197,13 +219,11 @@
       </div>
     </div>
     <div class="foot__base">
-      <div>
-        <span>© [Yıl] PIAZ</span>
-        <span>Köfte · tavuk · çorba</span>
-        <a href="#">[KVKK aydınlatma metni]</a>
-      </div>
-      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span>© [Yıl] PIAZ</span>
+      <span class="foot__tag">Köfte · Tavuk · Çorba</span>
+      <a class="u" href="#">[KVKK aydınlatma metni]</a>
     </div>
+    <p class="foot__note">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</p>
   </div>
 </footer>
 

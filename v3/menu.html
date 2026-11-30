@@ -45,6 +45,42 @@
   .mx .ix__name::after { display: none; }
   .mx .ix__name span:first-child { font-size: 17px; }
 }
+
+/* orijinal düzen: dizin üstte iki sütun, kategoriler solda rakam + ad, sağda tablo */
+.mlayout { grid-template-columns: minmax(0, 1fr); gap: 56px; }
+.dizin { position: static; display: grid; grid-template-columns: minmax(220px, 1fr) 3fr; gap: 16px 24px; border-top: 1px solid var(--rule); padding-top: 20px; }
+.dizin > p.body-2 { grid-column: 1; margin-top: 0; }
+.dizin > p.head__label { grid-column: 1; }
+.dizin ul { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; border-top: 0; columns: 2; column-gap: 32px; }
+.dizin li { break-inside: avoid; }
+.dizin a { display: grid; grid-template-columns: 32px 1fr auto; gap: 8px; align-items: baseline; padding: 6px 0; border-bottom: 0; }
+.dizin a span:nth-child(2) { display: flex; align-items: baseline; gap: 12px; font-stretch: 62%; font-weight: 700; text-transform: uppercase; font-size: 24px; line-height: 28px; }
+.dizin a span:nth-child(2)::after { content: ""; flex: 1; min-width: 16px; border-bottom: 1px solid var(--hair); transform: translateY(-6px); }
+.dizin a.is-here span:nth-child(2) { color: var(--accent-ink); border-bottom: 0; }
+.filter { flex-direction: row; align-items: center; gap: 16px; padding: 16px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.filter > .meta { flex: none; }
+.legend .lg { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); }
+.legend { gap: 8px 16px; margin-top: 8px; }
+.mx { display: grid; grid-template-columns: minmax(200px, 1fr) 3fr; gap: 24px; padding-top: 24px; margin-top: 56px; border-top: 1px solid var(--rule); }
+.mx:first-of-type { padding-top: 24px; }
+.mx__head { flex-direction: column; align-items: flex-start; gap: 12px; padding-bottom: 0; }
+.mx__head .numeral { font-size: clamp(88px, 8vw, 128px); }
+.mx__body { min-width: 0; }
+.qrnote { display: grid; grid-template-columns: minmax(200px, 1fr) 3fr; margin-top: 72px; border: 1px solid var(--rule); background: var(--paper-raised); }
+.qrnote__l { display: flex; align-items: center; gap: 12px; padding: 20px; border-right: 1px solid var(--rule); }
+.qrnote__l .qr { width: 28px; height: 28px; }
+.qrnote > p.body-2 { padding: 20px 24px; font-size: 17px; line-height: 26px; color: var(--ink); }
+@media (max-width: 860px) {
+  .dizin { grid-template-columns: minmax(0, 1fr); }
+  .dizin ul { grid-column: 1; grid-row: auto; columns: 1; }
+  .dizin a span:nth-child(2) { font-size: 22px; }
+  .filter { flex-direction: column; align-items: flex-start; }
+  .filter .chips { max-width: 100%; }
+  .mx { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 40px; }
+  .mx__head { flex-direction: row; align-items: flex-end; }
+  .qrnote { grid-template-columns: minmax(0, 1fr); }
+  .qrnote__l { border-right: 0; border-bottom: 1px solid var(--rule); }
+}
 </style>
 </head>
 <body>
@@ -60,7 +96,7 @@
 <header>
   <div class="strip">
     <div class="wrap">
-      <span class="meta meta--on">Köfte, tavuk, çorba</span>
+      <span class="meta meta--on">Köfte — Tavuk — Çorba</span>
       <span class="meta meta--addr">[Adres]</span>
       <span class="meta meta--addr">[Telefon]</span>
       <span class="meta meta--on">Bugün açık · [00:00 – 00:00]</span>
@@ -70,15 +106,15 @@
     <div class="wrap">
       <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53"></a>
       <nav class="nav__links" aria-label="Ana menü">
-        <a href="menu.html" aria-current="page">Menü</a>
-        <a href="kahvalti.html">Kahvaltı</a>
-        <a href="hikayemiz.html">Hikâyemiz</a>
-        <a href="mekan.html">Mekân</a>
-        <a href="blog.html">Blog</a>
-        <a href="iletisim.html">İletişim</a>
+        <a href="menu.html" aria-current="page"><span class="nav__n">01</span>Menü</a>
+        <a href="kahvalti.html"><span class="nav__n">02</span>Kahvaltı</a>
+        <a href="hikayemiz.html"><span class="nav__n">03</span>Hikâyemiz</a>
+        <a href="mekan.html"><span class="nav__n">04</span>Mekân</a>
+        <a href="blog.html"><span class="nav__n">05</span>Blog</a>
+        <a href="iletisim.html"><span class="nav__n">06</span>İletişim</a>
       </nav>
       <div class="nav__end">
-        <a class="btn btn--accent btn--sm" href="iletisim.html">Rezervasyon</a>
+        <a class="btn btn--accent btn--sm nav__rez" href="iletisim.html"><span class="l">Rezervasyon</span><span class="s">Rez.</span> <svg class="i"><use href="#i-arrow"/></svg></a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
           <svg class="i"><use href="#i-menu"/></svg><span>Menü</span>
         </button>
@@ -86,12 +122,13 @@
     </div>
     <div class="nav__panel" id="nav-panel">
       <ul class="wrap">
-        <li><a href="menu.html" aria-current="page">Menü <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="kahvalti.html">Kahvaltı <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="hikayemiz.html">Hikâyemiz <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="mekan.html">Mekân <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="blog.html">Blog <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="iletisim.html">İletişim ve rezervasyon <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="./"><span><span class="nav__n">00</span>Ana sayfa</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="menu.html" aria-current="page"><span><span class="nav__n">01</span>Menü</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="kahvalti.html"><span><span class="nav__n">02</span>Kahvaltı</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="hikayemiz.html"><span><span class="nav__n">03</span>Hikâyemiz</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="mekan.html"><span><span class="nav__n">04</span>Mekân</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="blog.html"><span><span class="nav__n">05</span>Blog</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="iletisim.html"><span><span class="nav__n">06</span>İletişim</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
       </ul>
     </div>
   </div>
@@ -100,6 +137,7 @@
 <main>
 <section class="phead wrap">
     <div class="phead__meta">
+      <span class="meta">01 / Menü</span>
       <span class="meta">10 bölüm · 55 kalem</span>
       <span class="meta">Fiyatlar ₺</span>
     </div>
@@ -108,7 +146,7 @@
       <p class="head__label">Nasıl okunur</p>
       <div class="phead__aside enter enter--2">
         <p class="lead">Mezeden çorbaya, sabahtan akşama. Menüyü bir dizin gibi oku: bölüm numarası, kalem numarası, fiyat.</p>
-        <div class="legend"><span class="meta">İşaretler</span><span class="tag tag--hot">Acılı</span><span class="tag">Vejetaryen</span></div>
+        <div class="legend"><span class="head__label">Lejant</span><span class="lg"><span class="tag tag--hot">Acılı</span> Acı</span><span class="lg"><span class="tag">Vejetaryen</span> Etsiz</span></div>
       </div>
     </div>
   </section>
@@ -118,16 +156,17 @@
       <nav class="dizin" aria-label="Bölümler">
         <p class="head__label" style="padding-top:0">Dizin</p>
         <p class="body-2">Bölüme atla. Sağdaki sayı, o bölümdeki kalem sayısı.</p>
-        <ul><li><a href="#mezeler"><span class="meta">01</span><span>Mezeler</span><span class="meta">8</span></a></li><li><a href="#ara-sicak"><span class="meta">02</span><span>Ara sıcak</span><span class="meta">2</span></a></li><li><a href="#kofteler"><span class="meta">03</span><span>Köfteler</span><span class="meta">6</span></a></li><li><a href="#ozel-gun"><span class="meta">04</span><span>Özel gün köfteleri</span><span class="meta">5</span></a></li><li><a href="#ana-yemek"><span class="meta">05</span><span>Ana yemek</span><span class="meta">6</span></a></li><li><a href="#tatlilar"><span class="meta">06</span><span>Tatlılar</span><span class="meta">5</span></a></li><li><a href="#soguk"><span class="meta">07</span><span>Soğuk içecekler</span><span class="meta">5</span></a></li><li><a href="#sicak"><span class="meta">08</span><span>Sıcak içecekler</span><span class="meta">5</span></a></li><li><a href="#kahvalti"><span class="meta">09</span><span>Kahvaltı</span><span class="meta">3</span></a></li><li><a href="#corbalar"><span class="meta">10</span><span>Çorba çeşitleri</span><span class="meta">10</span></a></li></ul>
+        <ul><li><a href="#mezeler"><span class="meta">01</span><span>Mezeler</span><span class="meta">08</span></a></li><li><a href="#ara-sicak"><span class="meta">02</span><span>Ara sıcak</span><span class="meta">02</span></a></li><li><a href="#kofteler"><span class="meta">03</span><span>Köfteler</span><span class="meta">06</span></a></li><li><a href="#ozel-gun"><span class="meta">04</span><span>Özel gün köfteleri</span><span class="meta">05</span></a></li><li><a href="#ana-yemek"><span class="meta">05</span><span>Ana yemek</span><span class="meta">06</span></a></li><li><a href="#tatlilar"><span class="meta">06</span><span>Tatlılar</span><span class="meta">05</span></a></li><li><a href="#soguk"><span class="meta">07</span><span>Soğuk içecekler</span><span class="meta">05</span></a></li><li><a href="#sicak"><span class="meta">08</span><span>Sıcak içecekler</span><span class="meta">05</span></a></li><li><a href="#kahvalti"><span class="meta">09</span><span>Kahvaltı</span><span class="meta">03</span></a></li><li><a href="#corbalar"><span class="meta">10</span><span>Çorba çeşitleri</span><span class="meta">10</span></a></li></ul>
       </nav>
       <div>
         <div class="filter">
           <p class="meta" id="f-l">Göster</p>
-          <div class="chips chips--scroll" role="group" aria-labelledby="f-l"><button class="chip" type="button" data-f="all" aria-pressed="true">Tümü<span class="n">55</span></button><button class="chip" type="button" data-f="mezeler" aria-pressed="false">Mezeler<span class="n">8</span></button><button class="chip" type="button" data-f="ara-sicak" aria-pressed="false">Ara sıcak<span class="n">2</span></button><button class="chip" type="button" data-f="kofteler" aria-pressed="false">Köfteler<span class="n">6</span></button><button class="chip" type="button" data-f="ozel-gun" aria-pressed="false">Özel gün köfteleri<span class="n">5</span></button><button class="chip" type="button" data-f="ana-yemek" aria-pressed="false">Ana yemek<span class="n">6</span></button><button class="chip" type="button" data-f="tatlilar" aria-pressed="false">Tatlılar<span class="n">5</span></button><button class="chip" type="button" data-f="soguk" aria-pressed="false">Soğuk içecekler<span class="n">5</span></button><button class="chip" type="button" data-f="sicak" aria-pressed="false">Sıcak içecekler<span class="n">5</span></button><button class="chip" type="button" data-f="kahvalti" aria-pressed="false">Kahvaltı<span class="n">3</span></button><button class="chip" type="button" data-f="corbalar" aria-pressed="false">Çorba çeşitleri<span class="n">10</span></button></div>
+          <div class="chips chips--scroll" role="group" aria-labelledby="f-l"><button class="chip" type="button" data-f="all" aria-pressed="true">Tümü<span class="n">55</span></button><button class="chip" type="button" data-f="mezeler" aria-pressed="false">01 Mezeler</button><button class="chip" type="button" data-f="ara-sicak" aria-pressed="false">02 Ara sıcak</button><button class="chip" type="button" data-f="kofteler" aria-pressed="false">03 Köfteler</button><button class="chip" type="button" data-f="ozel-gun" aria-pressed="false">04 Özel gün köfteleri</button><button class="chip" type="button" data-f="ana-yemek" aria-pressed="false">05 Ana yemek</button><button class="chip" type="button" data-f="tatlilar" aria-pressed="false">06 Tatlılar</button><button class="chip" type="button" data-f="soguk" aria-pressed="false">07 Soğuk içecekler</button><button class="chip" type="button" data-f="sicak" aria-pressed="false">08 Sıcak içecekler</button><button class="chip" type="button" data-f="kahvalti" aria-pressed="false">09 Kahvaltı</button><button class="chip" type="button" data-f="corbalar" aria-pressed="false">10 Çorba çeşitleri</button></div>
         </div>
         
       <section class="mx" id="mezeler" data-cat="mezeler" aria-labelledby="h-mezeler">
         <div class="mx__head"><span class="numeral" aria-hidden="true">01</span><div class="mx__t"><h2 class="display display--m" id="h-mezeler"><span class="sr">Bölüm 01: </span>Mezeler</h2><span class="meta">8 kalem</span></div></div>
+        <div class="mx__body">
         
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">01.01</span><span class="ix__name"><span>Pişmiş Kırmızı Biber</span></span><span class="price">000 ₺</span></div>
@@ -139,17 +178,21 @@
 <div class="ix__row"><span class="no">01.07</span><span class="ix__name"><span>Yoğurtlu Biber</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">01.08</span><span class="ix__name"><span>Kimyonlu Frenk Kızartması</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="ara-sicak" data-cat="ara-sicak" aria-labelledby="h-ara-sicak">
         <div class="mx__head"><span class="numeral" aria-hidden="true">02</span><div class="mx__t"><h2 class="display display--m" id="h-ara-sicak"><span class="sr">Bölüm 02: </span>Ara sıcak</h2><span class="meta">2 kalem</span></div></div>
+        <div class="mx__body">
         
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">02.01</span><span class="ix__name"><span>İçli Köfte</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">02.02</span><span class="ix__name"><span>Paçanga Böreği</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="kofteler" data-cat="kofteler" aria-labelledby="h-kofteler">
         <div class="mx__head"><span class="numeral" aria-hidden="true">03</span><div class="mx__t"><h2 class="display display--m" id="h-kofteler"><span class="sr">Bölüm 03: </span>Köfteler</h2><span class="meta">6 kalem</span></div></div>
+        <div class="mx__body">
         
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">03.01</span><span class="ix__name"><span>Köfte</span></span><span class="price">000 ₺</span></div>
@@ -159,9 +202,11 @@
 <div class="ix__row"><span class="no">03.05</span><span class="ix__name"><span>Acılı Köfte</span> <span class="tag tag--hot">Acılı</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">03.06</span><span class="ix__name"><span>Beğendili Köfte</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="ozel-gun" data-cat="ozel-gun" aria-labelledby="h-ozel-gun">
         <div class="mx__head"><span class="numeral" aria-hidden="true">04</span><div class="mx__t"><h2 class="display display--m" id="h-ozel-gun"><span class="sr">Bölüm 04: </span>Özel gün köfteleri</h2><span class="meta">5 kalem</span></div></div>
+        <div class="mx__body">
         <p class="meta mx__note">Beş şehir, beş köfte</p>
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">04.01</span><span class="ix__name"><span>Manisa Kebabı</span></span><span class="price">000 ₺</span></div>
@@ -170,9 +215,11 @@
 <div class="ix__row"><span class="no">04.04</span><span class="ix__name"><span>Pideli Köfte</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">04.05</span><span class="ix__name"><span>Vişneli Köfte</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="ana-yemek" data-cat="ana-yemek" aria-labelledby="h-ana-yemek">
         <div class="mx__head"><span class="numeral" aria-hidden="true">05</span><div class="mx__t"><h2 class="display display--m" id="h-ana-yemek"><span class="sr">Bölüm 05: </span>Ana yemek</h2><span class="meta">6 kalem</span></div></div>
+        <div class="mx__body">
         
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">05.01</span><span class="ix__name"><span>Harbiye Tavuk Izgara</span></span><span class="price">000 ₺</span></div>
@@ -182,9 +229,11 @@
 <div class="ix__row"><span class="no">05.05</span><span class="ix__name"><span>Tereyağlı Kuru Fasulye</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">05.06</span><span class="ix__name"><span>Antrikot Döner</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="tatlilar" data-cat="tatlilar" aria-labelledby="h-tatlilar">
         <div class="mx__head"><span class="numeral" aria-hidden="true">06</span><div class="mx__t"><h2 class="display display--m" id="h-tatlilar"><span class="sr">Bölüm 06: </span>Tatlılar</h2><span class="meta">5 kalem</span></div></div>
+        <div class="mx__body">
         
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">06.01</span><span class="ix__name"><span>Şekerpare</span></span><span class="price">000 ₺</span></div>
@@ -193,9 +242,11 @@
 <div class="ix__row"><span class="no">06.04</span><span class="ix__name"><span>Un Helvası</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">06.05</span><span class="ix__name"><span>Ekmek Kadayıfı</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="soguk" data-cat="soguk" aria-labelledby="h-soguk">
         <div class="mx__head"><span class="numeral" aria-hidden="true">07</span><div class="mx__t"><h2 class="display display--m" id="h-soguk"><span class="sr">Bölüm 07: </span>Soğuk içecekler</h2><span class="meta">5 kalem</span></div></div>
+        <div class="mx__body">
         
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">07.01</span><span class="ix__name"><span>Ayran</span></span><span class="price">000 ₺</span></div>
@@ -204,9 +255,11 @@
 <div class="ix__row"><span class="no">07.04</span><span class="ix__name"><span>Reyhan Şerbeti</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">07.05</span><span class="ix__name"><span>Bal Şerbeti</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="sicak" data-cat="sicak" aria-labelledby="h-sicak">
         <div class="mx__head"><span class="numeral" aria-hidden="true">08</span><div class="mx__t"><h2 class="display display--m" id="h-sicak"><span class="sr">Bölüm 08: </span>Sıcak içecekler</h2><span class="meta">5 kalem</span></div></div>
+        <div class="mx__body">
         
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">08.01</span><span class="ix__name"><span>Sıcak Paluze Çeşitleri</span></span><span class="price">000 ₺</span></div>
@@ -215,18 +268,22 @@
 <div class="ix__row"><span class="no">08.04</span><span class="ix__name"><span>Türk Kahvesi</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">08.05</span><span class="ix__name"><span>Çay</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="kahvalti" data-cat="kahvalti" aria-labelledby="h-kahvalti">
         <div class="mx__head"><span class="numeral" aria-hidden="true">09</span><div class="mx__t"><h2 class="display display--m" id="h-kahvalti"><span class="sr">Bölüm 09: </span>Kahvaltı</h2><span class="meta">3 kalem</span></div></div>
+        <div class="mx__body">
         <p class="meta mx__note">Kahvaltı saatleri · [00:00 – 00:00]</p>
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">09.01</span><span class="ix__name"><span>Balkan Kahvaltısı</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">09.02</span><span class="ix__name"><span>10 Çeşit Sabah Çorbası</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">09.03</span><span class="ix__name"><span>Baharatlı Kemik Suyu Shot</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
       <section class="mx" id="corbalar" data-cat="corbalar" aria-labelledby="h-corbalar">
         <div class="mx__head"><span class="numeral" aria-hidden="true">10</span><div class="mx__t"><h2 class="display display--m" id="h-corbalar"><span class="sr">Bölüm 10: </span>Çorba çeşitleri</h2><span class="meta">10 kalem</span></div></div>
+        <div class="mx__body">
         <p class="meta mx__note">Hangi çorbanın o gün ocakta olduğunu servis ekibine sor</p>
         <div class="ix__head"><span class="meta">No.</span><span class="meta">Ürün</span><span class="meta">Fiyat</span></div>
         <div class="ix__row"><span class="no">10.01</span><span class="ix__name"><span>Lebeniye Çorbası</span></span><span class="price">000 ₺</span></div>
@@ -240,9 +297,10 @@
 <div class="ix__row"><span class="no">10.09</span><span class="ix__name"><span>İşkembe</span></span><span class="price">000 ₺</span></div>
 <div class="ix__row"><span class="no">10.10</span><span class="ix__name"><span>Kelle Paça</span></span><span class="price">000 ₺</span></div>
 
+      </div>
       </section>
-        <div class="note" style="margin-top:64px">
-          <p class="head__label" style="padding-top:0">Not</p>
+        <div class="qrnote">
+          <p class="qrnote__l"><svg class="i qr" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg><span class="head__label">Not / QR ve alerjen</span></p>
           <p class="body-2">QR menü ve alerjen bilgisi için personelimize sor. Çorbaların hangi gün ocakta olduğunu servis ekibi söyler.</p>
         </div>
       </div>
@@ -269,42 +327,44 @@
 
 <footer class="foot on-night">
   <div class="wrap">
-    <div class="foot__top">
-      <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
-      <span class="meta">Köfte, tavuk ve çorba. Sabahları kahvaltı</span>
+    <div class="foot__cta">
+      <a class="foot__big" href="iletisim.html">Masanı ayırt <svg viewBox="0 0 120 40" aria-hidden="true"><path d="M2 20h112M96 4l18 16-18 16"/></svg></a>
+      <p class="meta">Rezervasyon formu ya da telefon: [Telefon]</p>
     </div>
     <div class="foot__grid">
-      <div>
-        <p class="foot__label">Rezervasyon</p>
-        <p class="foot__list">Formdan ya da telefonla: [Telefon]</p>
+      <div class="foot__brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı.</p>
       </div>
       <div>
-        <p class="foot__label">İletişim</p>
+        <p class="foot__label">A / İletişim</p>
         <p class="foot__list">[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
       </div>
       <div class="foot__hours">
-        <p class="foot__label">Saatler</p>
+        <p class="foot__label">B / Saatler</p>
         <div><span>Her gün</span><span class="meta">[00:00 – 00:00]</span></div>
         <div><span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div>
       </div>
       <nav aria-label="Alt menü">
-        <p class="foot__label">Dizin</p>
-        <ul class="foot__list">
-          <li><a href="./">Ana sayfa</a></li>
-          <li><a href="menu.html">Menü</a></li>
-          <li><a href="kahvalti.html">Kahvaltı</a></li>
-          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
-          <li><a href="mekan.html">Mekân</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
+        <p class="foot__label">C / Dizin</p>
+        <ul class="foot__dizin">
+            <li><a href="./"><span>00</span>Ana sayfa</a></li>
+            <li><a href="menu.html"><span>01</span>Menü</a></li>
+            <li><a href="kahvalti.html"><span>02</span>Kahvaltı</a></li>
+            <li><a href="hikayemiz.html"><span>03</span>Hikâyemiz</a></li>
+            <li><a href="mekan.html"><span>04</span>Mekân</a></li>
+            <li><a href="blog.html"><span>05</span>Blog</a></li>
+            <li><a href="iletisim.html"><span>06</span>İletişim</a></li>
         </ul>
       </nav>
     </div>
     <div class="foot__bottom">
       <span class="meta">© PIAZ [Yıl]</span>
-      <span class="meta">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="meta">Köfte — Tavuk — Çorba</span>
       <span class="meta" id="kvkk">[KVKK aydınlatma metni]</span>
     </div>
+    <p class="meta foot__note">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</p>
+    <p class="foot__word" aria-hidden="true">PIAZ</p>
   </div>
 </footer>
 

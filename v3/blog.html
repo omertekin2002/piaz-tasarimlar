@@ -29,6 +29,23 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
   .feat { grid-template-columns: 1fr; gap: 20px; }
   .feat img { height: 220px; }
 }
+
+/* orijinal: öne çıkan yazıda "No. 01" köşe etiketi ve turuncu rakam, dizin satırlarında turuncu numaralar */
+.feat__corner { border-top: 1px solid var(--on-night); padding-top: 8px; }
+.feat .numeral { font-size: clamp(88px, 8vw, 128px); }
+.feat .post__top { gap: 8px; }
+.feat .post__top a.meta { color: var(--on-night); }
+.feat .btn { width: 100%; }
+.prow { grid-template-columns: 88px 240px 1fr auto; }
+.prow > .numeral { font-size: 64px; line-height: 0.85; }
+.prow h3 { font-stretch: 62%; font-weight: 700; text-transform: uppercase; font-size: 32px; line-height: 32px; }
+.prow .post__top a { font-family: var(--mono); font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink); }
+.prow > .link { align-self: end; }
+@media (max-width: 860px) {
+  .prow { grid-template-columns: 1fr; }
+  .prow > .numeral { font-size: 56px; }
+  .prow h3 { font-size: 26px; line-height: 26px; }
+}
 </style>
 </head>
 <body>
@@ -44,7 +61,7 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
 <header>
   <div class="strip">
     <div class="wrap">
-      <span class="meta meta--on">Köfte, tavuk, çorba</span>
+      <span class="meta meta--on">Köfte — Tavuk — Çorba</span>
       <span class="meta meta--addr">[Adres]</span>
       <span class="meta meta--addr">[Telefon]</span>
       <span class="meta meta--on">Bugün açık · [00:00 – 00:00]</span>
@@ -54,15 +71,15 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
     <div class="wrap">
       <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53"></a>
       <nav class="nav__links" aria-label="Ana menü">
-        <a href="menu.html">Menü</a>
-        <a href="kahvalti.html">Kahvaltı</a>
-        <a href="hikayemiz.html">Hikâyemiz</a>
-        <a href="mekan.html">Mekân</a>
-        <a href="blog.html" aria-current="page">Blog</a>
-        <a href="iletisim.html">İletişim</a>
+        <a href="menu.html"><span class="nav__n">01</span>Menü</a>
+        <a href="kahvalti.html"><span class="nav__n">02</span>Kahvaltı</a>
+        <a href="hikayemiz.html"><span class="nav__n">03</span>Hikâyemiz</a>
+        <a href="mekan.html"><span class="nav__n">04</span>Mekân</a>
+        <a href="blog.html" aria-current="page"><span class="nav__n">05</span>Blog</a>
+        <a href="iletisim.html"><span class="nav__n">06</span>İletişim</a>
       </nav>
       <div class="nav__end">
-        <a class="btn btn--accent btn--sm" href="iletisim.html">Rezervasyon</a>
+        <a class="btn btn--accent btn--sm nav__rez" href="iletisim.html"><span class="l">Rezervasyon</span><span class="s">Rez.</span> <svg class="i"><use href="#i-arrow"/></svg></a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
           <svg class="i"><use href="#i-menu"/></svg><span>Menü</span>
         </button>
@@ -70,12 +87,13 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
     </div>
     <div class="nav__panel" id="nav-panel">
       <ul class="wrap">
-        <li><a href="menu.html">Menü <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="kahvalti.html">Kahvaltı <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="hikayemiz.html">Hikâyemiz <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="mekan.html">Mekân <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="blog.html" aria-current="page">Blog <svg class="i"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="iletisim.html">İletişim ve rezervasyon <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="./"><span><span class="nav__n">00</span>Ana sayfa</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="menu.html"><span><span class="nav__n">01</span>Menü</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="kahvalti.html"><span><span class="nav__n">02</span>Kahvaltı</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="hikayemiz.html"><span><span class="nav__n">03</span>Hikâyemiz</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="mekan.html"><span><span class="nav__n">04</span>Mekân</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="blog.html" aria-current="page"><span><span class="nav__n">05</span>Blog</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="iletisim.html"><span><span class="nav__n">06</span>İletişim</span> <svg class="i"><use href="#i-arrow"/></svg></a></li>
       </ul>
     </div>
   </div>
@@ -84,8 +102,9 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
 <main>
 <section class="phead wrap">
     <div class="phead__meta">
+      <span class="meta">05 / Blog</span>
       <span class="meta">9 yazı · 5 kategori</span>
-      <span class="meta">Sayfa 1 / 3</span>
+      <span class="meta">Sayfa 01 / 03</span>
     </div>
     <h1 class="display display--xl enter">Defter<span class="dot" aria-hidden="true">.</span></h1>
     <div class="phead__row">
@@ -97,7 +116,7 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
   <section class="wrap" style="margin-top:48px">
     <nav class="cats" aria-label="Kategoriler">
       <span class="meta">Kategori</span>
-      <div class="chips chips--scroll"><a class="chip" href="blog.html" aria-current="page">Tümü<span class="n">9</span></a><a class="chip" href="blog-kategori.html">Çorba defteri<span class="n">4</span></a><a class="chip" href="blog-kategori.html">Köfte haritası<span class="n">1</span></a><a class="chip" href="blog-kategori.html">Kahvaltı<span class="n">1</span></a><a class="chip" href="blog-kategori.html">Mekândan<span class="n">1</span></a><a class="chip" href="blog-kategori.html">Sofra kültürü<span class="n">2</span></a></div>
+      <div class="chips chips--scroll"><a class="chip" href="blog.html" aria-current="page">Tümü<span class="n">09</span></a><a class="chip" href="blog-kategori.html">Çorba defteri<span class="n">04</span></a><a class="chip" href="blog-kategori.html">Köfte haritası<span class="n">01</span></a><a class="chip" href="blog-kategori.html">Kahvaltı<span class="n">01</span></a><a class="chip" href="blog-kategori.html">Mekândan<span class="n">01</span></a><a class="chip" href="blog-kategori.html">Sofra kültürü<span class="n">02</span></a></div>
     </nav>
   </section>
 
@@ -105,7 +124,9 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
     <article class="feat">
       <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="" width="1600" height="900" fetchpriority="high"></a>
       <div class="feat__body post">
-        <div class="post__top" style="padding:0"><span class="meta">Öne çıkan</span><a href="blog-kategori.html">Çorba defteri</a><span class="meta">[Tarih] · 4 dk</span></div>
+        <div class="corner feat__corner"><span class="meta">Öne çıkan</span><span class="meta">No. 01</span></div>
+        <span class="numeral" aria-hidden="true">01</span>
+        <div class="post__top" style="padding:0"><a class="meta" href="blog-kategori.html">Çorba defteri</a><span class="meta">· [Tarih] · 4 dk</span></div>
         <h2 class="display"><a href="blog-yazi.html">Güne çorbayla başlamak</a></h2>
         <p class="body-2">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
         <div><a class="btn btn--accent" href="blog-yazi.html">Yazıyı oku <svg class="i"><use href="#i-arrow"/></svg></a></div>
@@ -116,11 +137,11 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
 
   <section class="section wrap" aria-labelledby="r-h">
     <div class="head">
-      <p class="head__label">Son yazılar</p>
+      <p class="head__label">Dizin / Son yazılar</p>
       <div class="head__main"><h2 class="display display--l" id="r-h">Defterin<br>geri kalanı</h2></div>
     </div>
     <div class="plist">
-      <article class="prow">
+      <article class="prow"><span class="numeral" aria-hidden="true">02</span>
         <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy"></a>
         <div class="prow__body">
           <div class="post__top"><a href="blog-kategori.html">Köfte haritası</a><span class="meta">[Tarih] · 5 dk</span></div>
@@ -129,7 +150,7 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
         </div>
         <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="prow">
+      <article class="prow"><span class="numeral" aria-hidden="true">03</span>
         <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy"></a>
         <div class="prow__body">
           <div class="post__top"><a href="blog-kategori.html">Kahvaltı</a><span class="meta">[Tarih] · 3 dk</span></div>
@@ -138,7 +159,7 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
         </div>
         <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="prow">
+      <article class="prow"><span class="numeral" aria-hidden="true">04</span>
         <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-servis.jpg" alt="" width="1600" height="900" loading="lazy"></a>
         <div class="prow__body">
           <div class="post__top"><a href="blog-kategori.html">Mekândan</a><span class="meta">[Tarih] · 4 dk</span></div>
@@ -147,7 +168,7 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
         </div>
         <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="prow">
+      <article class="prow"><span class="numeral" aria-hidden="true">05</span>
         <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-bar.jpg" alt="" width="1600" height="900" loading="lazy"></a>
         <div class="prow__body">
           <div class="post__top"><a href="blog-kategori.html">Sofra kültürü</a><span class="meta">[Tarih] · 3 dk</span></div>
@@ -156,7 +177,7 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
         </div>
         <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="prow">
+      <article class="prow"><span class="numeral" aria-hidden="true">06</span>
         <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="" width="1600" height="900" loading="lazy"></a>
         <div class="prow__body">
           <div class="post__top"><a href="blog-kategori.html">Sofra kültürü</a><span class="meta">[Tarih] · 3 dk</span></div>
@@ -165,7 +186,7 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
         </div>
         <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="prow">
+      <article class="prow"><span class="numeral" aria-hidden="true">07</span>
         <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-uzun-masa.jpg" alt="" width="1600" height="900" loading="lazy"></a>
         <div class="prow__body">
           <div class="post__top"><a href="blog-kategori.html">Çorba defteri</a><span class="meta">[Tarih] · 3 dk</span></div>
@@ -176,55 +197,57 @@ a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: 
       </article>
     </div>
     <nav class="pager" aria-label="Sayfalar" style="margin-top:48px">
-      <span class="link is-off" aria-disabled="true"><svg class="i"><use href="#i-left"/></svg> Önceki</span>
+      <span class="pbtn is-off" aria-disabled="true"><svg class="i"><use href="#i-left"/></svg> Önceki</span>
       <div class="pager__nums">
-        <a href="blog.html" aria-current="page">1</a>
-        <a href="blog.html">2</a>
-        <a href="blog.html">3</a>
+        <a href="blog.html" aria-current="page">01</a>
+        <a href="blog.html">02</a>
+        <a href="blog.html">03</a>
       </div>
-      <a class="link" href="blog.html">Sonraki <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="pbtn" href="blog.html">Sonraki <svg class="i"><use href="#i-arrow"/></svg></a>
     </nav>
   </section>
 </main>
 
 <footer class="foot on-night">
   <div class="wrap">
-    <div class="foot__top">
-      <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
-      <span class="meta">Köfte, tavuk ve çorba. Sabahları kahvaltı</span>
+    <div class="foot__cta">
+      <a class="foot__big" href="iletisim.html">Masanı ayırt <svg viewBox="0 0 120 40" aria-hidden="true"><path d="M2 20h112M96 4l18 16-18 16"/></svg></a>
+      <p class="meta">Rezervasyon formu ya da telefon: [Telefon]</p>
     </div>
     <div class="foot__grid">
-      <div>
-        <p class="foot__label">Rezervasyon</p>
-        <p class="foot__list">Formdan ya da telefonla: [Telefon]</p>
+      <div class="foot__brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı.</p>
       </div>
       <div>
-        <p class="foot__label">İletişim</p>
+        <p class="foot__label">A / İletişim</p>
         <p class="foot__list">[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
       </div>
       <div class="foot__hours">
-        <p class="foot__label">Saatler</p>
+        <p class="foot__label">B / Saatler</p>
         <div><span>Her gün</span><span class="meta">[00:00 – 00:00]</span></div>
         <div><span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div>
       </div>
       <nav aria-label="Alt menü">
-        <p class="foot__label">Dizin</p>
-        <ul class="foot__list">
-          <li><a href="./">Ana sayfa</a></li>
-          <li><a href="menu.html">Menü</a></li>
-          <li><a href="kahvalti.html">Kahvaltı</a></li>
-          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
-          <li><a href="mekan.html">Mekân</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
+        <p class="foot__label">C / Dizin</p>
+        <ul class="foot__dizin">
+            <li><a href="./"><span>00</span>Ana sayfa</a></li>
+            <li><a href="menu.html"><span>01</span>Menü</a></li>
+            <li><a href="kahvalti.html"><span>02</span>Kahvaltı</a></li>
+            <li><a href="hikayemiz.html"><span>03</span>Hikâyemiz</a></li>
+            <li><a href="mekan.html"><span>04</span>Mekân</a></li>
+            <li><a href="blog.html"><span>05</span>Blog</a></li>
+            <li><a href="iletisim.html"><span>06</span>İletişim</a></li>
         </ul>
       </nav>
     </div>
     <div class="foot__bottom">
       <span class="meta">© PIAZ [Yıl]</span>
-      <span class="meta">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="meta">Köfte — Tavuk — Çorba</span>
       <span class="meta" id="kvkk">[KVKK aydınlatma metni]</span>
     </div>
+    <p class="meta foot__note">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</p>
+    <p class="foot__word" aria-hidden="true">PIAZ</p>
   </div>
 </footer>
 

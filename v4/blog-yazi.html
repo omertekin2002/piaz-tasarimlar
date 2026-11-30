@@ -26,7 +26,7 @@
       <a href="iletisim.html">İletişim</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <a class="rez" href="iletisim.html"><span class="rez-label">Rezervasyon</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
         <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -44,6 +44,7 @@
     </ul>
     <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
   </nav>
+  <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
 </header>
 
 <main>
@@ -59,12 +60,12 @@
       </div>
     </header>
     <div class="wrap">
-      <figure class="article-hero"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="PIAZ’ın renkli kavanozlarla kaplı ÇORBA duvarı" width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="article-hero"><img class="crop-arch" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="PIAZ’ın renkli kavanozlarla kaplı ÇORBA duvarı" width="1600" height="900" fetchpriority="high"></figure>
       <div class="article">
         <p class="first">Bu memlekette sabah, çoğu zaman bir kâse çorbayla başlar. Erken açılan lokantaların ilk müşterileri işe giden esnaf, gece vardiyasından çıkanlar ve kahvaltıyı sıcak bir şeyle yapmak isteyenlerdir. Biz de PIAZ’da güne aynı şekilde başlıyoruz.</p>
-        <h2>Sabah çorbası bir alışkanlık</h2>
+        <h2 class="b">Sabah çorbası bir alışkanlık</h2>
         <p>Sabah çorbası yeni bir moda değil. Lokanta mutfağında ocak erkenden yanar; mercimek süzülür, tarhana açılır, tavuk suyu kaynar. Kapı açıldığında ilk kâseler hazırdır. Hızlı, doyurucu ve sıcak: güne başlamak için bundan sade bir öğün zor bulunur.</p>
-        <h2>On çeşit, her sabah</h2>
+        <h2 class="b">On çeşit, her sabah</h2>
         <p>Sabah çorbası denince çoğumuzun aklına mercimek gelir. Bizim ocakta ise on çeşit var: Süzme Mercimek ve Ezogelin gibi her günün çorbaları, Lebeniye ve Sütlü Badem gibi daha yumuşak tatlar, Beyran, İşkembe ve Kelle Paça gibi güçlü kâseler. Hangisinin hangi gün ocakta olduğunu menüden ya da servis ekibimizden öğrenebilirsin.</p>
         <blockquote class="pull">Kapı açıldığında ilk kâseler hazırdır</blockquote>
         <aside class="inline-menu" aria-labelledby="menude-baslik">
@@ -78,47 +79,47 @@
           </ul>
           <p class="more"><a class="link" href="menu.html#corbalar">On çorbanın hepsi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         </aside>
-        <h2>Yanında ne olur?</h2>
+        <h2 class="b">Yanında ne olur?</h2>
         <p>Çorbanın yanına limon, pul biber ve taze ekmek yeter. Daha güçlü bir başlangıç isteyenler için Baharatlı Kemik Suyu Shot, uzun bir sabah için Balkan Kahvaltısı var. Kahvaltı saatlerimiz: [00:00 – 00:00].</p>
-        <h2>Bir sonraki yazıda</h2>
+        <h2 class="b">Bir sonraki yazıda</h2>
         <p>Çorba Defteri’nde her çorbayı ayrı ayrı anlatmaya devam edeceğiz. Sıradaki durak: Ezogelin ve adının hikâyesi.</p>
         <div class="share">
           <span class="label">Paylaş</span>
-          <a href="https://wa.me/?text=G%C3%BCne%20%C3%A7orbayla%20ba%C5%9Flamak" rel="noopener" target="_blank">WhatsApp</a>
-          <a href="https://x.com/intent/post?text=G%C3%BCne%20%C3%A7orbayla%20ba%C5%9Flamak" rel="noopener" target="_blank">X</a>
-          <a href="https://www.facebook.com/sharer/sharer.php" rel="noopener" target="_blank">Facebook</a>
-          <button type="button" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Bağlantıyı kopyala</span></button>
+          <a href="https://wa.me/?text=G%C3%BCne%20%C3%A7orbayla%20ba%C5%9Flamak" rel="noopener" target="_blank" aria-label="WhatsApp ile paylaş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg></a>
+          <a href="https://x.com/intent/post?text=G%C3%BCne%20%C3%A7orbayla%20ba%C5%9Flamak" rel="noopener" target="_blank" aria-label="X’te paylaş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
+          <a href="https://www.facebook.com/sharer/sharer.php" rel="noopener" target="_blank" aria-label="Facebook’ta paylaş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.5l.5-3h-3V6.5a.5.5 0 0 1 .5-.5H15z"/></svg></a>
+          <button type="button" id="copy" class="copy" aria-label="Bağlantıyı kopyala"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="sr">Bağlantıyı kopyala</span></button>
         </div>
       </div>
     </div>
   </article>
 
-  <section class="section" style="padding-top:96px" aria-labelledby="ilgili-baslik">
+  <section class="band paper-2" style="margin-top:96px" aria-labelledby="ilgili-baslik">
     <div class="wrap">
       <div class="sec-head with-link">
         <h2 class="h2" id="ilgili-baslik">İlgili yazılar</h2>
         <a class="link" href="blog-kategori.html">Çorba Defteri <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <div class="post-grid">
-        <a class="post" href="blog-yazi.html">
-          <img src="../assets/renders/salon-uzun-masa.jpg" alt="" width="1600" height="900" loading="lazy">
-          <span class="cat-line"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
+      <div class="arch-cards">
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-uzun-masa.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-corba"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
           <h3 class="h3">Ezogelin’in adı nereden geliyor?</h3>
-          <p>Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p>
+          <p class="ex">Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p>
           <span class="meta">[Tarih] · 3 dk okuma</span>
         </a>
-        <a class="post" href="blog-yazi.html">
-          <img src="../assets/renders/salon-kasa.jpg" alt="" width="1600" height="900" loading="lazy">
-          <span class="cat-line"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-kasa.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-corba"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
           <h3 class="h3">Beyran: Sabahın en güçlü kâsesi</h3>
-          <p>Kuzu, pirinç ve sarımsakla gelen, sabahları içilen bir Antep klasiği.</p>
+          <p class="ex">Kuzu, pirinç ve sarımsakla gelen, sabahları içilen bir Antep klasiği.</p>
           <span class="meta">[Tarih] · 4 dk okuma</span>
         </a>
-        <a class="post" href="blog-yazi.html">
-          <img src="../assets/renders/salon-pencere-genis.jpg" alt="" width="1600" height="900" loading="lazy">
-          <span class="cat-line"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
+        <a class="arch-card" href="blog-yazi.html">
+          <img class="crop-arch" src="../assets/renders/salon-pencere-genis.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="cat-caps c-corba"><span class="mk mk-corba" aria-hidden="true"></span>Çorba Defteri</span>
           <h3 class="h3">Lebeniye ve yoğurtlu çorbalar</h3>
-          <p>Yoğurdun çorbadaki yeri: kesilmeden pişirmenin püf noktaları.</p>
+          <p class="ex">Yoğurdun çorbadaki yeri: kesilmeden pişirmenin püf noktaları.</p>
           <span class="meta">[Tarih] · 3 dk okuma</span>
         </a>
       </div>
@@ -127,7 +128,13 @@
 </main>
 
 <footer class="site-footer">
+  <svg class="foot-shape foot-kofte" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#d2381f"/></svg>
+  <svg class="foot-shape foot-tavuk" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#f6c343"/></svg>
   <div class="wrap">
+    <div class="foot-cta">
+      <a class="foot-big" href="iletisim.html">Masanı ayırt</a>
+      <a class="rez rez-yellow" href="iletisim.html"><span class="rez-label">Rezervasyon talebi</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44">
@@ -143,7 +150,7 @@
       </div>
       <nav class="footer-col" aria-label="Sayfalar">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="two">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
@@ -154,8 +161,8 @@
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© PIAZ [Yıl]</span>
-      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span>© PIAZ [Yıl] · Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="sig"><span>Köfte</span><span class="mk mk-kofte" aria-hidden="true"></span><span>Tavuk</span><span class="mk mk-tavuk" aria-hidden="true"></span><span>Çorba</span><span class="mk mk-corba-paper" aria-hidden="true"></span></span>
     </div>
   </div>
 </footer>
@@ -179,7 +186,7 @@
   if (!b) return;
   b.addEventListener('click', function () {
     var s = b.querySelector('span');
-    function done() { s.textContent = 'Kopyalandı'; setTimeout(function () { s.textContent = 'Bağlantıyı kopyala'; }, 2000); }
+    function done() { b.setAttribute('aria-label', 'Kopyalandı'); s.textContent = 'Kopyalandı'; b.title = 'Kopyalandı'; setTimeout(function () { b.setAttribute('aria-label', 'Bağlantıyı kopyala'); s.textContent = 'Bağlantıyı kopyala'; b.title = ''; }, 2000); }
     if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, done); else done();
   });
 })();

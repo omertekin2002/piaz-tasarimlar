@@ -26,7 +26,7 @@
       <a href="iletisim.html">İletişim</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <a class="rez" href="iletisim.html"><span class="rez-label">Rezervasyon</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
         <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -44,6 +44,7 @@
     </ul>
     <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
   </nav>
+  <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
 </header>
 
 <main>
@@ -55,7 +56,7 @@
         <p class="lead">Köfte, tavuk ve çorba. Esnaf lokantası geleneğinin bugünkü hali: erkenden yanan ocak, sıcak gelen tabak, uzun ama dağınık olmayan bir menü.</p>
       </div>
       <figure class="head-media">
-        <img src="../assets/renders/salon-uzun-masa.jpg" alt="PIAZ salonunda uzun ceviz masa" width="1600" height="900" fetchpriority="high">
+        <img class="crop-q-tl" src="../assets/renders/salon-uzun-masa.jpg" alt="PIAZ salonunda uzun ceviz masa" width="1600" height="900" fetchpriority="high">
       </figure>
     </div>
   </section>
@@ -88,32 +89,32 @@
       </div>
       <div class="materials">
         <figure class="material">
-          <div class="crop"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfağın kırmızı karo duvarı" width="1600" height="900" loading="lazy" style="object-position:60% 15%;transform:scale(1.8);transform-origin:60% 15%"></div>
+          <div class="shape-tile"><img class="crop-circle" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfağın kırmızı karo duvarı" width="1600" height="900" loading="lazy" style="object-position:70% 30%"></div>
           <h3>Kırmızı karo</h3>
           <p>Açık mutfağın ve tezgâhın arkasında kırmızı karo duvar.</p>
         </figure>
         <figure class="material">
-          <div class="crop"><img src="../assets/renders/salon-pencere.jpg" alt="Ceviz lambri ve uzun ceviz masa" width="1600" height="900" loading="lazy" style="object-position:50% 50%;transform:scale(1);transform-origin:50% 50%"></div>
+          <div class="shape-tile"><img class="crop-q-tl" src="../assets/renders/salon-pencere.jpg" alt="Ceviz lambri ve uzun ceviz masa" width="1600" height="900" loading="lazy" style="object-position:50% 50%"></div>
           <h3>Ceviz lambri</h3>
           <p>Duvarları saran ceviz lambri ve uzun ceviz masalar.</p>
         </figure>
         <figure class="material">
-          <div class="crop"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Opal glob lambalar ve çerçeveli duvar" width="1600" height="900" loading="lazy" style="object-position:50% 30%;transform:scale(1);transform-origin:50% 30%"></div>
+          <div class="shape-tile"><img class="crop-tomb" src="../assets/renders/salon-cerceve-duvar.jpg" alt="Opal glob lambalar ve çerçeveli duvar" width="1600" height="900" loading="lazy" style="object-position:50% 20%"></div>
           <h3>Opal lamba</h3>
           <p>Salonu yuvarlak opal glob lambalar aydınlatıyor.</p>
         </figure>
         <figure class="material">
-          <div class="crop"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfaktaki bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:70% 55%;transform:scale(2);transform-origin:70% 55%"></div>
+          <div class="shape-tile"><img class="crop-circle" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfaktaki bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:75% 60%"></div>
           <h3>Bakır kazan</h3>
           <p>Açık mutfakta, servis tezgâhının hemen arkasında bakır kazanlar.</p>
         </figure>
         <figure class="material">
-          <div class="crop"><img src="../assets/renders/salon-kasa.jpg" alt="Kasa tezgâhı önünde çizgili mermer zemin" width="1600" height="900" loading="lazy" style="object-position:50% 85%;transform:scale(1.6);transform-origin:50% 85%"></div>
+          <div class="shape-tile"><img class="crop-q-tr" src="../assets/renders/salon-kasa.jpg" alt="Kasa tezgâhı önünde çizgili mermer zemin" width="1600" height="900" loading="lazy" style="object-position:50% 90%"></div>
           <h3>Çizgili mermer</h3>
           <p>Salonun zemininde çizgili mermer.</p>
         </figure>
         <figure class="material">
-          <div class="crop"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Mutfaktaki turşu kavanozu duvarı" width="1600" height="900" loading="lazy" style="object-position:100% 55%;transform:scale(2.2);transform-origin:100% 55%"></div>
+          <div class="shape-tile"><img class="crop-tomb" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Mutfaktaki turşu kavanozu duvarı" width="1600" height="900" loading="lazy" style="object-position:100% 55%"></div>
           <h3>Turşu kavanozu</h3>
           <p>Mutfağın bir duvarı baştan sona turşu kavanozlarıyla dolu.</p>
         </figure>
@@ -142,21 +143,30 @@
   </section>
 </main>
 
-<section class="cta-dark" aria-labelledby="rez-baslik">
+<section class="cta-y" aria-labelledby="rez-baslik">
+  <div class="cta-art" aria-hidden="true">
+    <svg viewBox="0 0 560 420"><circle cx="420" cy="150" r="84" fill="#d2381f"/><rect x="180" y="236" width="380" height="16" fill="#121212"/><path d="M190 252h370v0a185 185 0 0 1-370 0Z" fill="#2340b5"/></svg>
+  </div>
   <div class="wrap">
-    <div>
+    <div class="cta-copy">
       <h2 class="h2" id="rez-baslik">Gerisini sofrada anlatalım</h2>
       <p class="lead">Menüye göz at ya da masanı ayırt; talebin bize ulaşınca seni arayıp onaylayacağız.</p>
-    </div>
-    <div class="btn-row">
+      <div class="btn-row">
       <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
-      <a class="btn btn-ghost btn-lg" href="menu.html">Menüye bak</a>
+      <a class="btn btn-secondary btn-lg" href="menu.html">Menüye bak</a>
+      </div>
     </div>
   </div>
 </section>
 
 <footer class="site-footer">
+  <svg class="foot-shape foot-kofte" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#d2381f"/></svg>
+  <svg class="foot-shape foot-tavuk" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#f6c343"/></svg>
   <div class="wrap">
+    <div class="foot-cta">
+      <a class="foot-big" href="iletisim.html">Masanı ayırt</a>
+      <a class="rez rez-yellow" href="iletisim.html"><span class="rez-label">Rezervasyon talebi</span><span class="rez-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44">
@@ -172,7 +182,7 @@
       </div>
       <nav class="footer-col" aria-label="Sayfalar">
         <h2>Sayfalar</h2>
-        <ul>
+        <ul class="two">
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
           <li><a href="hikayemiz.html">Hikâyemiz</a></li>
@@ -183,8 +193,8 @@
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© PIAZ [Yıl]</span>
-      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span>© PIAZ [Yıl] · Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="sig"><span>Köfte</span><span class="mk mk-kofte" aria-hidden="true"></span><span>Tavuk</span><span class="mk mk-tavuk" aria-hidden="true"></span><span>Çorba</span><span class="mk mk-corba-paper" aria-hidden="true"></span></span>
     </div>
   </div>
 </footer>

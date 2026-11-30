@@ -19,6 +19,13 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 12.5l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5.5 1-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.2 7 19l1.2-5.6L4 9.6 9.6 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2M14 18h2v2M18 18h2v2h-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16M9 3v4M15 3v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
 </svg>
@@ -63,14 +70,16 @@
   <section class="page-head bordo on-dark">
     <div class="wrap page-head__split">
       <div class="page-head__text enter">
-        <p class="meta">Menü</p>
+        <p class="eyebrow">Menü</p>
         <h1 class="display">Bugün ocakta</h1>
         <p class="lead">On kategori, elli beş kalem. Sabahın çorbasından akşamın köftesine, mezeden şerbetli tatlıya kadar menünün tamamı.</p>
+        <p class="meta-line num"><svg class="ic"><use href="#i-clock"/></svg>Her gün [00:00 – 00:00]<span class="sep"></span>Kahvaltı [00:00 – 00:00]</p>
+        <p class="meta-line num">11 köfte<span class="sep"></span>10 çorba<span class="sep"></span>8 meze<span class="sep"></span>5 tatlı</p>
       </div>
       <img src="../assets/renders/salon-kasa.jpg" alt="Kasa tezgâhı ve uzun masa" width="1600" height="900" fetchpriority="high">
     </div>
   </section>
-  <div class="karo karo--band" aria-hidden="true"></div>
+  <div class="karo karo--sm" aria-hidden="true"></div>
 
   <nav class="catnav" aria-label="Menü kategorileri">
     <div class="wrap">
@@ -91,18 +100,16 @@
 
   <section class="section menu-field on-dark" style="padding-top:56px" aria-label="Menünün tamamı">
     <div class="wrap">
-      <div class="legend">
-        <dl>
-          <div><dt>Acılı</dt><dd>acı biberle hazırlanır</dd></div>
-          <div><dt>Vejetaryen</dt><dd>et içermez</dd></div>
-          <div><dt>Şefin önerisi</dt><dd>[İşletme belirleyecek]</dd></div>
-        </dl>
-        <span>[Fiyat ve servis notu]</span>
+      <div class="legend-card">
+        <p class="eyebrow">Etiketler</p>
+        <span class="item"><span class="mtag mtag--acili"><svg aria-hidden="true"><use href="#i-flame"/></svg>Acılı</span>acı biberle hazırlanır</span>
+        <span class="item"><span class="mtag mtag--veg"><svg aria-hidden="true"><use href="#i-leaf"/></svg>Vejetaryen</span>et içermez</span>
+        <span class="item"><span class="mtag mtag--sef"><svg aria-hidden="true"><use href="#i-star"/></svg>Şefin önerisi</span>[İşletme belirleyecek]</span>
+        <span class="note">[Fiyat ve servis notu]</span>
       </div>
 
       <div class="printed sheet">
         <div class="printed__paper">
-          <div class="karo" aria-hidden="true"></div>
           <div class="printed__inner">
             <div class="sheet__cols">
               <section class="mcat" id="mezeler" aria-labelledby="mezeler-t">
@@ -113,11 +120,11 @@
                 </header>
                 <ul class="printed__list">
                 <li><span class="name">Pişmiş Kırmızı Biber</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
-                <li><span class="name">Süzme Cacık<span class="tag">Vejetaryen</span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Süzme Cacık<span class="mtags"><span class="mtag mtag--veg"><svg aria-hidden="true"><use href="#i-leaf"/></svg>Vejetaryen</span></span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
                 <li><span class="name">Sirkeli Çoban Salata</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
                 <li><span class="name">Geleneksel Turşu</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
-                <li><span class="name">Tahinli Piyaz<span class="tag">Vejetaryen</span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
-                <li><span class="name">Acılı Sos<span class="tag">Acılı</span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Tahinli Piyaz<span class="mtags"><span class="mtag mtag--veg"><svg aria-hidden="true"><use href="#i-leaf"/></svg>Vejetaryen</span></span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Acılı Sos<span class="mtags"><span class="mtag mtag--acili"><svg aria-hidden="true"><use href="#i-flame"/></svg>Acılı</span></span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
                 <li><span class="name">Yoğurtlu Biber</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
                 <li><span class="name">Kimyonlu Frenk Kızartması</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
               </ul>
@@ -144,7 +151,7 @@
                 <li><span class="name">Kaşarlı Sarma Köfte</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
                 <li><span class="name">Bademli Sarma Köfte</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
                 <li><span class="name">Fıstıklı Sarma Köfte</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
-                <li><span class="name">Acılı Köfte<span class="tag">Acılı</span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
+                <li><span class="name">Acılı Köfte<span class="mtags"><span class="mtag mtag--acili"><svg aria-hidden="true"><use href="#i-flame"/></svg>Acılı</span></span></span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
                 <li><span class="name">Beğendili Köfte</span><span class="dots" aria-hidden="true"></span><span class="price">000 ₺</span></li>
               </ul>
               </section>
@@ -255,40 +262,43 @@
         </div>
       </div>
 
-      <div class="infobox">
+      <div class="infobox sign">
+        <svg class="qr" aria-hidden="true"><use href="#i-qr"/></svg>
         <div>
           <h2 class="h3">QR menü ve alerjen bilgisi</h2>
           <p>Masadaki QR kodla menüye telefonundan ulaşabilirsin. Alerjen ve içerik bilgisi için personelimize sorun.</p>
         </div>
-        <a class="btn btn--ghost-light" href="iletisim.html">Bize ulaş</a>
+        <a class="btn btn--ghost btn--sm" href="iletisim.html">Bize ulaş</a>
       </div>
     </div>
   </section>
 
-  <section class="reserve reserve--cream" aria-labelledby="rez">
+  <section class="reserve walnut on-dark" aria-labelledby="rez">
     <div class="wrap reserve__grid">
       <div>
-        <h2 class="h2" id="rez">Masanı ayırt</h2>
+        <p class="eyebrow">Rezervasyon</p>
+        <h2 class="h2" id="rez" style="margin-top:16px">Masanı ayırt</h2>
         <p class="lead">İç salon ya da teras. Talebini gönder, seni arayıp onaylayalım.</p>
       </div>
       <div class="reserve__actions">
-        <a class="btn btn--primary" href="iletisim.html">Rezervasyon talebi</a>
+        <a class="btn btn--cream" href="iletisim.html">Rezervasyon talebi</a>
         
       </div>
     </div>
   </section>
 </main>
 
-<div class="karo karo--band" aria-hidden="true"></div>
+<div class="karo karo--sm" aria-hidden="true"></div>
 <footer class="footer on-walnut">
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
         <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
+        <p class="eyebrow">Köfte<span class="sep"></span>Tavuk<span class="sep"></span>Çorba</p>
         <p>Sabah çorbasından akşam köftesine, esnaf lokantası sıcaklığında.</p>
       </div>
       <div>
-        <h2>Ziyaret</h2>
+        <h2 class="eyebrow">Ziyaret</h2>
         <ul>
           <li>[Adres]</li>
           <li><a href="iletisim.html">[Telefon]</a></li>
@@ -297,14 +307,14 @@
         </ul>
       </div>
       <div>
-        <h2>Saatler</h2>
+        <h2 class="eyebrow">Saatler</h2>
         <dl>
           <div><dt>Her gün</dt><dd>[00:00 – 00:00]</dd></div>
           <div><dt>Kahvaltı</dt><dd>[00:00 – 00:00]</dd></div>
         </dl>
       </div>
       <nav class="footer__pages" aria-label="Sayfalar">
-        <h2>Sayfalar</h2>
+        <h2 class="eyebrow">Sayfalar</h2>
         <ul>
           <li><a href="menu.html">Menü</a></li>
           <li><a href="kahvalti.html">Kahvaltı</a></li>
