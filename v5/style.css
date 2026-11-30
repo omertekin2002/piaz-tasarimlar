@@ -1,6 +1,6 @@
 /* PIAZ · Tasarım 5 · Gece
    Akşam ışıkları yanmış lokanta. Sıcak koyu zemin, sessiz arayüz, zenginlik renderlarda.
-   Tek imza: yalnızca "Bugün açık" durumunda yanan opal nokta. */
+   Yazı: Sora (görüntü) + Inter (metin), orijinal Gece tasarımındaki gibi. */
 
 :root {
   /* Sıcak koyu rampa */
@@ -18,8 +18,8 @@
   /* Opal lamba ışığı: nokta ve tek bir anahtar rakam için */
   --opal: #ffd9a0;
 
-  --font: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Sora", "Inter", ui-sans-serif, system-ui, sans-serif;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --fast: 160ms;
@@ -981,15 +981,14 @@ main:has(> .cta:last-child) + .foot { margin-top: 0; }
 
 /* ---------- Özgün parçalar, geri geldi ---------- */
 
-/* Marka etiketi: orijinaldeki opal büyük harf etiket (nokta yok, nokta yalnız "Bugün açık"ta) */
+/* Etiket: yalnızca başlığın söylemediği bilgi için (ör. yazı kategorisi) */
 .eyebrow {
   display: block; margin-bottom: 20px;
   font-size: 12px; line-height: 16px; font-weight: 500;
-  letter-spacing: 0.16em; text-transform: uppercase;
+  letter-spacing: 0;
   color: var(--opal);
 }
 .cta .eyebrow { color: rgba(18, 16, 14, 0.66); }
-.post .label, .post--row .label { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--opal); }
 
 /* Üst menüde etkin sayfa: küçük opal çizgi */
 .nav__links a { position: relative; }
@@ -997,22 +996,6 @@ main:has(> .cta:last-child) + .foot { margin-top: 0; }
   content: ""; position: absolute; left: 50%; bottom: 2px;
   width: 12px; height: 2px; margin-left: -6px; border-radius: 1px;
   background: var(--opal);
-}
-
-/* Açılış köşesindeki "Bugün açık" çipi */
-.hero__row { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
-.status-chip {
-  display: inline-flex; align-items: center; gap: 10px; flex: none;
-  height: 44px; padding: 0 16px;
-  border-radius: 10px;
-  background: rgba(28, 26, 23, 0.82);
-  box-shadow: inset 0 0 0 1px var(--line-strong);
-  font-size: 14px; color: var(--text-2);
-}
-.status-chip b { font-weight: 500; color: var(--text); }
-.status-chip .i { color: var(--text-3); }
-@media (max-width: 860px) {
-  .hero__row { flex-direction: column; align-items: flex-start; gap: 32px; }
 }
 
 /* Üç ayak: üstüne kategori etiketi yazılmış görsel kartlar */
@@ -1060,10 +1043,9 @@ main:has(> .cta:last-child) + .foot { margin-top: 0; }
 .menuline b { color: var(--opal); }
 
 /* Alt bilgi: opal marka etiketleri, ortada slogan */
-.foot h2 { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--opal); }
 .foot__base { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
 .foot__base > :last-child { justify-self: end; }
-.foot__tag { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-3); }
+.foot__tag { color: var(--text-3); }
 .foot__base a.u { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
 .foot__note { padding: 0 0 96px; font-size: 13px; line-height: 20px; color: var(--text-3); }
 .foot__base { padding-bottom: 24px; }
@@ -1196,3 +1178,103 @@ main:has(> .cta:last-child) + .foot { margin-top: 0; }
   .scard { min-height: 0; padding: 20px; gap: 8px; }
   .scard h3 { font-size: 30px; line-height: 32px; }
 }
+
+/* ==========================================================
+   Son tur: özgün yazı aileleri (Sora + Inter), dar içerik,
+   sade parçalar. Bu blok yukarıdaki değerlerin üstüne yazar.
+   ========================================================== */
+:root {
+  --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Sora", "Inter", ui-sans-serif, system-ui, sans-serif; /* görüntü ailesi */
+  --page: 1184px;
+}
+
+/* Görüntü yazısı: Sora 600, sıkı aralık */
+.display, .title, .pcard__fig, .special .row__name, .feature--over h2, .feature__text h2,
+.post--lead h3, .article h2, .menuline p, .shelf__cap b, .aside-menu h3, .subhead, .cinema .price-note b {
+  font-family: var(--serif); font-weight: 600; letter-spacing: -0.035em;
+}
+.display { font-size: 104px; line-height: 0.98; }
+.display--page { font-size: 88px; line-height: 1; }
+.title { font-size: 56px; line-height: 1.04; }
+.title--md { font-size: 44px; line-height: 1.1; }
+.cinema__body .title { font-size: 80px; line-height: 1; max-width: 13ch; }
+.cta .title { font-size: 72px; line-height: 1; max-width: 13ch; }
+.foot__band .title { font-size: 72px; line-height: 1; }
+.band.bleed .title { font-size: 72px; line-height: 1; left: max(var(--gutter), calc(50vw - 592px)); }
+.band.bleed figcaption { right: max(var(--gutter), calc(50vw - 592px)); }
+.cat__intro .title { font-size: 48px; }
+.pcard__fig { font-size: 96px; line-height: 0.9; letter-spacing: -0.05em; }
+.pcard__fig--word { font-size: 72px; }
+.special .row__name { font-size: 32px; line-height: 1.15; letter-spacing: -0.025em; }
+.item h3, .bowls h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 30px; letter-spacing: -0.015em; }
+.feature--over h2 { font-size: 64px; line-height: 1.02; }
+.post--lead h3 { font-size: 36px; line-height: 1.1; }
+.article h2 { font-size: 28px; line-height: 1.2; letter-spacing: -0.025em; }
+.article blockquote { font-family: var(--serif); font-weight: 500; font-size: 32px; line-height: 1.2; letter-spacing: -0.025em; color: var(--text); margin: 48px 0; }
+.note blockquote { font-family: var(--serif); font-weight: 500; font-size: 36px; line-height: 1.2; letter-spacing: -0.025em; max-width: 26ch; }
+.menuline p { font-size: 48px; line-height: 1.1; font-weight: 500; max-width: 24ch; }
+.menuline b { font-weight: 600; color: var(--text); }
+.shelf__cap b { font-size: 20px; line-height: 1.1; letter-spacing: -0.02em; }
+.aside-menu h3 { font-size: 24px; line-height: 30px; letter-spacing: -0.02em; }
+.cinema .price-note b { font-size: 48px; color: var(--text); }
+.subhead { margin: 8px 0 20px; font-size: 28px; line-height: 34px; letter-spacing: -0.025em; }
+.trio .num { font-family: var(--font); font-size: 14px; line-height: 20px; color: var(--text-3); }
+.special .drinks .row__name { font-family: var(--font); font-weight: 400; font-size: 17px; line-height: 24px; letter-spacing: 0; }
+
+@media (max-width: 860px) {
+  .display { font-size: 44px; line-height: 1.02; letter-spacing: -0.035em; }
+  .display--page { font-size: 40px; line-height: 1.04; }
+  .title { font-size: 34px; line-height: 1.08; }
+  .title--md { font-size: 30px; }
+  .cinema__body .title, .cta .title, .foot__band .title { font-size: 40px; line-height: 1.04; }
+  .band.bleed .title { font-size: 36px; }
+  .cat__intro .title { font-size: 32px; }
+  .pcard__fig { font-size: 80px; }
+  .pcard__fig--word { font-size: 60px; }
+  .special .row__name { font-size: 24px; }
+  .item h3, .bowls h3 { font-size: 20px; line-height: 28px; }
+  .feature--over h2 { font-size: 34px; }
+  .post--lead h3 { font-size: 26px; }
+  .article blockquote { font-size: 24px; }
+  .note blockquote { font-size: 26px; }
+  .menuline p { font-size: 30px; }
+  .cinema .price-note b { font-size: 36px; }
+  .subhead { font-size: 24px; line-height: 30px; }
+}
+
+/* Etiketler: büyük harf ve harf aralığı yok */
+.eyebrow { font-size: 15px; line-height: 20px; letter-spacing: 0; text-transform: none; margin-bottom: 16px; }
+.post .label, .post--row .label { font-size: 13px; line-height: 20px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--text-2); }
+.foot h2 { font-size: 14px; line-height: 20px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--text-3); }
+.foot__tag { font-size: 13px; letter-spacing: 0; text-transform: none; }
+.nav__links a[aria-current="page"]::after { background: var(--text); }
+
+/* Kahvaltı: kart ve ikon yerine çizgili sütunlar */
+.kcols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 48px; }
+.kcols > div { display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid var(--line-strong); }
+.kcols h3 { font-size: 20px; line-height: 28px; font-weight: 500; }
+.kcols p { font-size: 15px; line-height: 22px; color: var(--text-2); }
+.kcols .price { margin-top: 8px; font-size: 16px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.kfoot { margin-top: 40px; }
+.shot-block .label { margin-bottom: 12px; }
+.shot-block .title { font-size: 48px; }
+.shot-block .price-note { margin-top: 20px; }
+@media (max-width: 860px) {
+  .kcols { grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
+  .shot-block .title { font-size: 32px; }
+}
+
+/* Mekân galerisi: ilk karede yazı üstte değil, altta */
+.gallery[data-f="all"] figure:first-child figcaption { position: static; padding: 0; background: none; border-radius: 0; align-items: baseline; }
+@media (max-width: 860px) { .gallery[data-f="all"] figure:first-child figcaption { flex-direction: column; padding: 0; } }
+
+/* Kurucunun notu: panel yok */
+.note { max-width: 48rem; }
+.note blockquote { margin-top: 20px; }
+
+/* Paylaş: düz bağlantılar */
+.share a, .share button { box-shadow: none; padding: 0 8px; }
+.mapslot .i { color: var(--text-3); }
+.cta .title { max-width: 16ch; }
+.display, .title, .feature--over h2, .post--lead h3 { text-wrap: balance; }

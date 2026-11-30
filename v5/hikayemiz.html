@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600&family=Inter:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="preload" as="image" href="../assets/renders/salon-cerceve-duvar.jpg" fetchpriority="high">
 </head>
@@ -71,7 +71,6 @@
     <div class="phero__img"><img class="evening" src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar önünde masalar ve opal glob lambalar" width="1600" height="900" fetchpriority="high" style="object-position:50% 50%"></div>
     <div class="phero__body">
       <div class="wrap"><div class="phero__text rise">
-        <span class="eyebrow">Hikâyemiz</span>
         <h1 class="display display--page" id="page-title">Esnaf lokantasının<br>bugünkü hali</h1>
       </div></div>
     </div>
@@ -80,18 +79,17 @@
   <section class="section" aria-labelledby="omurga-title" style="padding-top:64px">
     <div class="wrap special">
       <div>
-        <span class="eyebrow">Fikir</span>
         <h2 class="title title--md" id="omurga-title">Köfte, tavuk, çorba. Bir lokantanın omurgası hep bu üçü oldu</h2>
       </div>
       <div>
         <p class="lead" style="max-width:none">PIAZ, esnaf lokantası geleneğinden çıktı: sabah erkenden yanan ocak, tezgâhta sıcak kâseler, öğlen ızgaranın başında sıra bekleyenler.</p>
         <p class="lead" style="max-width:none;margin-top:20px">Biz bu düzeni bugünün masasına taşıyoruz. Menüde az ama iyi bilinen işler var: on bir çeşit köfte, ızgarada tavuk, on çeşit çorba. Yanında mezeler, şerbetler ve tatlılar.</p>
         <p class="lead muted" style="max-width:none;margin-top:20px">[İşletmeden gelecek: PIAZ'ın kuruluş hikâyesi, 2–3 cümle]</p>
-        <div class="ftiles">
-          <div class="ftile"><span class="eyebrow">Kuruluş</span><p class="num">[Kuruluş yılı]</p></div>
-          <div class="ftile"><span class="eyebrow">Kurucu</span><p>[Kurucu adı]</p></div>
-          <div class="ftile"><span class="eyebrow">Adres</span><p>[Adres]</p></div>
-        </div>
+        <dl class="dl" style="margin-top:40px;padding-top:24px;border-top:1px solid var(--line)">
+          <dt>Kuruluş</dt><dd class="num">[Kuruluş yılı]</dd>
+          <dt>Kurucu</dt><dd>[Kurucu adı]</dd>
+          <dt>Adres</dt><dd>[Adres]</dd>
+        </dl>
       </div>
     </div>
   </section>
@@ -100,18 +98,17 @@
     <div class="wrap">
       <div class="section__head">
         <div>
-          <span class="eyebrow">Mekânın malzemeleri</span>
           <h2 class="title" id="malzeme-title">Altı malzeme, bir lokanta hissi</h2>
           <p class="lead">Kırmızı karodan turşu kavanozuna, mekânı kuran parçalar.</p>
         </div>
       </div>
       <div class="materials">
-        <figure><div class="shot"><span class="badge">01</span><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfakta kırmızı karo duvar" width="1600" height="900" loading="lazy" style="object-position:30% 40%"></div><figcaption><h3>Kırmızı karo</h3><p>Açık mutfağın duvarında. Lokantanın sıcak rengi buradan geliyor.</p></figcaption></figure>
-        <figure><div class="shot"><span class="badge">02</span><img class="evening" src="../assets/renders/salon-pencere.jpg" alt="Uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption><h3>Ceviz</h3><p>Lambride ve uzun masalarda; koyu, sakin bir zemin.</p></figcaption></figure>
-        <figure><div class="shot"><span class="badge">03</span><img class="evening" src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı üstünde opal glob lambalar" width="1600" height="900" loading="lazy" style="object-position:60% 20%"></div><figcaption><h3>Opal lamba</h3><p>Glob lambalar akşam ışığını yumuşak tutuyor.</p></figcaption></figure>
-        <figure><div class="shot"><span class="badge">04</span><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfakta bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:75% 60%"></div><figcaption><h3>Bakır kazan</h3><p>Açık mutfakta, servis tezgâhının arkasında.</p></figcaption></figure>
-        <figure><div class="shot"><span class="badge">05</span><img class="evening" src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda çizgili mermer zemin" width="1600" height="900" loading="lazy" style="object-position:50% 85%"></div><figcaption><h3>Çizgili mermer</h3><p>Zeminde, salon boyunca uzanan çizgiler.</p></figcaption></figure>
-        <figure><div class="shot"><span class="badge">06</span><img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli kavanozlarla dolu duvar" width="1600" height="900" loading="lazy" style="object-position:25% 60%"></div><figcaption><h3>Turşu kavanozu</h3><p>Renkli kavanozlar girişte bir duvarı baştan sona dolduruyor.</p></figcaption></figure>
+        <figure><div class="shot"><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfakta kırmızı karo duvar" width="1600" height="900" loading="lazy" style="object-position:30% 40%"></div><figcaption><h3>Kırmızı karo</h3><p>Açık mutfağın duvarında. Lokantanın sıcak rengi buradan geliyor.</p></figcaption></figure>
+        <figure><div class="shot"><img class="evening" src="../assets/renders/salon-pencere.jpg" alt="Uzun ceviz masa" width="1600" height="900" loading="lazy"></div><figcaption><h3>Ceviz</h3><p>Lambride ve uzun masalarda; koyu, sakin bir zemin.</p></figcaption></figure>
+        <figure><div class="shot"><img class="evening" src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı üstünde opal glob lambalar" width="1600" height="900" loading="lazy" style="object-position:60% 20%"></div><figcaption><h3>Opal lamba</h3><p>Glob lambalar akşam ışığını yumuşak tutuyor.</p></figcaption></figure>
+        <figure><div class="shot"><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfakta bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:75% 60%"></div><figcaption><h3>Bakır kazan</h3><p>Açık mutfakta, servis tezgâhının arkasında.</p></figcaption></figure>
+        <figure><div class="shot"><img class="evening" src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda çizgili mermer zemin" width="1600" height="900" loading="lazy" style="object-position:50% 85%"></div><figcaption><h3>Çizgili mermer</h3><p>Zeminde, salon boyunca uzanan çizgiler.</p></figcaption></figure>
+        <figure><div class="shot"><img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli kavanozlarla dolu duvar" width="1600" height="900" loading="lazy" style="object-position:25% 60%"></div><figcaption><h3>Turşu kavanozu</h3><p>Renkli kavanozlar girişte bir duvarı baştan sona dolduruyor.</p></figcaption></figure>
       </div>
     </div>
   </section>
@@ -120,7 +117,7 @@
     <div class="wrap">
       <div class="band bleed">
         <img class="evening" src="../assets/renders/salon-pencere-genis.jpg" alt="Cam cephe boyunca uzanan salon" width="1600" height="900" loading="lazy">
-        <h2 class="title" id="uc-title"><span class="eyebrow">Ne yapıyoruz</span>Üç iş, her gün</h2>
+        <h2 class="title" id="uc-title">Üç iş, her gün</h2>
       </div>
       <div class="trio">
         <div><span class="num">01</span><h3>Ocakta köfte ve tavuk</h3><p>Altı klasik ve beş özel gün köftesi, Harbiye Tavuk Izgara ve kanat. Menünün omurgası bunlar.</p></div>
@@ -132,9 +129,8 @@
 
   <section class="section" aria-labelledby="not-title">
     <div class="wrap">
-      <div class="note note--panel">
-        <h2 class="eyebrow" id="not-title">Kurucunun notu</h2>
-        <span class="qmark" aria-hidden="true">“</span>
+      <div class="note">
+        <h2 class="label" id="not-title">Kurucunun notu</h2>
         <blockquote>[Kurucunun notu: işletmeden gelecek, 2–3 cümle]</blockquote>
         <img src="../assets/logo/imza-light.png" alt="İmza" width="305" height="48" loading="lazy">
         <p class="meta">[İmza sahibi]</p>
@@ -145,7 +141,6 @@
   <section class="cta" aria-labelledby="son-title">
     <div class="wrap cta__in">
       <div>
-        
         <h2 class="title" id="son-title">Hikâyenin geri kalanı sofrada</h2>
         <p class="lead">Köfte, tavuk ve çorba. Sabahları kahvaltı, gün boyu lokanta sofrası.</p>
       </div>
@@ -159,7 +154,6 @@
     <img class="evening" src="../assets/renders/teras-on.jpg" alt="PIAZ terası, şemsiyeli masalar" width="1600" height="900" loading="lazy">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Teras</span>
         <p class="title">Akşam da açığız</p>
         <p class="dim">Çalışma saatleri <span class="num">[00:00 – 00:00]</span></p>
       </div>
@@ -210,7 +204,7 @@
     </div>
     <div class="foot__base">
       <span>© [Yıl] PIAZ</span>
-      <span class="foot__tag">Köfte · Tavuk · Çorba</span>
+      <span class="foot__tag">Köfte · tavuk · çorba</span>
       <a class="u" href="#">[KVKK aydınlatma metni]</a>
     </div>
     <p class="foot__note">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</p>

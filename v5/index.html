@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600&family=Inter:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="preload" as="image" href="../assets/renders/salon-servis.jpg" fetchpriority="high">
 </head>
@@ -70,9 +70,7 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__img"><img class="evening" src="../assets/renders/salon-servis.jpg" alt="PIAZ salonu: servis tezgâhı ve opal glob lambalar" width="1600" height="900" fetchpriority="high"></div>
     <div class="wrap hero__body">
-      <div class="hero__row">
         <div class="hero__text rise">
-          <span class="eyebrow">Köfte · Tavuk · Çorba</span>
           <h1 class="display" id="hero-title">Lamba yanık,<br>ocak sıcak</h1>
           <p class="lead">Köfte, tavuk ve çorba üzerine kurulu bir lokanta. Sabah çorbayla açılıyor, gün boyu ızgaranın başında devam ediyoruz.</p>
           <div class="hero__acts">
@@ -80,8 +78,6 @@
             <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt <svg class="i"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
-        <p class="status-chip"><span class="dot" aria-hidden="true"></span><b>Bugün açık</b> <span class="num">[00:00 – 00:00]</span></p>
-      </div>
     </div>
   </section>
 
@@ -89,7 +85,6 @@
     <div class="wrap">
       <div class="section__head">
         <div>
-          <span class="eyebrow">Üç ayak</span>
           <h2 class="title" id="ayak-title">Menü üç şeyin üstünde durur</h2>
           <p class="lead">Esnaf lokantası geleneğinin bugünkü hali: az ama iyi bilinen işler, her gün aynı ocakta.</p>
         </div>
@@ -129,36 +124,30 @@
   <section class="cinema" aria-labelledby="sabah-title">
     <img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba kavanozu duvarı ve giriş kapısı" width="1600" height="900" loading="lazy" style="object-position:40% 45%">
     <div class="wrap cinema__body">
-      <div>
-        <span class="eyebrow">Kahvaltı</span>
-        <h2 class="title" id="sabah-title">Sabah, bir kâse çorbayla başlar</h2>
-        <p class="status-chip" style="margin-top:32px"><svg class="i"><use href="#i-clock"/></svg>Kahvaltı saatleri <span class="num">[00:00 – 00:00]</span></p>
-      </div>
-      <p class="fig"><strong>10</strong><span>çeşit sabah çorbası, kapı açıldığında ocakta</span></p>
+      <h2 class="title" id="sabah-title">Sabah, bir kâse çorbayla başlar</h2>
     </div>
   </section>
   <section aria-label="Kahvaltı menüsü">
     <div class="wrap">
-      <div class="kcards">
-        <div class="kcard"><svg class="i"><use href="#i-soup"/></svg><h3>10 Çeşit Sabah Çorbası</h3><p>Lebeniye'den Beyran'a, on çorbanın hepsi sabah ocakta</p><span class="price">000 ₺</span></div>
-        <div class="kcard"><svg class="i"><use href="#i-plate"/></svg><h3>Balkan Kahvaltısı</h3><span class="price">000 ₺</span></div>
-        <div class="kcard"><svg class="i"><use href="#i-glass"/></svg><h3>Baharatlı Kemik Suyu Shot</h3><span class="price">000 ₺</span></div>
+      <div class="kcols">
+        <div><h3>10 Çeşit Sabah Çorbası</h3><p>Lebeniye'den Beyran'a, on çorbanın hepsi sabah ocakta</p><span class="price">000 ₺</span></div>
+        <div><h3>Balkan Kahvaltısı</h3><span class="price">000 ₺</span></div>
+        <div><h3>Baharatlı Kemik Suyu Shot</h3><span class="price">000 ₺</span></div>
       </div>
-      <div class="kfoot"><a class="btn btn-secondary" href="kahvalti.html">Kahvaltı sayfasına git</a></div>
+      <div class="kfoot"><p class="meta">Kahvaltı saatleri <span class="num">[00:00 – 00:00]</span></p><a class="btn btn-secondary" href="kahvalti.html">Kahvaltı sayfasına git</a></div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="ozel-title">
     <div class="wrap">
-      <div class="section__head">
-        <div>
-          <span class="eyebrow">Menüden öne çıkanlar</span>
+      <div class="special">
+        <div class="special__intro">
           <h2 class="title" id="ozel-title">Özel gün köfteleri</h2>
           <p class="lead">Menümüzdeki beş özel gün köftesinin her biri bir şehrin sofrasından geliyor.</p>
+          <a class="link" href="menu.html#ozel-gun">Tüm menü <svg class="i"><use href="#i-arrow"/></svg></a>
         </div>
-        <a class="btn btn-secondary" href="menu.html#ozel-gun">Tüm menü</a>
+        <ul class="rows"><li class="row"><h3 class="row__name">Manisa Kebabı</h3><span class="row__price">000 ₺</span></li><li class="row"><h3 class="row__name">Tire Köfte</h3><span class="row__price">000 ₺</span></li><li class="row"><h3 class="row__name">Akçaabat Köfte</h3><span class="row__price">000 ₺</span></li><li class="row"><h3 class="row__name">Pideli Köfte</h3><span class="row__price">000 ₺</span></li><li class="row"><h3 class="row__name">Vişneli Köfte</h3><span class="row__price">000 ₺</span></li></ul>
       </div>
-      <ul class="scards" style="margin-top:0"><li class="scard"><span class="meta num">01</span><div><h3>Manisa Kebabı</h3><p class="price">000 ₺</p></div></li><li class="scard"><span class="meta num">02</span><div><h3>Tire Köfte</h3><p class="price">000 ₺</p></div></li><li class="scard"><span class="meta num">03</span><div><h3>Akçaabat Köfte</h3><p class="price">000 ₺</p></div></li><li class="scard"><span class="meta num">04</span><div><h3>Pideli Köfte</h3><p class="price">000 ₺</p></div></li><li class="scard"><span class="meta num">05</span><div><h3>Vişneli Köfte</h3><p class="price">000 ₺</p></div></li></ul>
 
       <div class="menuline" role="group" aria-labelledby="sayi-title">
         <h2 id="sayi-title">Menü, rakamlarla</h2>
@@ -171,7 +160,6 @@
     <img class="evening" src="../assets/renders/salon-pencere-genis.jpg" alt="Cam cephe boyunca uzanan salon" width="1600" height="900" loading="lazy">
     <div class="wrap cinema__body">
       <div>
-        <span class="eyebrow">Mekân</span>
         <h2 class="title" id="mekan-title">Kırmızı karo, ceviz, opal ışık</h2>
         <a class="link" href="mekan.html">Galeriye git <svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
@@ -192,7 +180,6 @@
     <div class="wrap">
       <div class="section__head">
         <div>
-          <span class="eyebrow">Blog</span>
           <h2 class="title" id="defter-title">Lokanta defterinden</h2>
         </div>
         <a class="link" href="blog.html">Tüm yazılar <svg class="i"><use href="#i-arrow"/></svg></a>
@@ -232,7 +219,6 @@
   <section class="cta" aria-labelledby="masa-title">
     <div class="wrap cta__in">
       <div>
-        <span class="eyebrow">Rezervasyon</span>
         <h2 class="title" id="masa-title">Bu akşam için bir masa?</h2>
         <p class="lead">Rezervasyon talebini bırak, seni arayıp onaylayalım. Kalabalık sofralar için de buradayız.</p>
       </div>
@@ -246,7 +232,6 @@
     <img class="evening" src="../assets/renders/teras-on.jpg" alt="PIAZ terası, şemsiyeli masalar" width="1600" height="900" loading="lazy">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Teras</span>
         <p class="title">Akşam da açığız</p>
         <p class="dim">Çalışma saatleri <span class="num">[00:00 – 00:00]</span></p>
       </div>
@@ -297,7 +282,7 @@
     </div>
     <div class="foot__base">
       <span>© [Yıl] PIAZ</span>
-      <span class="foot__tag">Köfte · Tavuk · Çorba</span>
+      <span class="foot__tag">Köfte · tavuk · çorba</span>
       <a class="u" href="#">[KVKK aydınlatma metni]</a>
     </div>
     <p class="foot__note">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</p>
