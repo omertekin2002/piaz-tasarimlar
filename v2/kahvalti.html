@@ -9,33 +9,39 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.k-hero .ph-grid{grid-template-columns:5fr 6fr}
-.soup-price{margin-top:var(--s6);display:flex;align-items:baseline;gap:var(--s3)}
-.soup-price b{font:500 32px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.duo{display:grid;grid-template-columns:7fr 5fr;gap:var(--s6)}
-.duo .feature{background:var(--green);color:var(--on-green);border-radius:var(--r-panel);padding:var(--s12);display:flex;flex-direction:column}
-.duo .feature .kicker{color:var(--on-green-2)}
-.duo .feature h2{color:var(--on-green);margin-top:var(--s3)}
-.duo .feature .body{color:var(--on-green-2);margin-top:var(--s4);max-width:30rem}
-.duo .card{padding:var(--s12);display:flex;flex-direction:column}
-.duo .card h2{margin-top:var(--s3)}
-.duo .card .body{margin-top:var(--s4)}
-.duo .foot{margin-top:auto;padding-top:var(--s10);display:flex;align-items:center;justify-content:space-between;gap:var(--s4)}
-.duo .foot b{font:500 24px/1 var(--sans);font-variant-numeric:tabular-nums}
-.on-dark .link{color:var(--on-green);border-color:rgba(255,253,248,.4)}
-.on-dark .link:hover{border-color:var(--on-green)}
+.k-hero .ph-grid{grid-template-columns:6fr 5fr}
+.k-hero .arch{height:clamp(520px,calc(100vh - 200px),680px)}
+.k-hero .arch img{object-position:26% 50%}
+.k-hero .meta-row li{color:var(--green)}
+.soup-head{display:flex;align-items:center;gap:var(--s6)}
+.soup-head h2{font-size:clamp(40px,4.4vw,64px);line-height:.96;letter-spacing:-.035em}
+.soup-price{margin-top:var(--s8);display:flex;align-items:baseline;gap:var(--s3)}
+.soup-price b{font:700 40px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--green)}
+.duo{display:grid;grid-template-columns:7fr 5fr;gap:var(--s6);align-items:stretch}
+.duo .feature{border-radius:var(--r-panel);padding:var(--s16);display:flex;flex-direction:column}
+.duo .feature h2{margin-top:var(--s4);font-size:clamp(48px,5.4vw,80px);line-height:.94;letter-spacing:-.04em}
+.duo .feature .body{margin-top:var(--s5);max-width:30rem;font-size:18px;line-height:28px}
+.duo .card{padding:var(--s12);display:flex;flex-direction:column;background:var(--leaf);border:0}
+.duo .card h2{margin-top:var(--s4)}
+.duo .card .body{margin-top:var(--s4);color:var(--leaf-ink-2)}
+.duo .foot{margin-top:auto;padding-top:var(--s12);display:flex;align-items:center;justify-content:space-between;gap:var(--s4)}
+.duo .foot b{font:700 36px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.duo .card .foot b{color:var(--green)}
 .side-note{display:grid;grid-template-columns:7fr 5fr;gap:var(--s12);align-items:center}
 .side-note figure{margin:0;border-radius:var(--r-panel);overflow:hidden;aspect-ratio:16/10;background:var(--raised)}
 .side-note img{width:100%;height:100%;object-fit:cover}
-.side-note .body{margin-top:var(--s4);max-width:26rem}
+.side-note .body{margin-top:var(--s5);max-width:26rem;font-size:18px;line-height:28px}
 .side-note .link{margin-top:var(--s6)}
 @media (max-width:960px){
   .k-hero .ph-grid{grid-template-columns:1fr}
+  .k-hero .arch{height:420px;border-radius:50% 50% var(--r-card) var(--r-card) / 22% 22% var(--r-card) var(--r-card)}
+  .soup-head h2{font-size:36px}
   .duo,.side-note{grid-template-columns:1fr;gap:var(--s6)}
-  .duo .feature,.duo .card{padding:var(--s8) var(--s6)}
+  .duo .feature,.duo .card{padding:var(--s10) var(--s6);border-radius:var(--r-card)}
+  .duo .feature h2{font-size:44px}
   .side-note figure{border-radius:var(--r-card)}
 }
 </style>
@@ -86,7 +92,7 @@
 </header>
 
 <main id="icerik">
-<section class="page-head k-hero">
+<section class="page-head band-leaf k-hero">
     <div class="wrap ph-grid">
       <div class="ph-copy">
         <p class="kicker rise">Kahvaltı</p>
@@ -96,19 +102,18 @@
           <a class="btn btn-primary" href="iletisim.html">Sabah için masa ayırt <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-secondary" href="menu.html">Tüm menü</a>
         </div>
-        <ul class="hero-meta" style="list-style:none;padding:0;margin:var(--s8) 0 0"><li class="small" style="display:inline-flex;align-items:center;gap:var(--s2)"><svg class="ico ico-16" style="color:var(--ink-3)"><use href="#i-clock"/></svg>Kahvaltı saatleri [00:00 – 00:00]</li></ul>
+        <ul class="meta-row"><li><svg class="ico ico-16"><use href="#i-clock"/></svg>Kahvaltı saatleri [00:00 – 00:00]</li></ul>
       </div>
-      <figure class="jar">
-        <div class="jar-glass"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" fetchpriority="high"></div>
-        <figcaption class="meta"><span>Girişteki kavanoz duvarı</span><span>Konsept render</span></figcaption>
+      <figure class="figure">
+        <div class="arch"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" fetchpriority="high"></div>
       </figure>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-soup">
+  <section class="section" aria-labelledby="h-soup">
     <div class="wrap split">
       <div class="split-intro">
-        <h2 class="h2" id="h-soup">10 Çeşit Sabah Çorbası</h2>
+        <div class="soup-head"><h2 id="h-soup">10 Çeşit Sabah Çorbası</h2></div>
         <p class="body">Hangisinin hangi gün ocakta olduğunu servis ekibimizden öğrenebilirsin.</p>
         <p class="soup-price"><b>000 ₺</b><span class="meta">bir kâse</span></p>
       </div>
@@ -118,7 +123,7 @@
 
   <section class="section" style="padding-top:0">
     <div class="wrap duo">
-      <article class="feature on-dark">
+      <article class="feature band-green">
         <p class="kicker">Kahvaltı tabağı</p>
         <h2 class="h2">Balkan Kahvaltısı</h2>
         <p class="body">Uzun bir sabah için. Çorbanın yanına da olur, tek başına da.</p>
@@ -126,7 +131,7 @@
       </article>
       <article class="card">
         <p class="kicker">Güçlü başlangıç</p>
-        <h2 class="h3">Baharatlı Kemik Suyu Shot</h2>
+        <h2 class="h3" style="font-size:40px;line-height:1">Baharatlı Kemik Suyu Shot</h2>
         <p class="body">Daha güçlü bir başlangıç isteyenler için tek yudumluk sıcak kemik suyu.</p>
         <div class="foot"><b>000 ₺</b></div>
       </article>
@@ -156,7 +161,7 @@
 
   <section class="section" style="padding-top:0" aria-labelledby="h-cta">
     <div class="wrap">
-      <div class="panel panel-tint cta-row">
+      <div class="panel cta-row">
         <div>
           <h2 class="h2" id="h-cta">Sabah masanı ayırt</h2>
           <p class="body">Kahvaltı saatlerimiz [00:00 – 00:00]. Kalabalıksanız önceden haber ver, masayı hazırlayalım.</p>

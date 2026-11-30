@@ -68,8 +68,8 @@
         <h1 class="display" id="hero-title">Lamba yanık,<br>ocak sıcak</h1>
         <p class="lead">Köfte, tavuk ve çorba üzerine kurulu bir lokanta. Sabah çorbayla açılıyor, gün boyu ızgaranın başında devam ediyoruz.</p>
         <div class="hero__acts">
-          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
-          <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
+          <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
+          <a class="btn btn-secondary btn-lg" href="menu.html">Menüye bak</a>
         </div>
         <div class="hero__status">
           <p class="open"><span class="dot" aria-hidden="true"></span><b>Bugün açık</b> <span class="num">[00:00 – 00:00]</span></p>
@@ -117,12 +117,15 @@
   </section>
 
   <!-- Kahvaltı -->
-  <section class="section" aria-labelledby="sabah-title">
+  <section class="cinema" aria-labelledby="sabah-title">
+    <img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba kavanozu duvarı ve giriş kapısı" width="1600" height="900" loading="lazy" style="object-position:40% 45%">
+    <div class="wrap cinema__body">
+      <h2 class="title" id="sabah-title">Sabah, bir kâse çorbayla başlar</h2>
+      <p class="fig"><strong>10</strong><span>çeşit sabah çorbası, kapı açıldığında ocakta</span></p>
+    </div>
+  </section>
+  <section aria-label="Kahvaltı menüsü">
     <div class="wrap">
-      <div class="morning__band">
-        <img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba kavanozu duvarı ve giriş kapısı" width="1600" height="900" loading="lazy">
-        <h2 class="title" id="sabah-title">Sabah, bir kâse çorbayla başlar</h2>
-      </div>
       <div class="morning__list">
         <div class="morning__aside">
           <p class="open"><svg class="i"><use href="#i-clock"/></svg>Kahvaltı saatleri <span class="num">[00:00 – 00:00]</span></p>
@@ -166,30 +169,27 @@
       </div>
 
       <!-- Menü, rakamlarla -->
-      <div class="counts" role="group" aria-labelledby="sayi-title">
+      <div class="menuline" role="group" aria-labelledby="sayi-title">
         <h2 id="sayi-title">Menü, rakamlarla</h2>
-        <ul>
-          <li><strong>11</strong><span>çeşit köfte</span></li>
-          <li><strong>10</strong><span>çeşit çorba</span></li>
-          <li><strong>8</strong><span>meze</span></li>
-          <li><strong>5</strong><span>tatlı</span></li>
-        </ul>
+        <p><b>11</b> çeşit köfte, <b>10</b> çeşit çorba, <b>8</b> meze ve <b>5</b> tatlı</p>
       </div>
     </div>
   </section>
 
   <!-- Mekân -->
-  <section class="section" aria-labelledby="mekan-title">
-    <div class="wrap">
-      <div class="section__head">
-        <h2 class="title" id="mekan-title">Kırmızı karo, ceviz,<br>opal ışık</h2>
+  <section class="cinema" aria-labelledby="mekan-title">
+    <img class="evening" src="../assets/renders/salon-pencere-genis.jpg" alt="Cam cephe boyunca uzanan salon" width="1600" height="900" loading="lazy">
+    <div class="wrap cinema__body">
+      <div>
+        <h2 class="title" id="mekan-title">Kırmızı karo, ceviz, opal ışık</h2>
         <a class="link" href="mekan.html">Galeriye git <svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
-      <div class="place">
-        <figure>
-          <div class="shot"><img class="evening" src="../assets/renders/salon-pencere-genis.jpg" alt="Cam cephe boyunca uzanan salon" width="1600" height="900" loading="lazy"></div>
-          <figcaption>Cam cephe <span>Salon</span></figcaption>
-        </figure>
+      <p class="meta">Cam cephe · Salon</p>
+    </div>
+  </section>
+  <section aria-label="Mekândan kareler">
+    <div class="wrap">
+      <div class="strip">
         <figure>
           <div class="shot"><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak" width="1600" height="900" loading="lazy" style="object-position:70% 50%"></div>
           <figcaption>Bakır kazanlar <span>Açık mutfak</span></figcaption>
@@ -246,17 +246,15 @@
   </section>
 
   <!-- Rezervasyon -->
-  <section class="section" aria-labelledby="masa-title">
-    <div class="wrap">
-      <div class="book">
-        <div>
-          <h2 class="title" id="masa-title">Bu akşam için bir masa?</h2>
-          <p class="lead">Rezervasyon talebini bırak, seni arayıp onaylayalım. Kalabalık sofralar için de buradayız.</p>
-        </div>
-        <div class="acts">
-          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
-          <a class="btn btn-secondary" href="tel:+90"><svg class="i"><use href="#i-phone"/></svg>[Telefon]</a>
-        </div>
+  <section class="cta" aria-labelledby="masa-title">
+    <div class="wrap cta__in">
+      <div>
+        <h2 class="title" id="masa-title">Bu akşam için bir masa?</h2>
+        <p class="lead">Rezervasyon talebini bırak, seni arayıp onaylayalım. Kalabalık sofralar için de buradayız.</p>
+      </div>
+      <div class="acts">
+        <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
+        <a class="btn btn-secondary btn-lg" href="tel:+90"><svg class="i"><use href="#i-phone"/></svg>[Telefon]</a>
       </div>
     </div>
   </section>

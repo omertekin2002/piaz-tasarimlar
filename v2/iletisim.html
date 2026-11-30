@@ -9,11 +9,11 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
 .contact{display:grid;grid-template-columns:7fr 5fr;gap:var(--s10);align-items:start}
-.form{padding:var(--s10);scroll-margin-top:96px}
+.form{padding:var(--s12);scroll-margin-top:96px}
 .form h2{margin-bottom:var(--s8)}
 .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5) var(--s5)}
 .fgrid .full{grid-column:1/-1}
@@ -30,7 +30,7 @@ fieldset.field legend{font:500 14px/20px var(--sans);color:var(--ink);padding:0;
 .check input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--green)}
 .check a{color:var(--green)}
 .submit{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);margin-top:var(--s8)}
-.sent{display:none;align-items:center;gap:var(--s3);margin-top:var(--s5);padding:var(--s4);border-radius:var(--r-ctl);background:var(--tint);font:500 15px/20px var(--sans);color:var(--green)}
+.sent{display:none;align-items:center;gap:var(--s3);margin-top:var(--s5);padding:var(--s4);border-radius:var(--r-ctl);background:var(--leaf);font:500 15px/20px var(--sans);color:var(--green)}
 .sent.on{display:flex}
 .info{display:grid;gap:var(--s6)}
 .info .card{padding:var(--s8)}
@@ -107,7 +107,7 @@ fieldset.field legend{font:500 14px/20px var(--sans);color:var(--ink);padding:0;
 </header>
 
 <main id="icerik">
-<section class="page-head" style="padding-bottom:var(--s12)">
+<section class="page-head band-green">
     <div class="wrap">
       <div class="ph-copy" style="max-width:44rem">
         <p class="kicker rise">İletişim ve rezervasyon</p>
@@ -117,7 +117,7 @@ fieldset.field legend{font:500 14px/20px var(--sans);color:var(--ink);padding:0;
     </div>
   </section>
 
-  <section class="section" style="padding-top:0">
+  <section class="section">
     <div class="wrap contact">
       <form class="card form" id="form" aria-labelledby="form-baslik" novalidate>
         <h2 class="h3" id="form-baslik">Rezervasyon talebi</h2>
@@ -166,9 +166,9 @@ fieldset.field legend{font:500 14px/20px var(--sans);color:var(--ink);padding:0;
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-cta">
+  <section class="band band-leaf" aria-labelledby="h-cta">
     <div class="wrap">
-      <div class="panel panel-tint cta-row">
+      <div class="cta-row">
         <div>
           <p class="kicker" style="margin-bottom:var(--s3)">Toplu yemek ve özel gün</p>
           <h2 class="h2" id="h-cta">Kalabalık mı geliyorsunuz?</h2>

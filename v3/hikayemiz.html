@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
 .idea { display: grid; grid-template-columns: minmax(220px, 1fr) 1.2fr 1.8fr; gap: 40px 24px; align-items: start; border-top: 1px solid var(--rule); padding-top: 20px; }
@@ -22,7 +22,12 @@
 .mat .meta { margin-bottom: 4px; }
 .does { border-top: 1px solid var(--rule); }
 .do { display: grid; grid-template-columns: minmax(220px, 1fr) 1.2fr 1.8fr; gap: 24px; padding: 28px 0; border-bottom: 1px solid var(--hair); align-items: baseline; }
-.do:last-child { border-bottom-color: var(--rule); }
+.do:last-child { border-bottom-color: var(--on-night); }
+.band .does { border-top-color: var(--on-night); }
+.band .do { border-bottom-color: var(--hair-night); }
+.band .do .title { font-size: 32px; line-height: 36px; }
+.band .do p { color: var(--on-night-2); }
+.band .do .meta { color: var(--on-night-2); }
 .do p { color: var(--ink-2); max-width: 560px; }
 .sign { display: grid; grid-template-columns: minmax(220px, 1fr) 3fr; gap: 24px; border-top: 1px solid var(--rule); padding-top: 20px; }
 .sign blockquote { margin: 0; font-stretch: 75%; font-weight: 500; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -0.01em; max-width: 900px; }
@@ -99,7 +104,7 @@
       <span class="meta">Kuruluş · [Kuruluş yılı]</span>
       <span class="meta">Kurucu · [Kurucu adı]</span>
     </div>
-    <h1 class="display display--xl enter">Esnaf lokantası,<br>bugün</h1>
+    <h1 class="display display--xl enter" style="font-size:clamp(52px, 12vw, 172px)">Esnaf lokantası,<br>bugün<span class="dot" aria-hidden="true">.</span></h1>
     <figure class="fig phead__fig enter enter--2">
       <img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa ve opal lambalar" width="1600" height="900" fetchpriority="high">
       <figcaption><span class="meta">Fig. 01 — Salon, uzun masa</span><span class="meta">Konsept render</span></figcaption>
@@ -183,7 +188,8 @@
     </div>
   </section>
 
-  <section class="section wrap" aria-labelledby="d-h">
+  <section class="band on-night" aria-labelledby="d-h">
+    <div class="wrap">
     <div class="head">
       <p class="head__label">Ne yapıyoruz</p>
       <div class="head__main"><h2 class="display display--l" id="d-h">Üç madde</h2></div>
@@ -192,6 +198,7 @@
       <div class="do"><span class="meta">Sabah</span><h3 class="title">Sabah çorbası</h3><p>On çeşit çorba, kahvaltı saatinden itibaren ocakta. Kapı açıldığında ilk kâseler hazır; yanında limon, pul biber ve taze ekmek.</p></div>
       <div class="do"><span class="meta">Izgara</span><h3 class="title">Izgarada köfte ve tavuk</h3><p>Altı klasik, beş özel gün köftesi. Kaşarlı, bademli, fıstıklı sarmalar; Tire’den Akçaabat’a şehir köfteleri. Yanında Harbiye usulü tavuk ızgara.</p></div>
       <div class="do"><span class="meta">Sofra</span><h3 class="title">Esnaf sofrası</h3><p>Meze, turşu, ayran ve şerbetli tatlı. Lokanta sofrasının tamamı, aynı masada.</p></div>
+    </div>
     </div>
   </section>
 

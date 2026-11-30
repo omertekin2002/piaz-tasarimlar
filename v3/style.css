@@ -27,6 +27,7 @@
   --accent-press: #b2320f;
   --accent-ink: #b8340f;   /* kâğıt üstünde metin, 5:1 */
   --accent-on-night: #ef6a43;
+  --signal: #e0461f;       /* büyük grafik: nokta, rakamlar, rezervasyon alanı */
 
   --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -74,14 +75,30 @@ figure { margin: 0; }
 .display {
   font-family: var(--font);
   font-stretch: 62%;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: -0.01em;
   line-height: 0.88;
 }
-.display--xl { font-size: clamp(44px, 13.6vw, 196px); line-height: 0.86; }
-.display--l  { font-size: clamp(40px, 6.4vw, 88px); }
-.display--m  { font-size: clamp(40px, 5vw, 64px); line-height: 0.9; }
+.dot { color: var(--signal); }
+.display--xl { font-size: clamp(52px, 14.4vw, 208px); line-height: 0.84; }
+.display--hero { font-size: clamp(56px, 16.2vw, 234px); line-height: 0.82; letter-spacing: -0.015em; }
+@media (max-width: 860px) { .display--hero { font-size: 56px; line-height: 0.86; } }
+.display--l  { font-size: clamp(44px, 7vw, 104px); line-height: 0.88; }
+.display--m  { font-size: clamp(44px, 5vw, 72px); line-height: 0.88; }
+
+/* dizin rakamı: kategori başını taşıyan büyük turuncu sayı */
+.numeral {
+  font-family: var(--font);
+  font-stretch: 62%;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--signal);
+  line-height: 0.8;
+  letter-spacing: -0.02em;
+  font-size: clamp(88px, 11vw, 168px);
+}
+.on-night .numeral { color: var(--signal); }
 
 .title {
   font-stretch: 75%;
@@ -128,7 +145,7 @@ figure { margin: 0; }
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  height: 48px;
+  height: 52px;
   padding: 0 20px;
   border: 1px solid var(--ink);
   font-family: var(--font);
@@ -143,8 +160,10 @@ figure { margin: 0; }
 .btn--ink:hover { background: #2a2926; border-color: #2a2926; }
 .btn--line { background: transparent; color: var(--ink); }
 .btn--line:hover { background: var(--paper-step); }
-.btn--accent { background: var(--accent); border-color: var(--accent); color: #fff; }
-.btn--accent:hover { background: var(--accent-press); border-color: var(--accent-press); }
+.btn--accent { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.btn--accent:hover { background: #2a2926; border-color: #2a2926; }
+.on-night .btn--accent { background: var(--on-night); border-color: var(--on-night); color: var(--ink); }
+.on-night .btn--accent:hover { background: #d9d6cd; border-color: #d9d6cd; }
 .btn--sm { height: 40px; padding: 0 16px; }
 .on-night .btn--line { color: var(--on-night); border-color: var(--on-night); }
 .on-night .btn--line:hover { background: var(--night-raised); }
@@ -249,6 +268,7 @@ figure { margin: 0; }
   margin-bottom: 48px;
 }
 .head__label { font-size: 15px; line-height: 20px; font-weight: 500; padding-top: 4px; }
+.head { border-top-width: 2px; }
 .head__main { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 32px; }
 .head__note { max-width: 420px; }
 .on-night .head { border-top-color: var(--on-night); }
@@ -297,6 +317,16 @@ figure { margin: 0; }
 .on-night .ix__row { border-bottom-color: var(--hair-night); }
 .on-night .ix__name::after { border-bottom-color: rgba(239, 237, 231, 0.3); }
 .on-night .no { color: var(--on-night-3); }
+
+/* ---------- siyah bant: sayfa ritmi ---------- */
+
+.band { background: var(--night); color: var(--on-night); margin-top: var(--section); }
+.band .wrap { padding-top: 96px; padding-bottom: 104px; }
+.band .head { border-top-color: var(--on-night); }
+.band .body-2, .band p { color: var(--on-night-2); }
+.band .display, .band .title, .band .head__label, .band .lead { color: var(--on-night); }
+.band .link:hover { color: var(--on-night-2); }
+@media (max-width: 860px) { .band .wrap { padding-top: 64px; padding-bottom: 72px; } }
 
 /* ---------- alt bilgi ---------- */
 
@@ -400,9 +430,21 @@ figure { margin: 0; }
 
 /* ---------- kapanış: rezervasyon ---------- */
 
-.book { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px 48px; align-items: end; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 40px 0; }
-.book h2 { font-size: clamp(56px, 10vw, 148px); line-height: 0.86; }
-.book h2.display--l { font-size: clamp(40px, 6.4vw, 88px); line-height: 0.88; }
+.book {
+  display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px 48px; align-items: end;
+  padding: 80px 0 88px;
+  background: var(--signal); color: #000;
+  box-shadow: 0 0 0 100vmax var(--signal); clip-path: inset(0 -100vmax);
+}
+.book h2, .book h2.display--l { font-size: clamp(56px, 11vw, 168px); line-height: 0.84; color: #000; }
+.book .head__label { color: #000; }
+.book .meta { color: #000; }
+.book .lead { color: #000; }
+.book .btn--line { border-color: #000; color: #000; }
+.book .btn--line:hover { background: rgba(0, 0, 0, 0.08); }
+.book .btn--accent { background: #000; border-color: #000; color: var(--paper); }
+.book .btn--accent:hover { background: #2a2926; border-color: #2a2926; }
+.book :focus-visible { outline-color: #000; }
 .book__side { display: flex; flex-direction: column; gap: 16px; }
 .book__side .lead { font-size: 19px; line-height: 28px; }
 .book__actions { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -580,7 +622,7 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 .prose .sec + h2 { margin-top: 8px; }
 .prose .first { font-size: 22px; line-height: 32px; font-weight: 500; }
 .pull { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 24px 0; margin: 40px 0; }
-.pull p { font-stretch: 62%; font-weight: 600; text-transform: uppercase; font-size: clamp(32px, 4vw, 48px); line-height: 1; letter-spacing: -0.01em; }
+.pull p { font-stretch: 62%; font-weight: 700; text-transform: uppercase; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -0.01em; }
 .pull span { display: block; margin-top: 16px; }
 
 @media (max-width: 860px) {
@@ -595,9 +637,8 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
   .prow img { width: 100%; height: 200px; }
   .prow h2, .prow h3 { font-size: 24px; line-height: 28px; }
 
-  .book { grid-template-columns: 1fr; padding: 32px 0; }
-  .book h2 { font-size: 56px; }
-  .book h2.display--l { font-size: 44px; }
+  .book { grid-template-columns: 1fr; padding: 56px 0 64px; }
+  .book h2, .book h2.display--l { font-size: 64px; }
 
   .phead { padding-top: 20px; }
   .phead h1 { margin-top: 24px; }

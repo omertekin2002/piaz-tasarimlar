@@ -9,9 +9,10 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
+.cat-count { display: flex; align-items: flex-end; gap: 16px; }
 .cat { display: grid; grid-template-columns: 3fr minmax(240px, 1fr); gap: 48px; align-items: start; }
 .cat .prow { grid-template-columns: 240px 1fr; }
 .cside { display: flex; flex-direction: column; gap: 40px; position: sticky; top: 24px; }
@@ -91,9 +92,9 @@
       <span class="meta">Kategori 1 / 5</span>
       <span class="meta">4 yazı · sayfa 1 / 1</span>
     </div>
-    <h1 class="display display--xl enter">Çorba defteri</h1>
+    <h1 class="display display--xl enter">Çorba defteri<span class="dot" aria-hidden="true">.</span></h1>
     <div class="phead__row">
-      <p class="head__label">Bu defterde</p>
+      <div class="cat-count"><span class="numeral" aria-hidden="true">4</span><span class="head__label" style="padding:0 0 8px">Yazı<span class="sr">: 4</span></span></div>
       <p class="lead enter enter--2">On çeşit çorbamızın her birinin bir hikâyesi var. Bu defterde onları tek tek anlatıyoruz.</p>
     </div>
   </section>

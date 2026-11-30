@@ -1023,3 +1023,221 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
   .split > .map-slot { order: 2; }
   .rule-top { padding-top: 48px; }
 }
+
+/* =====================================================================
+   Bold pass: the original's confidence, without the slop
+   Zilla Slab 600–700 for display only, bordo and walnut fields, a real karo band
+   ===================================================================== */
+
+:root {
+  --on-bordo: #f5eee3;
+  --on-bordo-2: #e6c9cf;
+  --on-bordo-3: #d0a3ae;
+  --line-bordo: rgba(245, 238, 227, 0.16);
+}
+
+/* Display type */
+.display { font-weight: 700; letter-spacing: -0.025em; color: var(--bordo); }
+.display--hero { font-size: 112px; line-height: 0.94; letter-spacing: -0.03em; }
+.page-head .display { font-size: 96px; line-height: 0.96; letter-spacing: -0.03em; }
+.h2 { font-weight: 600; font-size: 64px; line-height: 1; letter-spacing: -0.02em; }
+.h3 { font-weight: 600; }
+.lead { font-size: 20px; line-height: 31px; }
+
+/* Color fields */
+.bordo { background: var(--bordo); color: var(--on-bordo); }
+.walnut .display, .bordo .display { color: var(--on-bordo); }
+.bordo .meta, .bordo .muted { color: var(--on-bordo-3); }
+.bordo .lead, .bordo .section__head p, .bordo .stack > p:not(.meta) { color: var(--on-bordo-2); }
+.walnut .lead { color: var(--on-walnut-2); }
+.on-dark :focus-visible { outline-color: var(--on-bordo); }
+.on-dark .link, .walnut .link { color: var(--on-bordo); border-bottom-color: rgba(245, 238, 227, 0.36); }
+.on-dark .link:hover, .walnut .link:hover { border-bottom-color: var(--on-bordo); }
+
+.btn--cream { background: var(--on-bordo); color: var(--bordo); }
+.btn--cream:hover { background: #fff; }
+.btn--ghost-light { background: transparent; color: var(--on-bordo); border-color: rgba(245, 238, 227, 0.32); }
+.btn--ghost-light:hover { background: rgba(245, 238, 227, 0.08); border-color: rgba(245, 238, 227, 0.56); }
+
+/* Signature: the karo band, a strip of the red tile wall */
+.karo {
+  background-color: var(--karo);
+  background-image:
+    repeating-linear-gradient(90deg, transparent 0 12px, rgba(245, 238, 227, 0.55) 12px 14px),
+    repeating-linear-gradient(90deg, transparent 0 14px, #8c1b22 14px 28px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.12));
+}
+.karo--band {
+  height: 28px;
+  border-top: 2px solid rgba(245, 238, 227, 0.6);
+  border-bottom: 2px solid rgba(245, 238, 227, 0.6);
+}
+.karo--thin { height: 12px; }
+
+/* Hero */
+.hero { padding: 56px 0 72px; }
+.hero__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; min-height: calc(100vh - 72px - 128px - 28px); }
+.hero__text { gap: 28px; }
+.hero__figure img { aspect-ratio: 4 / 5; object-position: 60% 50%; }
+.ticket { left: -48px; bottom: 40px; border-top: 4px solid var(--karo); }
+
+/* Section heads */
+.section__head { align-items: end; margin-bottom: 56px; }
+.section__head p { font-size: 17px; line-height: 27px; }
+
+/* Three things: big names in karo red, real counts beside them */
+.trio { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--bordo); }
+.trio__row {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: 24px 64px;
+  padding: 40px 0;
+  border-bottom: 1px solid var(--line-strong);
+  align-items: start;
+}
+.trio__name {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: var(--karo);
+}
+.trio__count { display: inline-grid; gap: 4px; justify-items: start; color: var(--bordo); font-size: 56px; line-height: 0.9; letter-spacing: -0.02em; font-weight: 600; padding-top: 4px; }
+.trio__unit { font-family: var(--font-sans); font-size: 14px; line-height: 16px; letter-spacing: 0; font-weight: 500; color: var(--text-2); }
+.trio__body { display: grid; gap: 16px; padding-top: 8px; }
+.trio__body > p { font-size: 18px; line-height: 28px; color: var(--text-2); }
+
+/* Breakfast on walnut */
+.breakfast__grid img { aspect-ratio: 4 / 5; }
+.walnut .h2 { color: var(--on-walnut); }
+
+/* The moment: printed menu on the bordo field */
+.bordo .h2 { color: var(--on-bordo); }
+.bordo .printed { background: var(--walnut-deep); box-shadow: 0 32px 64px -24px rgba(20, 4, 9, 0.6); }
+.printed__inner { padding: 48px 48px 36px; }
+.printed__head .h2 { font-size: 52px; line-height: 1; font-weight: 700; letter-spacing: -0.02em; }
+.printed__list .name { font-size: 26px; line-height: 32px; font-weight: 500; }
+.printed__list li { padding: 18px 0; }
+.printed__list .price { font-size: 17px; }
+.bordo .picks__list { border-top-color: rgba(245, 238, 227, 0.4); }
+.bordo .picks__list li { border-bottom-color: var(--line-bordo); }
+.bordo .pick-cat { color: var(--on-bordo-3); }
+.bordo .pick-name { color: var(--on-bordo); font-weight: 600; font-size: 26px; line-height: 32px; }
+.bordo .picks__list a:hover .pick-name { color: #fff; }
+.bordo .pick-price { color: var(--on-bordo-2); }
+.counts__label { font-size: 14px; color: var(--on-bordo-3); }
+.bordo .counts th, .bordo .counts td { border-bottom-color: var(--line-bordo); }
+.bordo .counts th { color: var(--on-bordo); font-weight: 700; font-size: 32px; width: 64px; }
+.bordo .counts td { color: var(--on-bordo); }
+.bordo .counts td:last-child { color: var(--on-bordo-3); }
+
+/* Reservation band */
+.reserve.bordo { padding: 112px 0; }
+.reserve.bordo .h2 { font-size: 72px; }
+.reserve.bordo .lead { color: var(--on-bordo-2); }
+.reserve--cream { background: var(--cream); }
+
+/* Inner page heads on color fields */
+.page-head.bordo, .page-head.walnut { padding: 96px 0 104px; }
+.page-head.bordo .lead { color: var(--on-bordo-2); }
+.page-head.walnut .lead { color: var(--on-walnut-2); }
+.page-head.bordo .crumbs, .page-head.walnut .crumbs { color: var(--on-bordo-3); }
+.page-head.bordo .crumbs a, .page-head.walnut .crumbs a { color: var(--on-bordo-2); }
+.page-head.bordo .crumbs li + li::before, .page-head.walnut .crumbs li + li::before { color: var(--on-bordo-3); }
+.page-head .facts .fact { border-color: rgba(245, 238, 227, 0.3); color: var(--on-walnut-2); }
+.bordo .tabs a { color: var(--on-bordo-2); }
+.bordo .tabs a:hover { background: rgba(245, 238, 227, 0.08); color: var(--on-bordo); }
+.bordo .tabs a[aria-current="page"] { background: var(--on-bordo); color: var(--bordo); }
+.head-figure { margin: -72px 0 0; position: relative; }
+.head-figure img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--r-panel); }
+
+/* Menu page on bordo */
+.menu-field { background: var(--bordo); color: var(--on-bordo); }
+.menu-field .legend { color: var(--on-bordo-3); }
+.menu-field .legend dt { color: var(--on-bordo); }
+.menu-field .sheet { background: var(--walnut-deep); }
+.mcat__head h2 { font-weight: 700; font-size: 40px; line-height: 1; letter-spacing: -0.02em; }
+.mcat__head { gap: 6px; }
+.mcat__head .n { font-family: var(--font-display); font-weight: 600; font-size: 20px; color: var(--bordo); }
+.menu-field .infobox { background: transparent; border-color: rgba(245, 238, 227, 0.24); }
+.menu-field .infobox .h3 { color: var(--on-bordo); }
+.menu-field .infobox p { color: var(--on-bordo-2); }
+
+/* Numbered things that are real steps */
+.numbered .n { font-family: var(--font-display); font-weight: 600; font-size: 20px; color: var(--karo); }
+.numbered .h3 { font-size: 26px; line-height: 30px; }
+.ledger__row--num .meta.num { font-family: var(--font-display); font-weight: 700; font-size: 40px; line-height: 1; color: var(--karo); }
+.ledger__row--num { grid-template-columns: 88px minmax(0, 1fr); }
+.materials .n { font-family: var(--font-display); font-weight: 600; font-size: 18px; color: var(--karo); }
+.materials .h3 { font-size: 26px; line-height: 30px; }
+
+/* Bold bits on smaller blocks */
+.box h2, .box h3, .kunye .h3, .panel > h2 { font-weight: 600; }
+.box--walnut h2 { color: var(--on-walnut); }
+.feature .h2, .article h2 { font-weight: 600; }
+.card-post .h3, .row-post .h3, .post .h3 { font-weight: 600; }
+.article-head .display { font-size: 72px; line-height: 1; }
+.pull { font-weight: 600; font-size: 32px; }
+.quote blockquote { font-weight: 600; font-size: 44px; line-height: 1.15; color: var(--bordo); }
+.frame.bordo { border: 0; }
+.bordo .dl dt { color: var(--on-bordo-3); }
+.bordo .dl div { border-bottom-color: var(--line-bordo); }
+.bordo .dl a { color: var(--on-bordo); }
+
+@media (max-width: 1180px) {
+  .display--hero { font-size: 88px; }
+  .page-head .display { font-size: 80px; }
+  .trio__name { font-size: 80px; }
+}
+
+@media (max-width: 1080px) {
+  .h2 { font-size: 56px; }
+  .reserve.bordo .h2 { font-size: 60px; }
+  .hero__grid { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); }
+}
+
+@media (max-width: 900px) {
+  .display--hero { font-size: 52px; line-height: 0.98; }
+  .page-head .display { font-size: 48px; line-height: 1; }
+  .article-head .display { font-size: 42px; }
+  .h2 { font-size: 40px; line-height: 1.05; }
+  .reserve.bordo { padding: 72px 0; }
+  .reserve.bordo .h2 { font-size: 40px; }
+  .karo--band { height: 20px; }
+  .hero__grid { grid-template-columns: 1fr; min-height: 0; }
+  .hero__figure img { aspect-ratio: 4 / 3; }
+  .ticket { left: 12px; bottom: -24px; }
+  .trio__row { grid-template-columns: 1fr; padding: 28px 0; gap: 16px; }
+  .trio__name { font-size: 56px; gap: 14px; }
+  .trio__count { font-size: 36px; }
+  .trio__body { padding-top: 0; }
+  .trio__body > p { font-size: 16px; line-height: 24px; }
+  .breakfast__grid img { aspect-ratio: 4 / 3; }
+  .printed__inner { padding: 24px 16px 16px; }
+  .printed__head .h2 { font-size: 34px; }
+  .printed__list .name { font-size: 20px; line-height: 26px; }
+  .bordo .pick-name { font-size: 22px; line-height: 28px; }
+  .page-head.bordo, .page-head.walnut { padding: 48px 0 64px; }
+  .head-figure { margin-top: -40px; }
+  .head-figure img { aspect-ratio: 4 / 3; }
+  .mcat__head h2 { font-size: 32px; }
+  .ledger__row--num { grid-template-columns: 1fr; }
+  .quote blockquote { font-size: 30px; }
+  .pull { font-size: 24px; }
+}
+
+.frame--plain { background: transparent; border: 0; padding: 0; border-radius: 0; }
+.page-head.bordo .lead a { color: var(--on-bordo); }
+
+/* Bold pass fixes */
+.display, .h2, .trio__name { text-wrap: balance; }
+.printed__paper { color: var(--text); }
+.printed .printed__head .h2 { color: var(--karo); }
+.trio__count .num, .bordo .counts th, .numbered .n, .materials .n, .ledger__row--num .meta.num, .mcat__head .n { font-variant-numeric: lining-nums proportional-nums; }
+.hero__grid { min-height: 0; }
+.hero { padding: 72px 0 88px; }
+@media (min-width: 901px) { .breakfast__grid img { aspect-ratio: 1 / 1; } }

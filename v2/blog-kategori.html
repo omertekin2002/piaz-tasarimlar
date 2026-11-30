@@ -9,12 +9,12 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
 .cats-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
 .cats-list li + li{border-left:1px solid var(--line)}
-.cats-list a{display:flex;flex-direction:column;gap:var(--s1);padding:var(--s6);font:500 18px/24px var(--sans);color:var(--ink);text-decoration:none;transition:background-color var(--t-fast) var(--ease)}
+.cats-list a{display:flex;flex-direction:column;gap:var(--s1);padding:var(--s8) var(--s6);font:600 26px/1.1 var(--display);letter-spacing:-.02em;color:var(--green);color:var(--ink);text-decoration:none;transition:background-color var(--t-fast) var(--ease)}
 .cats-list a:hover{background:var(--raised)}
 .cats-list li:first-child a{border-radius:var(--r-card) 0 0 var(--r-card)}
 .cats-list li:last-child a{border-radius:0 var(--r-card) var(--r-card) 0}
@@ -74,7 +74,7 @@
 </header>
 
 <main id="icerik">
-<section class="page-head">
+<section class="page-head band-leaf">
     <div class="wrap">
       <ol class="crumbs"><li><a href="blog.html">Blog</a></li><li><span aria-current="page">Çorba Defteri</span></li></ol>
       <div class="ph-grid">
@@ -83,12 +83,12 @@
           <p class="lead rise rise-2">On çeşit çorbamızın her birinin bir hikâyesi var. Bu defterde onları tek tek anlatıyoruz.</p>
           <div class="cat-meta rise rise-3"><span class="meta num">4 yazı · 10 çeşit çorba</span><a class="link" href="menu.html#corbalar">Menüde: Çorba Çeşitleri <svg class="ico ico-16"><use href="#i-arrow"/></svg></a></div>
         </div>
-        <figure class="ph-img" style="aspect-ratio:16/11"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak" width="1600" height="900" fetchpriority="high" style="object-position:70% 50%"></figure>
+        <figure class="ph-img arch" style="aspect-ratio:1/1"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak" width="1600" height="900" fetchpriority="high" style="object-position:70% 50%"></figure>
       </div>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0" aria-labelledby="h-list">
+  <section class="section" aria-labelledby="h-list">
     <div class="wrap">
       <div class="sec-head"><h2 class="h2" id="h-list">Defterdeki yazılar</h2></div>
       <div><article class="post post-line">

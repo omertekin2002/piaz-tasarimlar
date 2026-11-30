@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -121,18 +121,16 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="ne-baslik">
-    <div class="wrap">
-      <div class="sec-sub"><h2 class="h2" id="ne-baslik">Ne yapıyoruz</h2></div>
-      <ol class="steps">
-        <li><span class="n">1</span><h3 class="h3">Sabahı çorbayla açıyoruz</h3><p>On çeşit çorba kahvaltı saatlerinde ocakta. Yanında Balkan Kahvaltısı ve Baharatlı Kemik Suyu Shot.</p></li>
-        <li><span class="n">2</span><h3 class="h3">Köfteyi çeşitliyle yapıyoruz</h3><p>Altı klasik köfte ve beş özel gün köftesi: Manisa Kebabı, Tire, Akçaabat, Pideli ve Vişneli Köfte.</p></li>
-        <li><span class="n">3</span><h3 class="h3">Sofrayı tamamlıyoruz</h3><p>Sekiz meze, beş tatlı, ayranlar ve şerbetler. Tavuk ızgaradan, kuru fasulye tereyağlı.</p></li>
-      </ol>
-    </div>
+  <section class="section" aria-labelledby="ne-baslik" style="padding-bottom:0">
+    <div class="wrap"><div class="sec-sub"><h2 class="h2" id="ne-baslik">Ne yapıyoruz</h2></div></div>
+    <ol class="steps-blocks">
+      <li class="pblock band-corba"><svg class="shape" viewBox="0 0 200 200" aria-hidden="true"><rect y="44" width="200" height="12" fill="#121212"/><path d="M4 56h192a96 96 0 0 1-192 0Z" fill="#f7f5f0"/></svg><span class="n">1</span><h3>Sabahı çorbayla açıyoruz</h3><p>On çeşit çorba kahvaltı saatlerinde ocakta. Yanında Balkan Kahvaltısı ve Baharatlı Kemik Suyu Shot.</p></li>
+      <li class="pblock band-kofte"><svg class="shape" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#f7f5f0"/></svg><span class="n">2</span><h3>Köfteyi çeşitliyle yapıyoruz</h3><p>Altı klasik köfte ve beş özel gün köftesi: Manisa Kebabı, Tire, Akçaabat, Pideli ve Vişneli Köfte.</p></li>
+      <li class="pblock band-tavuk"><svg class="shape" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#121212"/></svg><span class="n">3</span><h3>Sofrayı tamamlıyoruz</h3><p>Sekiz meze, beş tatlı, ayranlar ve şerbetler. Tavuk ızgaradan, kuru fasulye tereyağlı.</p></li>
+    </ol>
   </section>
 
-  <section class="section" aria-labelledby="not-baslik">
+  <section class="section" style="padding-top:var(--section-y)" aria-labelledby="not-baslik">
     <div class="wrap">
       <div class="note">
         <h2 class="label" id="not-baslik">Bir not</h2>
@@ -142,22 +140,20 @@
       </div>
     </div>
   </section>
-
-  <section class="section" aria-labelledby="rez-baslik">
-    <div class="wrap">
-      <div class="cta">
-        <div class="cta-text">
-          <h2 class="h2" id="rez-baslik">Gerisini sofrada anlatalım</h2>
-          <p class="lead">Menüye göz at ya da masanı ayırt; talebin bize ulaşınca seni arayıp onaylayacağız.</p>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
-          <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
+
+<section class="cta-dark" aria-labelledby="rez-baslik">
+  <div class="wrap">
+    <div>
+      <h2 class="h2" id="rez-baslik">Gerisini sofrada anlatalım</h2>
+      <p class="lead">Menüye göz at ya da masanı ayırt; talebin bize ulaşınca seni arayıp onaylayacağız.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
+      <a class="btn btn-ghost btn-lg" href="menu.html">Menüye bak</a>
+    </div>
+  </div>
+</section>
 
 <footer class="site-footer">
   <div class="wrap">

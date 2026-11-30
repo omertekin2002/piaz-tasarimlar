@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -116,7 +116,7 @@
           </ul>
         </section>
         <section class="menu-sec" id="kofteler" aria-labelledby="h-kofteler">
-          <div class="menu-sec-head"><span class="mk mk-lg mk-kofte" aria-hidden="true"></span><h2 class="h3" id="h-kofteler">Köfteler</h2><span class="c">6 ürün</span></div>
+          <div class="menu-sec-head band-kofte"><svg class="big" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#f7f5f0"/></svg><h2 class="h3" id="h-kofteler">Köfteler</h2><span class="c">6 ürün</span></div>
           <ul class="menu-items">
             <li><span class="name">Köfte</span><span class="price">000 ₺</span></li>
             <li><span class="name">Kaşarlı Sarma Köfte</span><span class="price">000 ₺</span></li>
@@ -127,7 +127,7 @@
           </ul>
         </section>
         <section class="menu-sec" id="ozel-gun" aria-labelledby="h-ozel-gun">
-          <div class="menu-sec-head"><span class="mk mk-lg mk-kofte" aria-hidden="true"></span><h2 class="h3" id="h-ozel-gun">Özel gün köfteleri</h2><span class="c">5 ürün</span></div>
+          <div class="menu-sec-head band-kofte"><svg class="big" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#f7f5f0"/></svg><h2 class="h3" id="h-ozel-gun">Özel gün köfteleri</h2><span class="c">5 ürün</span></div>
           <ul class="menu-items">
             <li><span class="name">Manisa Kebabı</span><span class="price">000 ₺</span></li>
             <li><span class="name">Tire Köfte</span><span class="price">000 ₺</span></li>
@@ -137,7 +137,7 @@
           </ul>
         </section>
         <section class="menu-sec" id="ana-yemek" aria-labelledby="h-ana-yemek">
-          <div class="menu-sec-head"><span class="mk mk-lg mk-tavuk" aria-hidden="true"></span><h2 class="h3" id="h-ana-yemek">Ana yemek</h2><span class="c">6 ürün</span></div>
+          <div class="menu-sec-head band-tavuk"><svg class="big" viewBox="0 0 200 200" aria-hidden="true"><path d="M0 200V0a200 200 0 0 1 200 200Z" fill="#121212"/></svg><h2 class="h3" id="h-ana-yemek">Ana yemek</h2><span class="c">6 ürün</span></div>
           <ul class="menu-items">
             <li><span class="name">Harbiye Tavuk Izgara</span><span class="price">000 ₺</span></li>
             <li><span class="name">Kuzu Pirzola</span><span class="price">000 ₺</span></li>
@@ -186,7 +186,7 @@
           </ul>
         </section>
         <section class="menu-sec" id="corbalar" aria-labelledby="h-corbalar">
-          <div class="menu-sec-head"><span class="mk mk-lg mk-corba" aria-hidden="true"></span><h2 class="h3" id="h-corbalar">Çorba çeşitleri</h2><span class="c">10 ürün</span></div>
+          <div class="menu-sec-head band-corba"><svg class="big" viewBox="0 0 200 200" aria-hidden="true"><rect y="44" width="200" height="12" fill="#121212"/><path d="M4 56h192a96 96 0 0 1-192 0Z" fill="#f7f5f0"/></svg><h2 class="h3" id="h-corbalar">Çorba çeşitleri</h2><span class="c">10 ürün</span></div>
           <ul class="menu-items">
             <li><span class="name">Lebeniye Çorbası</span><span class="price">000 ₺</span></li>
             <li><span class="name">Sütlü Badem Çorbası</span><span class="price">000 ₺</span></li>
@@ -203,22 +203,20 @@
       </div>
     </div>
   </section>
-
-  <section class="section" aria-labelledby="alerjen-baslik">
-    <div class="wrap">
-      <div class="cta">
-        <div class="cta-text">
-          <h2 class="h2" id="alerjen-baslik">Alerjen ve QR menü</h2>
-          <p class="lead">QR menü / alerjen bilgisi için personelimize sorun. Hangi çorbanın hangi gün ocakta olduğunu da servis ekibimizden öğrenebilirsin.</p>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
-          <a class="btn btn-secondary" href="kahvalti.html">Kahvaltıya bak</a>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
+
+<section class="cta-dark" aria-labelledby="alerjen-baslik">
+  <div class="wrap">
+    <div>
+      <h2 class="h2" id="alerjen-baslik">Alerjen ve QR menü</h2>
+      <p class="lead">QR menü / alerjen bilgisi için personelimize sorun. Hangi çorbanın hangi gün ocakta olduğunu da servis ekibimizden öğrenebilirsin.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
+      <a class="btn btn-ghost btn-lg" href="kahvalti.html">Kahvaltıya bak</a>
+    </div>
+  </div>
+</section>
 
 <footer class="site-footer">
   <div class="wrap">

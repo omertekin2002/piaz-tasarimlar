@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
 /* Ana sayfa */
@@ -40,7 +40,14 @@
   border-bottom: 1px solid var(--hair);
 }
 .leg:last-child { border-bottom-color: var(--rule); }
-.leg__name { display: flex; flex-direction: column; gap: 12px; }
+.leg__name { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 20px; row-gap: 8px; align-items: end; }
+.leg__name .numeral { grid-row: 1 / span 2; }
+.leg__name h3 { align-self: end; }
+.leg__name .meta { grid-column: 2; align-self: start; }
+.leg { padding: 40px 0; }
+.bf-count { display: flex; align-items: flex-end; gap: 20px; }
+.bf-count .numeral { font-size: clamp(120px, 14vw, 200px); }
+.bf-count__l { font-size: 17px; line-height: 22px; font-weight: 500; color: var(--on-night); padding-bottom: 8px; }
 .leg__desc { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; max-width: 420px; }
 .leg__desc p { color: var(--ink-2); }
 .leg__items li {
@@ -75,9 +82,9 @@
 .specials .ix__row { padding: 24px 0; }
 .specials .ix__name span {
   font-stretch: 62%;
-  font-weight: 600;
-  font-size: 44px;
-  line-height: 44px;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 52px;
   letter-spacing: -0.01em;
 }
 .specials__more { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
@@ -121,7 +128,9 @@
   .hero .fig figcaption .meta:last-child { display: none; }
 
   .leg { grid-template-columns: 1fr; gap: 16px; padding: 24px 0; }
-  .leg__name { flex-direction: row; align-items: baseline; justify-content: space-between; }
+  .leg__name { column-gap: 16px; }
+  .leg__name .numeral { font-size: 88px; }
+  .bf-count .numeral { font-size: 120px; }
 
   .breakfast .wrap { padding-top: 64px; padding-bottom: 64px; }
   .breakfast__grid { grid-template-columns: 1fr; }
@@ -131,7 +140,7 @@
   .specials__intro { position: static; }
   .specials .ix__row { padding: 16px 0; grid-template-columns: 48px 1fr auto; gap: 12px; }
   .specials .ix__head { grid-template-columns: 48px 1fr auto; gap: 12px; }
-  .specials .ix__name span { font-size: 28px; line-height: 30px; }
+  .specials .ix__name span { font-size: 32px; line-height: 32px; }
 
   .tally__row { grid-template-columns: 32px 1fr 64px 32px; gap: 12px; }
   .tally__name { font-size: 15px; }
@@ -201,7 +210,7 @@
       <span class="meta">Menü · 10 bölüm, 55 kalem</span>
       <span class="meta">Sabahtan akşama</span>
     </div>
-    <h1 class="display display--xl enter">Köfte, tavuk,<br>çorba</h1>
+    <h1 class="display display--xl display--hero enter">Köfte, tavuk,<br>çorba<span class="dot" aria-hidden="true">.</span></h1>
     <div class="hero__body">
       <div class="hero__intro enter enter--2">
         <p class="lead">Köfteyi ızgarada, tavuğu ocakta, çorbayı sabahın ilk saatinde hazırlıyoruz. Esnaf lokantasının sofrası, bugünün masasında.</p>
@@ -228,8 +237,9 @@
     <div class="legs">
       <article class="leg">
         <div class="leg__name">
-          <h3 class="display display--m">Köfte</h3>
-          <span class="meta">11 çeşit</span>
+          <span class="numeral" aria-hidden="true">11</span>
+          <h3 class="display display--m">Köfte<span class="sr"> · 11 çeşit</span></h3>
+          <span class="meta">Çeşit</span>
         </div>
         <div class="leg__desc">
           <p>Altı klasik, beş özel gün köftesi. Sarma köfteler ızgarada, şehir köfteleri kendi usulünde.</p>
@@ -243,8 +253,9 @@
       </article>
       <article class="leg">
         <div class="leg__name">
-          <h3 class="display display--m">Tavuk</h3>
-          <span class="meta">Izgarada</span>
+          <span class="numeral" aria-hidden="true">4</span>
+          <h3 class="display display--m">Tavuk<span class="sr"> · menüde 4 tavuklu kalem</span></h3>
+          <span class="meta">Menüde tavuklu kalem</span>
         </div>
         <div class="leg__desc">
           <p>Harbiye usulü ızgara, kanat ve tavuk suyuyla açılan sabahlar. Sade, doyurucu, her gün.</p>
@@ -254,12 +265,14 @@
           <li><span class="no">05.01</span><span>Harbiye Tavuk Izgara</span></li>
           <li><span class="no">05.03</span><span>Izgara Tavuk Kanat</span></li>
           <li><span class="no">10.05</span><span>Tavuk Suyu Çorbası</span></li>
+          <li><span class="no">10.06</span><span>Tavuklu Tarhana Çorbası</span></li>
         </ul>
       </article>
       <article class="leg">
         <div class="leg__name">
-          <h3 class="display display--m">Çorba</h3>
-          <span class="meta">10 çeşit</span>
+          <span class="numeral" aria-hidden="true">10</span>
+          <h3 class="display display--m">Çorba<span class="sr"> · 10 çeşit</span></h3>
+          <span class="meta">Çeşit</span>
         </div>
         <div class="leg__desc">
           <p>On çeşit çorba, sabahın ilk saatinden. Süzme mercimekten kelle paçaya.</p>
@@ -289,6 +302,7 @@
           <figcaption><span class="meta">Fig. 02 — Çorba kavanozu duvarı</span></figcaption>
         </figure>
         <div class="breakfast__side">
+          <div class="bf-count"><span class="numeral" aria-hidden="true">10</span><span class="bf-count__l">Çeşit<br>sabah çorbası<span class="sr">: 10</span></span></div>
           <p>Kapı açıldığında ilk kâseler hazırdır. Yanında limon, pul biber, taze ekmek. Uzun bir sabah için Balkan Kahvaltısı.</p>
           <div>
             <div class="ix__head"><span class="meta">No.</span><span class="meta">Kahvaltı</span><span class="meta">Fiyat</span></div>

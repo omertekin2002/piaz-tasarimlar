@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -65,7 +65,7 @@
   <section class="hero">
     <div class="wrap hero__grid">
       <div class="hero__text enter">
-        <h1 class="display">Ocaktan sofraya, her gün</h1>
+        <h1 class="display display--hero">Ocaktan sofraya, her gün</h1>
         <p class="lead">Köfte, tavuk ve sabahın ilk saatinden çorba. Esnaf lokantası sıcaklığında, bugünün masasında.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="iletisim.html">Masanı ayırt</a>
@@ -83,60 +83,37 @@
       </figure>
     </div>
   </section>
+  <div class="karo karo--band" aria-hidden="true"></div>
 
   <!-- Üç iş, tek ocak -->
   <section class="section section--cream" aria-labelledby="uc-is">
-    <div class="wrap ledger__grid">
-      <div class="ledger__intro">
-        <p class="meta">Üç iş, tek ocak</p>
+    <div class="wrap">
+      <div class="section__head">
         <h2 class="h2" id="uc-is">Adımızın arkasındakiler</h2>
         <p>Menümüz üç ayak üstünde duruyor. Gerisi bu üçünün yanına yakışanlar: mezeler, ara sıcaklar, şerbetli tatlılar.</p>
       </div>
-      <ol class="ledger__rows">
-        <li class="ledger__row">
-          <div class="ledger__name">
-            <h3 class="h3">Köfte</h3>
-            <span class="meta num">11 çeşit</span>
-          </div>
-          <div class="ledger__body">
+      <ol class="trio">
+        <li class="trio__row">
+          <h3 class="trio__name">Köfte <span class="trio__count"><span class="num">11</span><span class="trio__unit">çeşit</span></span></h3>
+          <div class="trio__body">
             <p>On bir çeşit: altı klasik köfte ve beş özel gün köftesi.</p>
-            <ul class="dish-list">
-              <li>Kaşarlı Sarma Köfte</li>
-              <li>Beğendili Köfte</li>
-              <li>Tire Köfte</li>
-              <li>Akçaabat Köfte</li>
-            </ul>
+            <ul class="dish-list"><li>Kaşarlı Sarma Köfte</li><li>Beğendili Köfte</li><li>Tire Köfte</li><li>Akçaabat Köfte</li></ul>
             <a class="link" href="menu.html#kofteler">Köfteler <svg class="ic"><use href="#i-arrow"/></svg></a>
           </div>
         </li>
-        <li class="ledger__row">
-          <div class="ledger__name">
-            <h3 class="h3">Tavuk</h3>
-            <span class="meta">Izgarada</span>
-          </div>
-          <div class="ledger__body">
+        <li class="trio__row">
+          <h3 class="trio__name">Tavuk</h3>
+          <div class="trio__body">
             <p>Izgarada, çorbada ve tarhanada. Mangaldan kâseye tavuk.</p>
-            <ul class="dish-list">
-              <li>Harbiye Tavuk Izgara</li>
-              <li>Izgara Tavuk Kanat</li>
-              <li>Tavuklu Tarhana Çorbası</li>
-            </ul>
+            <ul class="dish-list"><li>Harbiye Tavuk Izgara</li><li>Izgara Tavuk Kanat</li><li>Tavuklu Tarhana Çorbası</li></ul>
             <a class="link" href="menu.html#ana-yemek">Ana yemekler <svg class="ic"><use href="#i-arrow"/></svg></a>
           </div>
         </li>
-        <li class="ledger__row">
-          <div class="ledger__name">
-            <h3 class="h3">Çorba</h3>
-            <span class="meta num">10 çeşit</span>
-          </div>
-          <div class="ledger__body">
+        <li class="trio__row">
+          <h3 class="trio__name">Çorba <span class="trio__count"><span class="num">10</span><span class="trio__unit">çeşit</span></span></h3>
+          <div class="trio__body">
             <p>On çeşit, sabahın ilk saatinden. Süzme mercimekten kelle paçaya.</p>
-            <ul class="dish-list">
-              <li>Lebeniye</li>
-              <li>Beyran</li>
-              <li>Sütlü Badem</li>
-              <li>Ezogelin</li>
-            </ul>
+            <ul class="dish-list"><li>Lebeniye</li><li>Beyran</li><li>Sütlü Badem</li><li>Ezogelin</li></ul>
             <a class="link" href="menu.html#corbalar">Çorbalar <svg class="ic"><use href="#i-arrow"/></svg></a>
           </div>
         </li>
@@ -149,7 +126,6 @@
     <div class="wrap breakfast__grid">
       <img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli kavanozlarla kaplı çorba duvarı ve giriş kapısı" width="1600" height="900" loading="lazy">
       <div class="breakfast__text">
-        <p class="meta">Sabah</p>
         <h2 class="h2" id="sabah">Güne çorbayla başla</h2>
         <p>Ocak erkenden yanar, kapı açıldığında ilk kâseler hazırdır. Sabahları kahvaltı tabağı ve kemik suyu da masada.</p>
         <ul class="price-list">
@@ -166,20 +142,17 @@
   </section>
 
   <!-- Bugün ocakta -->
-  <section class="section" aria-labelledby="bugun">
+  <section class="section bordo on-dark" aria-labelledby="bugun">
     <div class="wrap">
       <div class="section__head">
-        <div>
-          <p class="meta">Menüden</p>
-          <h2 class="h2" id="bugun">Bugün ocakta</h2>
-        </div>
+        <h2 class="h2" id="bugun">Bugün ocakta</h2>
         <a class="link" href="menu.html">Tüm menü <svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
 
       <div class="today__grid">
         <article class="printed" aria-labelledby="ozel-gun">
           <div class="printed__paper">
-            <div class="karo" aria-hidden="true"></div>
+            <div class="karo karo--thin" aria-hidden="true"></div>
             <div class="printed__inner">
               <header class="printed__head">
                 <h3 class="h2" id="ozel-gun">Özel gün köfteleri</h3>
@@ -205,7 +178,7 @@
             <li><a href="menu.html#ara-sicak"><span class="pick-cat">Ara sıcak</span><span class="pick-name">İçli Köfte</span><span class="pick-price">000 ₺</span></a></li>
           </ul>
           <div class="counts">
-            <p class="meta">Menünün tamamı</p>
+            <p class="counts__label">Menünün tamamı</p>
             <table>
               <tbody>
                 <tr><th scope="row">11</th><td>Köfte</td><td>6 klasik, 5 özel gün</td></tr>
@@ -225,7 +198,6 @@
     <div class="wrap">
       <div class="section__head">
         <div>
-          <p class="meta">Mekân</p>
           <h2 class="h2" id="mekan">Karo, ceviz ve opal ışık</h2>
         </div>
         <p>Açık mutfak, bakır kazanlar, turşu kavanozu duvarı ve yeşillikler arasında bir teras.</p>
@@ -246,7 +218,6 @@
     <div class="wrap">
       <div class="section__head">
         <div>
-          <p class="meta">Blog</p>
           <h2 class="h2" id="notlar">Ocağın başından notlar</h2>
         </div>
         <a class="link" href="blog.html">Tüm yazılar <svg class="ic"><use href="#i-arrow"/></svg></a>
@@ -280,23 +251,23 @@
   </section>
 
   <!-- Rezervasyon -->
-  <section class="reserve" aria-labelledby="rezervasyon">
+  <section class="reserve bordo on-dark" aria-labelledby="rezervasyon">
     <div class="wrap reserve__grid">
       <div>
         <h2 class="h2" id="rezervasyon">Masanı ayırt, gerisini bize bırak</h2>
         <p class="lead">İç salon ya da teras. Talebini gönder, seni arayıp onaylayalım. Toplu yemek ve özel günler için de buradan yazabilirsin.</p>
       </div>
       <div class="reserve__actions">
-        <a class="btn btn--primary" href="iletisim.html">Masanı ayırt</a>
-        <a class="btn btn--ghost" href="iletisim.html"><svg class="ic"><use href="#i-phone"/></svg>Bizi ara: [Telefon]</a>
+        <a class="btn btn--cream" href="iletisim.html">Masanı ayırt</a>
+        <a class="btn btn--ghost-light" href="iletisim.html"><svg class="ic"><use href="#i-phone"/></svg>Bizi ara: [Telefon]</a>
       </div>
     </div>
   </section>
 
 </main>
 
+<div class="karo karo--band" aria-hidden="true"></div>
 <footer class="footer on-walnut">
-  <div class="karo" aria-hidden="true"></div>
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">

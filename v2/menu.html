@@ -9,40 +9,41 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.menu-head .ph-grid{align-items:end}
-.mh-counts{display:flex;gap:var(--s6);list-style:none;margin:var(--s10) 0 0;padding:0}
-.mh-counts li{display:flex;align-items:center;gap:var(--s3)}
-.mh-counts .lid{width:56px;height:56px;box-shadow:inset 0 0 0 4px var(--lid),inset 0 0 0 5px var(--lid-rim),0 1px 2px rgba(26,42,31,.12)}
-.mh-counts .lid b{font-size:22px}
-.mh-counts .lbl{font:500 15px/20px var(--sans);color:var(--ink-2)}
-.catbar{position:sticky;top:72px;z-index:40;background:rgba(255,253,248,.96);border-bottom:1px solid var(--line)}
-.catbar-in{display:flex;align-items:center;justify-content:space-between;gap:var(--s6);height:56px}
+.menu-head .ph-img{aspect-ratio:4/3}
+.catbar{position:sticky;top:80px;z-index:40;background:rgba(255,253,248,.97);border-bottom:1px solid var(--line)}
+.catbar-in{display:flex;align-items:center;justify-content:space-between;gap:var(--s6);height:64px}
 .catbar nav{display:flex;gap:var(--s1);overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--s3) * -1)}
 .catbar nav::-webkit-scrollbar{display:none}
-.catbar nav a{flex:none;display:inline-flex;align-items:center;height:36px;padding:0 var(--s3);border-radius:var(--r-ctl);font:500 14px/1 var(--sans);color:var(--ink-2);text-decoration:none;transition:background-color var(--t-fast) var(--ease),color var(--t-fast) var(--ease)}
-.catbar nav a:hover{background:var(--raised);color:var(--ink)}
+.catbar nav a{flex:none;display:inline-flex;align-items:center;height:40px;padding:0 var(--s4);border-radius:12px;font:500 15px/1 var(--sans);color:var(--ink-2);text-decoration:none;transition:background-color var(--t-fast) var(--ease),color var(--t-fast) var(--ease)}
+.catbar nav a:hover{background:var(--raised);color:var(--green)}
 .catbar nav a.is-on{background:var(--green);color:var(--on-green)}
 .legend{display:flex;align-items:center;gap:var(--s4);flex:none}
 .legend .tag{margin:0}
-.cats{padding-top:var(--s12);padding-bottom:var(--s16)}
-.cat{display:grid;grid-template-columns:4fr 8fr;gap:var(--s16);padding:var(--s10) 0;scroll-margin-top:152px}
-.cat + .cat{border-top:1px solid var(--line)}
-.cat-head .small{margin-top:var(--s2);max-width:20rem}
+.cat{padding:var(--s20) 0;scroll-margin-top:144px}
+.cat + .cat:not(.cat-green){border-top:1px solid var(--line)}
+.cat-green + .cat{border-top:0}
+.cat-in{display:grid;grid-template-columns:5fr 7fr;gap:var(--s16)}
+.cat-head{align-self:start;display:grid;grid-template-columns:auto 1fr;column-gap:var(--s6);align-items:center}
+.cat-head .lid{grid-row:1}
+.cat-head h2{font-size:clamp(40px,4.4vw,64px);line-height:.96;letter-spacing:-.035em}
+.cat-head .body,.cat-head .meta{grid-column:1/-1}
+.cat-head .body{margin-top:var(--s5);max-width:22rem}
 .cat-head .meta{margin-top:var(--s2)}
 .cat .shelf{align-self:start}
-.price-note{margin-top:var(--s8)}
+.cat-green .tag{color:var(--on-green-2)}
+.price-note{padding:var(--s8) 0 var(--s4)}
 @media (max-width:1100px){.legend{display:none}}
 @media (max-width:960px){
   .catbar{top:64px}
-  .catbar-in{height:52px}
+  .catbar-in{height:56px}
   .catbar nav{margin:0 calc(var(--page-x) * -1);padding:0 var(--page-x)}
-  .mh-counts{gap:var(--s4);flex-wrap:wrap;margin-top:var(--s8)}
-  .mh-counts li{flex-direction:column;gap:var(--s2)}
-  .cats{padding-top:var(--s6);padding-bottom:var(--s12)}
-  .cat{grid-template-columns:1fr;gap:var(--s5);padding:var(--s8) 0;scroll-margin-top:132px}
+  .cat{padding:var(--s12) 0;scroll-margin-top:128px}
+  .cat-in{grid-template-columns:1fr;gap:var(--s6)}
+  .cat-head{column-gap:var(--s4)}
+  .cat-head h2{font-size:36px}
 }
 </style>
 </head>
@@ -92,18 +93,12 @@
 </header>
 
 <main id="icerik">
-<section class="page-head menu-head">
+<section class="page-head band-green menu-head">
     <div class="wrap ph-grid">
       <div class="ph-copy">
         <p class="kicker rise">10 kategori · tüm fiyatlar ₺</p>
-        <h1 class="page-title rise rise-2">Menü</h1>
+        <h1 class="page-title rise rise-2" style="font-size:clamp(72px,9vw,128px)">Menü</h1>
         <p class="lead rise rise-3">Mezeden tatlıya, sabah çorbasından akşam köftesine. Kategoriye dokun, oraya gidelim.</p>
-        <ul class="mh-counts rise rise-3" aria-label="Menüde neler var">
-          <li><span class="lid"><b>11</b></span><span class="lbl">köfte</span></li>
-          <li><span class="lid"><b>10</b></span><span class="lbl">çorba</span></li>
-          <li><span class="lid"><b>8</b></span><span class="lbl">meze</span></li>
-          <li><span class="lid"><b>5</b></span><span class="lbl">tatlı</span></li>
-        </ul>
       </div>
       <figure class="ph-img"><img src="../assets/renders/salon-servis.jpg" alt="Opal lambaların altında servis tezgâhı" width="1600" height="900"></figure>
     </div>
@@ -116,90 +111,108 @@
     </div>
   </div>
 
-  <div class="wrap cats">
-    
-    <section class="cat" id="mezeler" aria-labelledby="h-mezeler">
+  
+  <section class="cat" id="mezeler" aria-labelledby="h-mezeler">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-mezeler">Mezeler</h2>
-        <p class="small">Sofraya ilk gelenler. Ekmeğin yanına, köftenin yanına.</p>
-        <p class="meta num">8 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="8 ürün"><b aria-hidden="true">8</b></span>
+        <h2 id="h-mezeler">Mezeler</h2>
+        <p class="body">Sofraya ilk gelenler. Ekmeğin yanına, köftenin yanına.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Pişmiş Kırmızı Biber</span><span class="pr">000 ₺</span></li><li><span class="nm">Süzme Cacık<span class="tag tag-veg">Vejetaryen</span></span><span class="pr">000 ₺</span></li><li><span class="nm">Sirkeli Çoban Salata</span><span class="pr">000 ₺</span></li><li><span class="nm">Geleneksel Turşu</span><span class="pr">000 ₺</span></li><li><span class="nm">Tahinli Piyaz<span class="tag tag-veg">Vejetaryen</span></span><span class="pr">000 ₺</span></li><li><span class="nm">Acılı Sos<span class="tag tag-hot">Acılı</span></span><span class="pr">000 ₺</span></li><li><span class="nm">Yoğurtlu Biber</span><span class="pr">000 ₺</span></li><li><span class="nm">Kimyonlu Frenk Kızartması</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="ara-sicak" aria-labelledby="h-ara-sicak">
+    </div>
+  </section>
+  <section class="cat" id="ara-sicak" aria-labelledby="h-ara-sicak">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-ara-sicak">Ara Sıcak</h2>
-        <p class="small">Ana yemekten önce iki sıcak lokma.</p>
-        <p class="meta num">2 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="2 ürün"><b aria-hidden="true">2</b></span>
+        <h2 id="h-ara-sicak">Ara Sıcak</h2>
+        <p class="body">Ana yemekten önce iki sıcak lokma.</p>
       </div>
       <ul class="shelf"><li><span class="nm">İçli Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Paçanga Böreği</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="kofteler" aria-labelledby="h-kofteler">
+    </div>
+  </section>
+  <section class="cat" id="kofteler" aria-labelledby="h-kofteler">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-kofteler">Köfteler</h2>
-        <p class="small">Altı klasik köfte; sarmaları ve acılısıyla.</p>
-        <p class="meta num">6 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="6 ürün"><b aria-hidden="true">6</b></span>
+        <h2 id="h-kofteler">Köfteler</h2>
+        <p class="body">Altı klasik köfte; sarmaları ve acılısıyla.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Kaşarlı Sarma Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Bademli Sarma Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Fıstıklı Sarma Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Acılı Köfte<span class="tag tag-hot">Acılı</span></span><span class="pr">000 ₺</span></li><li><span class="nm">Beğendili Köfte</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="ozel-gun" aria-labelledby="h-ozel-gun">
+    </div>
+  </section>
+  <section class="cat band-green cat-green" id="ozel-gun" aria-labelledby="h-ozel-gun">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-ozel-gun">Özel Gün Köfteleri</h2>
-        <p class="small">Beş şehirden, beş özel gün köftesi.</p>
-        <p class="meta num">5 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="5 ürün"><b aria-hidden="true">5</b></span>
+        <h2 id="h-ozel-gun">Özel Gün Köfteleri</h2>
+        <p class="body">Beş şehirden, beş özel gün köftesi.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Manisa Kebabı</span><span class="pr">000 ₺</span></li><li><span class="nm">Tire Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Akçaabat Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Pideli Köfte</span><span class="pr">000 ₺</span></li><li><span class="nm">Vişneli Köfte</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="ana-yemek" aria-labelledby="h-ana-yemek">
+    </div>
+  </section>
+  <section class="cat" id="ana-yemek" aria-labelledby="h-ana-yemek">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-ana-yemek">Ana Yemek</h2>
-        <p class="small">Izgaradan, ocaktan, tencereden.</p>
-        <p class="meta num">6 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="6 ürün"><b aria-hidden="true">6</b></span>
+        <h2 id="h-ana-yemek">Ana Yemek</h2>
+        <p class="body">Izgaradan, ocaktan, tencereden.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Harbiye Tavuk Izgara</span><span class="pr">000 ₺</span></li><li><span class="nm">Kuzu Pirzola</span><span class="pr">000 ₺</span></li><li><span class="nm">Izgara Tavuk Kanat</span><span class="pr">000 ₺</span></li><li><span class="nm">Rize Usulü Kavurma</span><span class="pr">000 ₺</span></li><li><span class="nm">Tereyağlı Kuru Fasulye</span><span class="pr">000 ₺</span></li><li><span class="nm">Antrikot Döner</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="tatlilar" aria-labelledby="h-tatlilar">
+    </div>
+  </section>
+  <section class="cat" id="tatlilar" aria-labelledby="h-tatlilar">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-tatlilar">Tatlılar</h2>
-        <p class="small">Şerbetlisi ve helvasıyla beş tatlı.</p>
-        <p class="meta num">5 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="5 ürün"><b aria-hidden="true">5</b></span>
+        <h2 id="h-tatlilar">Tatlılar</h2>
+        <p class="body">Şerbetlisi ve helvasıyla beş tatlı.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Şekerpare</span><span class="pr">000 ₺</span></li><li><span class="nm">Kalburabastı</span><span class="pr">000 ₺</span></li><li><span class="nm">Süt Helvası</span><span class="pr">000 ₺</span></li><li><span class="nm">Un Helvası</span><span class="pr">000 ₺</span></li><li><span class="nm">Ekmek Kadayıfı</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="soguk-icecekler" aria-labelledby="h-soguk-icecekler">
+    </div>
+  </section>
+  <section class="cat" id="soguk-icecekler" aria-labelledby="h-soguk-icecekler">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-soguk-icecekler">Soğuk İçecekler</h2>
-        <p class="small">Sofranın serin tarafı.</p>
-        <p class="meta num">5 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="5 ürün"><b aria-hidden="true">5</b></span>
+        <h2 id="h-soguk-icecekler">Soğuk İçecekler</h2>
+        <p class="body">Sofranın serin tarafı.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Ayran</span><span class="pr">000 ₺</span></li><li><span class="nm">Turşulu Ayran</span><span class="pr">000 ₺</span></li><li><span class="nm">Gazoz</span><span class="pr">000 ₺</span></li><li><span class="nm">Reyhan Şerbeti</span><span class="pr">000 ₺</span></li><li><span class="nm">Bal Şerbeti</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="sicak-icecekler" aria-labelledby="h-sicak-icecekler">
+    </div>
+  </section>
+  <section class="cat" id="sicak-icecekler" aria-labelledby="h-sicak-icecekler">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-sicak-icecekler">Sıcak İçecekler</h2>
-        <p class="small">Yemekten sonra ya da sabah ilk iş.</p>
-        <p class="meta num">5 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="5 ürün"><b aria-hidden="true">5</b></span>
+        <h2 id="h-sicak-icecekler">Sıcak İçecekler</h2>
+        <p class="body">Yemekten sonra ya da sabah ilk iş.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Sıcak Paluze Çeşitleri</span><span class="pr">000 ₺</span></li><li><span class="nm">Bitki Çayı</span><span class="pr">000 ₺</span></li><li><span class="nm">Filtre ve Makine Kahveleri</span><span class="pr">000 ₺</span></li><li><span class="nm">Türk Kahvesi</span><span class="pr">000 ₺</span></li><li><span class="nm">Çay</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="kahvalti" aria-labelledby="h-kahvalti">
+    </div>
+  </section>
+  <section class="cat" id="kahvalti" aria-labelledby="h-kahvalti">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-kahvalti">Kahvaltı</h2>
-        <p class="small">Kahvaltı saatleri [00:00 – 00:00]</p>
-        <p class="meta num">3 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="3 ürün"><b aria-hidden="true">3</b></span>
+        <h2 id="h-kahvalti">Kahvaltı</h2>
+        <p class="body">Kahvaltı saatleri [00:00 – 00:00]</p>
       </div>
       <ul class="shelf"><li><span class="nm">Balkan Kahvaltısı</span><span class="pr">000 ₺</span></li><li><span class="nm">10 Çeşit Sabah Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">Baharatlı Kemik Suyu Shot</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <section class="cat" id="corbalar" aria-labelledby="h-corbalar">
+    </div>
+  </section>
+  <section class="cat" id="corbalar" aria-labelledby="h-corbalar">
+    <div class="wrap cat-in">
       <div class="cat-head">
-        <h2 class="h3" id="h-corbalar">Çorba Çeşitleri</h2>
-        <p class="small">On kâse; sabah erkenden ocakta.</p>
-        <p class="meta num">10 ürün</p>
+        <span class="lid lid-sm" role="img" aria-label="10 ürün"><b aria-hidden="true">10</b></span>
+        <h2 id="h-corbalar">Çorba Çeşitleri</h2>
+        <p class="body">On kâse; sabah erkenden ocakta.</p>
       </div>
       <ul class="shelf"><li><span class="nm">Lebeniye Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">Sütlü Badem Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">Süzme Mercimek Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">Beyran</span><span class="pr">000 ₺</span></li><li><span class="nm">Tavuk Suyu Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">Tavuklu Tarhana Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">Enginar Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">Ezogelin Çorbası</span><span class="pr">000 ₺</span></li><li><span class="nm">İşkembe</span><span class="pr">000 ₺</span></li><li><span class="nm">Kelle Paça</span><span class="pr">000 ₺</span></li></ul>
-    </section>
-    <p class="meta price-note">Fiyatlar örnek olarak 000 ₺ gösterilmiştir</p>
-  </div>
+    </div>
+  </section>
+  <div class="wrap"><p class="meta price-note">Fiyatlar örnek olarak 000 ₺ gösterilmiştir</p></div>
 
   <section class="section" style="padding-top:0">
     <div class="wrap">
@@ -283,7 +296,7 @@
       var a = links[i], bar = a.parentNode;
       bar.scrollTo({ left: a.offsetLeft - 24, behavior: 'smooth' });
     });
-  }, { rootMargin: '-160px 0px -60% 0px' });
+  }, { rootMargin: '-150px 0px -60% 0px' });
   secs.forEach(function (s) { io.observe(s); });
 })();
 </script>

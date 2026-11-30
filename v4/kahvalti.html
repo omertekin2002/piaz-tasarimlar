@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -48,23 +48,28 @@
 
 <main>
 
-  <section class="page-head" aria-labelledby="k-baslik">
+  <section class="page-head band band-corba" aria-labelledby="k-baslik">
     <div class="wrap">
       <div class="head-text">
         <h1 class="h1" id="k-baslik">Kahvaltı</h1>
         <p class="lead">Kapı açıldığında ilk kâseler hazır. On çeşit sabah çorbası, Balkan Kahvaltısı ve Baharatlı Kemik Suyu Shot.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
-          <a class="btn btn-secondary" href="menu.html#kahvalti">Menüde gör</a>
+          <a class="btn btn-paper btn-lg" href="iletisim.html">Masanı ayırt</a>
+          <a class="btn btn-ghost btn-lg" href="menu.html#kahvalti">Menüde gör</a>
         </div>
       </div>
-      <figure class="head-media">
-        <img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" fetchpriority="high">
+      <figure class="bowl-art" style="margin:0">
+        <svg viewBox="0 0 600 320" role="img" aria-labelledby="bowl-t">
+          <title id="bowl-t">ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı, bir kâse biçiminde</title>
+          <defs><clipPath id="bowl"><path d="M12 16h576a288 288 0 0 1-576 0Z"/></clipPath></defs>
+          <image href="../assets/renders/corba-kavanoz-duvari.jpg" x="12" y="16" width="576" height="304" preserveAspectRatio="xMidYMin slice" clip-path="url(#bowl)"/>
+          <rect width="600" height="16" fill="#121212"/>
+        </svg>
       </figure>
     </div>
   </section>
 
-  <section aria-label="Kahvaltı saatleri">
+  <section aria-label="Kahvaltı saatleri" style="padding-top:48px">
     <div class="wrap">
       <div class="hours-strip">
         <span class="hours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Kahvaltı saatleri</span>
@@ -73,12 +78,12 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="corba-baslik">
+  <section class="section" style="padding-top:var(--section-y)" aria-labelledby="corba-baslik">
     <div class="wrap">
       <div class="sec-head">
         <div style="display:grid;gap:16px">
           <p class="label" style="display:flex;align-items:center;gap:10px"><span class="mk mk-lg mk-corba" aria-hidden="true"></span>Sabah çorbası</p>
-          <h2 class="h2" id="corba-baslik">10 Çeşit Sabah Çorbası</h2>
+          <h2 class="h2" id="corba-baslik">10 Çeşit Sabah <span class="t-corba">Çorbası</span></h2>
         </div>
         <div style="display:grid;gap:12px">
           <p class="body-2">Süzme mercimekten kelle paçaya, on kâse. Yanına limon, pul biber ve taze ekmek.</p>
@@ -139,22 +144,20 @@
       </div>
     </div>
   </section>
-
-  <section class="section" aria-labelledby="rez-baslik">
-    <div class="wrap">
-      <div class="cta">
-        <div class="cta-text">
-          <h2 class="h2" id="rez-baslik">Sabah masanı ayırt</h2>
-          <p class="lead">Sabaha kalabalık mı geliyorsun? Masanı önceden ayırt; talebin bize ulaşınca seni arayıp onaylayacağız.</p>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
-          <a class="btn btn-secondary" href="menu.html#corbalar">Çorba çeşitleri</a>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
+
+<section class="cta-dark" aria-labelledby="rez-baslik">
+  <div class="wrap">
+    <div>
+      <h2 class="h2" id="rez-baslik">Sabah masanı ayırt</h2>
+      <p class="lead">Sabaha kalabalık mı geliyorsun? Masanı önceden ayırt; talebin bize ulaşınca seni arayıp onaylayacağız.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-primary btn-lg" href="iletisim.html">Masanı ayırt</a>
+      <a class="btn btn-ghost btn-lg" href="menu.html#corbalar">Çorba çeşitleri</a>
+    </div>
+  </div>
+</section>
 
 <footer class="site-footer">
   <div class="wrap">
