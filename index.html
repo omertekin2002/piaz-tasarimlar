@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Web sitesi tasarımları</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ee; --card:#fdfbf7; --raised:#efe9df;
+  --text:#1f1b16; --text-2:#5e554a; --muted:#7b7266;
+  --line:rgba(31,27,22,.08); --line-2:rgba(31,27,22,.14);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 15px/22px Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:48px 32px 96px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+header img{width:112px;height:auto;display:block}
+h1{margin:32px 0 0;font-size:36px;line-height:1.15;font-weight:500;letter-spacing:-.01em}
+.lead{margin:12px 0 0;max-width:36rem;color:var(--text-2);font-size:16px;line-height:24px}
+.dev{display:flex;gap:4px;background:var(--raised);border-radius:10px;padding:4px}
+.dev button{all:unset;cursor:pointer;height:32px;padding:0 16px;border-radius:6px;font-weight:500;font-size:14px;display:inline-flex;align-items:center;gap:8px;color:var(--text-2);transition:background-color .15s var(--ease),color .15s var(--ease)}
+.dev button:hover{color:var(--text)}
+.dev button[aria-pressed="true"]{background:var(--card);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.dev button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:40px}
+.card{grid-column:span 2;display:flex;flex-direction:column;background:var(--card);border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 0 0 1px var(--line);transition:box-shadow .18s var(--ease)}
+.card:nth-child(-n+2){grid-column:span 3}
+.card:hover{box-shadow:0 0 0 1px var(--line-2),0 8px 24px rgba(0,0,0,.06)}
+.card:focus-visible{outline:2px solid var(--text);outline-offset:4px}
+.shot{aspect-ratio:16/10;overflow:hidden;background:var(--raised)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.m .shot{display:flex;justify-content:center;align-items:flex-start;padding-top:24px}
+.m .shot img{width:44%;height:auto;aspect-ratio:390/760;border-radius:12px 12px 0 0;box-shadow:0 0 0 1px var(--line-2)}
+.body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:4px;flex:1}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.n{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.body h2{margin:0;font-size:20px;line-height:28px;font-weight:500}
+.body p{margin:4px 0 0;color:var(--text-2);font-size:14px;line-height:20px}
+.sw{display:flex;gap:4px}
+.sw span{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:20px;max-width:44rem}
+@media (max-width:960px){.grid{grid-template-columns:1fr 1fr}.card,.card:nth-child(-n+2){grid-column:auto}}
+@media (max-width:640px){.wrap{padding:32px 20px 64px}h1{font-size:28px}.grid{grid-template-columns:1fr;gap:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <img src="assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53">
+    <h1>Web sitesi tasarımları</h1>
+    <p class="lead">Aynı içerik, beş tasarım dili. Bir tasarımı açtıktan sonra alttaki bardan aynı sayfada kalarak diğer tasarımlara ve mobil önizlemeye geçebilirsin</p>
+  </div>
+  <div class="dev" role="group" aria-label="Görünüm">
+    <button type="button" data-dev="d">Masaüstü</button>
+    <button type="button" data-dev="m">Mobil</button>
+  </div>
+</header>
+
+<main class="grid">
+  <a class="card" data-v="1" href="v1/">
+    <div class="shot"><img src="thumbs/v1.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Karo</h2><span class="n">1</span></div>
+      <p>Marka sisteminin kendisi: krem zemin, bordo, slab başlıklar ve kırmızı karo bandı</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#fbf8f3"></span><span style="background:#5B0923"></span><span style="background:#9B1F26"></span><span style="background:#4A2E22"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="2" href="v2/">
+    <div class="shot"><img src="thumbs/v2.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Taze</h2><span class="n">2</span></div>
+      <p>Turşu kavanozu duvarından çıkan ferah bir dil: beyaz ve koyu yeşil, sayılarda hardal kapak</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#FFFDF8"></span><span style="background:#1F4A2C"></span><span style="background:#F2B33D"></span><span style="background:#CDE3B0"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="3" href="v3/">
+    <div class="shot"><img src="thumbs/v3.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Endeks</h2><span class="n">3</span></div>
+      <p>Menüyü dizin gibi okuyan editoryal ızgara: ürün numaraları, ince çizgiler, dar başlıklar</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#EFEDE7"></span><span style="background:#141414"></span><span style="background:#E0461F"></span><span style="background:#C9C5BC"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="4" href="v4/">
+    <div class="shot"><img src="thumbs/v4.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Geometri</h2><span class="n">4</span></div>
+      <p>Köfte daire, çorba yarım daire, tavuk çeyrek daire. Renk tek bir afişte, şekiller menüde işaret</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#2340B5"></span><span style="background:#D2381F"></span><span style="background:#F6C343"></span><span style="background:#121212"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="5" href="v5/">
+    <div class="shot"><img src="thumbs/v5.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Gece</h2><span class="n">5</span></div>
+      <p>Akşam ışıkları yanmış lokanta: koyu zemin, sinema karesi gibi renderlar, opal lamba ışığı</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#15110E"></span><span style="background:#2A221D"></span><span style="background:#FFD9A0"></span><span style="background:#F3EBE1"></span></div></div>
+    </div>
+  </a>
+</main>
+
+<footer>Tasarım önizlemesidir. Köşeli parantezli alanlar ([Adres], [Telefon] gibi) işletmeden gelecek bilgilerle doldurulacak</footer>
+</div>
+<script>
+(function () {
+  var KEY = 'piaz-device';
+  var cur;
+  try { cur = localStorage.getItem(KEY); } catch (e) {}
+  if (cur !== 'd' && cur !== 'm') cur = window.innerWidth < 768 ? 'd' : 'd';
+  var btns = document.querySelectorAll('.dev button');
+  var cards = document.querySelectorAll('.card');
+  var grid = document.querySelector('.grid');
+  function apply(d) {
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-dev') === d ? 'true' : 'false'); });
+    grid.classList.toggle('m', d === 'm');
+    cards.forEach(function (c) {
+      var v = c.getAttribute('data-v');
+      c.href = d === 'm' && window.innerWidth >= 768 ? 'onizleme.html?u=' + encodeURIComponent('v' + v + '/') : 'v' + v + '/';
+      c.querySelector('img').src = 'thumbs/v' + v + (d === 'm' ? '-m' : '') + '.jpg';
+    });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var d = b.getAttribute('data-dev');
+      try { localStorage.setItem(KEY, d); } catch (e) {}
+      apply(d);
+    });
+  });
+  apply(cur);
+})();
+</script>
+</body>
+</html>

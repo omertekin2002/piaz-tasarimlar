@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Mekân</title>
+<meta name="description" content="PIAZ mekânı: kırmızı karo, ceviz lambri, opal lambalar ve şemsiyeli teras. İç mimari konsept renderları ve kat planı.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.gal__bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 32px; }
+.gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 24px; }
+.gal__item img { height: 300px; }
+.gal__item[hidden] { display: none; }
+.plan { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px 48px; align-items: start; }
+.plan .fig img { height: auto; aspect-ratio: 16 / 9; mix-blend-mode: multiply; background: transparent; }
+.plan__side { display: flex; flex-direction: column; gap: 24px; }
+.cap__head, .cap__row { display: grid; grid-template-columns: 32px 1fr auto; gap: 16px; align-items: baseline; }
+.cap__head { padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
+.cap__row { padding: 14px 0; border-bottom: 1px solid var(--hair); font-size: 17px; line-height: 24px; }
+.cap__row--sum { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-weight: 500; margin-top: -1px; }
+.cap__row .meta:last-child { color: var(--ink); font-size: 13px; }
+.group { background: var(--night); color: var(--on-night); margin-top: var(--section); border-bottom: 1px solid var(--hair-night); }
+.group ~ * {}
+body .foot { margin-top: 0; }
+.group .wrap { padding-top: 96px; padding-bottom: 96px; }
+.group__grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px 48px; align-items: end; }
+.group__grid > div:first-child p { color: var(--on-night-2); max-width: 520px; margin-top: 24px; }
+.group__side { display: flex; flex-direction: column; gap: 20px; }
+.group .btn--line { color: var(--on-night); border-color: var(--on-night); }
+@media (max-width: 860px) {
+  .gal { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
+  .gal__item img { height: 140px; }
+  .gal__item figcaption { flex-direction: column; gap: 2px; }
+  .plan { grid-template-columns: 1fr; gap: 24px; }
+  .group .wrap { padding-top: 64px; padding-bottom: 64px; }
+  .group__grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+</svg>
+
+<header>
+  <div class="strip">
+    <div class="wrap">
+      <span class="meta meta--on">Köfte, tavuk, çorba</span>
+      <span class="meta meta--addr">[Adres]</span>
+      <span class="meta meta--addr">[Telefon]</span>
+      <span class="meta meta--on">Bugün açık · [00:00 – 00:00]</span>
+    </div>
+  </div>
+  <div class="nav">
+    <div class="wrap">
+      <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53"></a>
+      <nav class="nav__links" aria-label="Ana menü">
+        <a href="menu.html">Menü</a>
+        <a href="kahvalti.html">Kahvaltı</a>
+        <a href="hikayemiz.html">Hikâyemiz</a>
+        <a href="mekan.html" aria-current="page">Mekân</a>
+        <a href="blog.html">Blog</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <div class="nav__end">
+        <a class="btn btn--accent btn--sm" href="iletisim.html">Rezervasyon</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+          <svg class="i"><use href="#i-menu"/></svg><span>Menü</span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__panel" id="nav-panel">
+      <ul class="wrap">
+        <li><a href="menu.html">Menü <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="kahvalti.html">Kahvaltı <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="hikayemiz.html">Hikâyemiz <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="mekan.html" aria-current="page">Mekân <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="blog.html">Blog <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="iletisim.html">İletişim ve rezervasyon <svg class="i"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="phead wrap">
+    <div class="phead__meta">
+      <span class="meta">12 görsel · 1 kat planı</span>
+      <span class="meta">Salon, açık mutfak, teras</span>
+    </div>
+    <h1 class="display display--xl enter">Mekân</h1>
+    <div class="phead__row">
+      <p class="head__label">Malzeme ve ışık</p>
+      <div class="phead__aside enter enter--2">
+        <p class="lead">Kırmızı karo duvarlar, ceviz lambri, opal glob lambalar ve bakır kazanlar. Çizgili mermer zeminde uzun masalar; camın önünde sabah ışığı, dışarıda şemsiyeli bir teras.</p>
+        <p class="meta">Görseller iç mimari konsept renderlarıdır</p>
+      </div>
+    </div>
+    <figure class="fig phead__fig enter enter--3">
+      <img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş açıdan salon ve cam cephe" width="1600" height="900" fetchpriority="high">
+      <figcaption><span class="meta">Fig. 00 — Salon, geniş açı</span><span class="meta">Konsept render</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="section wrap" aria-labelledby="g-h">
+    <div class="head">
+      <p class="head__label">Galeri</p>
+      <div class="head__main"><h2 class="display display--l" id="g-h">On iki kare</h2></div>
+    </div>
+    <div class="gal__bar">
+      <div class="chips chips--scroll" role="group" aria-label="Alana göre süz">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">Tümü<span class="n">12</span></button>
+        <button class="chip" type="button" data-f="salon" aria-pressed="false">Salon<span class="n">6</span></button>
+        <button class="chip" type="button" data-f="mutfak" aria-pressed="false">Açık mutfak<span class="n">3</span></button>
+        <button class="chip" type="button" data-f="teras" aria-pressed="false">Teras<span class="n">3</span></button>
+      </div>
+      <span class="meta" aria-live="polite">Gösterilen <span id="g-n">12</span> / 12</span>
+    </div>
+    <div class="gal">
+        <figure class="fig gal__item" data-area="salon"><img src="../assets/renders/salon-bar.jpg" alt="Salon ve bar tezgâhı" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 01 — Salon, bar</span><span class="meta">Salon</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="salon"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar ve opal lambalar" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 02 — Çerçeveli duvar</span><span class="meta">Salon</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="salon"><img src="../assets/renders/salon-kasa.jpg" alt="KASA tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 03 — Kasa</span><span class="meta">Salon</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="salon"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş açıdan salon ve cam cephe" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 04 — Pencere, geniş</span><span class="meta">Salon</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="salon"><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 05 — Pencere önü</span><span class="meta">Salon</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="salon"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun masa" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 06 — Uzun masa</span><span class="meta">Salon</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="mutfak"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfak, bakır kazanlar ve kırmızı karo" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 07 — Bakır kazanlar</span><span class="meta">Açık mutfak</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="mutfak"><img src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı ve opal lambalar" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 08 — Servis tezgâhı</span><span class="meta">Açık mutfak</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="mutfak"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı kavanoz duvarı" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 09 — Kavanoz duvarı</span><span class="meta">Açık mutfak</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="teras"><img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 10 — Teras girişi</span><span class="meta">Teras</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="teras"><img src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras, önden" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 11 — Teras, önden</span><span class="meta">Teras</span></figcaption></figure>
+        <figure class="fig gal__item" data-area="teras"><img src="../assets/renders/teras.jpg" alt="Teras yandan, bitkiler" width="1600" height="900" loading="lazy"><figcaption><span class="meta">Fig. 12 — Teras, yandan</span><span class="meta">Teras</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="p-h">
+    <div class="head">
+      <p class="head__label">Kat planı</p>
+      <div class="head__main"><h2 class="display display--l" id="p-h">Üstten bakış</h2></div>
+    </div>
+    <div class="plan">
+      <figure class="fig">
+        <img src="../assets/renders/kat-plani.jpg" alt="PIAZ kat planı, üstten görünüm" width="1600" height="900" loading="lazy">
+        <figcaption><span class="meta">Fig. 13 — Kat planı</span></figcaption>
+      </figure>
+      <div class="plan__side">
+        <p class="body-2">[Kat planı açıklaması: alanlar, giriş, erişilebilirlik]</p>
+        <div>
+          <div class="cap__head"><span class="meta"></span><span class="meta">Alan</span><span class="meta">Kapasite</span></div>
+          <div class="cap__row"><span class="meta">A</span><span>İç salon</span><span class="meta">[00 kişi]</span></div>
+          <div class="cap__row"><span class="meta">B</span><span>Teras</span><span class="meta">[00 kişi]</span></div>
+          <div class="cap__row"><span class="meta">C</span><span>Açık mutfak ve servis</span><span class="meta">—</span></div>
+          <div class="cap__row cap__row--sum"><span class="meta">Σ</span><span>Toplam</span><span class="meta">[00 kişi]</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group on-night" aria-labelledby="t-h">
+    <div class="wrap">
+      <p class="head__label" style="border-top:1px solid var(--on-night);padding-top:20px;margin-bottom:40px">Toplu yemek ve özel gün</p>
+      <div class="group__grid">
+        <div>
+          <h2 class="display display--l" id="t-h">Kalabalık<br>bir sofra mı?</h2>
+          <p>Doğum günü, iş yemeği, aile sofrası. Tarihi ve kişi sayısını yaz, sana dönelim.</p>
+        </div>
+        <div class="group__side">
+          <dl class="facts">
+            <div><dt>İç salon</dt><dd>[00 kişi]</dd></div>
+            <div><dt>Teras</dt><dd>[00 kişi]</dd></div>
+          </dl>
+          <div><a class="btn btn--accent" href="iletisim.html">Talep gönder <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          <span class="meta">Telefon · [Telefon] · [E-posta]</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot on-night">
+  <div class="wrap">
+    <div class="foot__top">
+      <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
+      <span class="meta">Köfte, tavuk ve çorba. Sabahları kahvaltı</span>
+    </div>
+    <div class="foot__grid">
+      <div>
+        <p class="foot__label">Rezervasyon</p>
+        <p class="foot__list">Formdan ya da telefonla: [Telefon]</p>
+      </div>
+      <div>
+        <p class="foot__label">İletişim</p>
+        <p class="foot__list">[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
+      </div>
+      <div class="foot__hours">
+        <p class="foot__label">Saatler</p>
+        <div><span>Her gün</span><span class="meta">[00:00 – 00:00]</span></div>
+        <div><span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div>
+      </div>
+      <nav aria-label="Alt menü">
+        <p class="foot__label">Dizin</p>
+        <ul class="foot__list">
+          <li><a href="./">Ana sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+          <li><a href="mekan.html">Mekân</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot__bottom">
+      <span class="meta">© PIAZ [Yıl]</span>
+      <span class="meta">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="meta" id="kvkk">[KVKK aydınlatma metni]</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var t = document.querySelector('.nav__toggle');
+  var p = document.getElementById('nav-panel');
+  if (!t || !p) return;
+  t.addEventListener('click', function () {
+    var open = p.classList.toggle('is-open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    t.querySelector('use').setAttribute('href', open ? '#i-close' : '#i-menu');
+    t.querySelector('span').textContent = open ? 'Kapat' : 'Menü';
+  });
+})();
+</script>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip[data-f]');
+  var items = document.querySelectorAll('.gal__item');
+  var n = document.getElementById('g-n');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var f = c.dataset.f, k = 0;
+      chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      items.forEach(function (it) { var on = f === 'all' || it.dataset.area === f; it.hidden = !on; if (on) k++; });
+      n.textContent = k;
+    });
+  });
+})();
+</script>
+<script>window.PIAZ_PAGE={v:3,page:'mekan'}</script><script src="../_shared/switcher.js" defer></script>
+</body>
+</html>

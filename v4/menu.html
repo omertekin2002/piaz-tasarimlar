@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Menü</title>
+<meta name="description" content="PIAZ menüsü: köfteler, özel gün köfteleri, tavuk ve ızgaralar, on çeşit çorba, mezeler, tatlılar ve içecekler.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="84" height="40"></a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="menu.html" aria-current="page">Menü</a>
+      <a href="kahvalti.html">Kahvaltı</a>
+      <a href="hikayemiz.html">Hikâyemiz</a>
+      <a href="mekan.html">Mekân</a>
+      <a href="blog.html">Blog</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
+        <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil menü">
+    <ul>
+      <li><a href="menu.html" aria-current="page">Menü</a></li>
+      <li><a href="kahvalti.html">Kahvaltı</a></li>
+      <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+      <li><a href="mekan.html">Mekân</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+    </ul>
+    <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-head" aria-labelledby="menu-baslik">
+    <div class="wrap">
+      <div class="head-text">
+        <p class="label num">10 kategori · 55 ürün</p>
+        <h1 class="h1" id="menu-baslik">Menü</h1>
+        <p class="lead">Köfte, tavuk ve çorbanın etrafında mezeler, ara sıcaklar, tatlılar ve içecekler. Bir kategoriye tıkla, o bölüme geç.</p>
+        <div class="legend" aria-label="Etiketler">
+          <span class="item"><span class="tag">Acılı</span>Acı biberli ya da acı soslu ürün</span>
+          <span class="item"><span class="tag">Vejetaryen</span>Et içermez</span>
+        </div>
+      </div>
+
+      <figure class="menu-poster" aria-label="Üç ayak">
+        <div class="keys">
+          <a href="#kofteler">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="60" fill="#d2381f"/></svg>
+            <span class="k-name">Köfteler</span><span class="k-count">11 ürün</span>
+          </a>
+          <a href="#ana-yemek">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M0 120V0a120 120 0 0 1 120 120Z" fill="#f6c343"/></svg>
+            <span class="k-name">Tavuk ve ızgara</span><span class="k-count">6 ürün</span>
+          </a>
+          <a href="#corbalar">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><rect x="0" y="52" width="120" height="8" fill="#121212"/><path d="M4 60h112a56 56 0 0 1-112 0Z" fill="#2340b5"/></svg>
+            <span class="k-name">Çorbalar</span><span class="k-count">10 ürün</span>
+          </a>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-label="Menü kategorileri">
+    <div class="wrap menu-layout">
+      <nav class="cat-nav" aria-label="Kategoriler">
+        <p class="label">Kategoriler</p>
+        <a href="#mezeler"><span class="mk-slot"></span>Mezeler<span class="c">8</span></a>
+        <a href="#ara-sicak"><span class="mk-slot"></span>Ara sıcak<span class="c">2</span></a>
+        <a href="#kofteler"><span class="mk-slot"><span class="mk mk-kofte" aria-hidden="true"></span></span>Köfteler<span class="c">6</span></a>
+        <a href="#ozel-gun"><span class="mk-slot"><span class="mk mk-kofte" aria-hidden="true"></span></span>Özel gün köfteleri<span class="c">5</span></a>
+        <a href="#ana-yemek"><span class="mk-slot"><span class="mk mk-tavuk" aria-hidden="true"></span></span>Ana yemek<span class="c">6</span></a>
+        <a href="#tatlilar"><span class="mk-slot"></span>Tatlılar<span class="c">5</span></a>
+        <a href="#soguk-icecek"><span class="mk-slot"></span>Soğuk içecekler<span class="c">5</span></a>
+        <a href="#sicak-icecek"><span class="mk-slot"></span>Sıcak içecekler<span class="c">5</span></a>
+        <a href="#kahvalti"><span class="mk-slot"></span>Kahvaltı<span class="c">3</span></a>
+        <a href="#corbalar"><span class="mk-slot"><span class="mk mk-corba" aria-hidden="true"></span></span>Çorba çeşitleri<span class="c">10</span></a>
+      </nav>
+      <div class="menu-secs">
+        <section class="menu-sec" id="mezeler" aria-labelledby="h-mezeler">
+          <div class="menu-sec-head"><h2 class="h3" id="h-mezeler">Mezeler</h2><span class="c">8 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Pişmiş Kırmızı Biber</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Süzme Cacık</span><span class="tag">Vejetaryen</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Sirkeli Çoban Salata</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Geleneksel Turşu</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Tahinli Piyaz</span><span class="tag">Vejetaryen</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Acılı Sos</span><span class="tag">Acılı</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Yoğurtlu Biber</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Kimyonlu Frenk Kızartması</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="ara-sicak" aria-labelledby="h-ara-sicak">
+          <div class="menu-sec-head"><h2 class="h3" id="h-ara-sicak">Ara sıcak</h2><span class="c">2 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">İçli Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Paçanga Böreği</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="kofteler" aria-labelledby="h-kofteler">
+          <div class="menu-sec-head"><span class="mk mk-lg mk-kofte" aria-hidden="true"></span><h2 class="h3" id="h-kofteler">Köfteler</h2><span class="c">6 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Kaşarlı Sarma Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Bademli Sarma Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Fıstıklı Sarma Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Acılı Köfte</span><span class="tag">Acılı</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Beğendili Köfte</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="ozel-gun" aria-labelledby="h-ozel-gun">
+          <div class="menu-sec-head"><span class="mk mk-lg mk-kofte" aria-hidden="true"></span><h2 class="h3" id="h-ozel-gun">Özel gün köfteleri</h2><span class="c">5 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Manisa Kebabı</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Tire Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Akçaabat Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Pideli Köfte</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Vişneli Köfte</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="ana-yemek" aria-labelledby="h-ana-yemek">
+          <div class="menu-sec-head"><span class="mk mk-lg mk-tavuk" aria-hidden="true"></span><h2 class="h3" id="h-ana-yemek">Ana yemek</h2><span class="c">6 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Harbiye Tavuk Izgara</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Kuzu Pirzola</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Izgara Tavuk Kanat</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Rize Usulü Kavurma</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Tereyağlı Kuru Fasulye</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Antrikot Döner</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="tatlilar" aria-labelledby="h-tatlilar">
+          <div class="menu-sec-head"><h2 class="h3" id="h-tatlilar">Tatlılar</h2><span class="c">5 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Şekerpare</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Kalburabastı</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Süt Helvası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Un Helvası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Ekmek Kadayıfı</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="soguk-icecek" aria-labelledby="h-soguk-icecek">
+          <div class="menu-sec-head"><h2 class="h3" id="h-soguk-icecek">Soğuk içecekler</h2><span class="c">5 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Ayran</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Turşulu Ayran</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Gazoz</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Reyhan Şerbeti</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Bal Şerbeti</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="sicak-icecek" aria-labelledby="h-sicak-icecek">
+          <div class="menu-sec-head"><h2 class="h3" id="h-sicak-icecek">Sıcak içecekler</h2><span class="c">5 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Sıcak Paluze Çeşitleri</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Bitki Çayı</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Filtre ve Makine Kahveleri</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Türk Kahvesi</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Çay</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="kahvalti" aria-labelledby="h-kahvalti">
+          <div class="menu-sec-head"><h2 class="h3" id="h-kahvalti">Kahvaltı</h2><span class="c">3 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Balkan Kahvaltısı</span><span class="price">000 ₺</span></li>
+            <li><span class="name">10 Çeşit Sabah Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Baharatlı Kemik Suyu Shot</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+        <section class="menu-sec" id="corbalar" aria-labelledby="h-corbalar">
+          <div class="menu-sec-head"><span class="mk mk-lg mk-corba" aria-hidden="true"></span><h2 class="h3" id="h-corbalar">Çorba çeşitleri</h2><span class="c">10 ürün</span></div>
+          <ul class="menu-items">
+            <li><span class="name">Lebeniye Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Sütlü Badem Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Süzme Mercimek Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Beyran</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Tavuk Suyu Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Tavuklu Tarhana Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Enginar Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Ezogelin Çorbası</span><span class="price">000 ₺</span></li>
+            <li><span class="name">İşkembe</span><span class="price">000 ₺</span></li>
+            <li><span class="name">Kelle Paça</span><span class="price">000 ₺</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="alerjen-baslik">
+    <div class="wrap">
+      <div class="cta">
+        <div class="cta-text">
+          <h2 class="h2" id="alerjen-baslik">Alerjen ve QR menü</h2>
+          <p class="lead">QR menü / alerjen bilgisi için personelimize sorun. Hangi çorbanın hangi gün ocakta olduğunu da servis ekibimizden öğrenebilirsin.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
+          <a class="btn btn-secondary" href="kahvalti.html">Kahvaltıya bak</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı</p>
+      </div>
+      <div class="footer-col">
+        <h2>İletişim</h2>
+        <p>[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
+      </div>
+      <div class="footer-col">
+        <h2>Saatler</h2>
+        <p>Her gün [00:00 – 00:00]<br>Kahvaltı [00:00 – 00:00]</p>
+      </div>
+      <nav class="footer-col" aria-label="Sayfalar">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+          <li><a href="mekan.html">Mekân</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© PIAZ [Yıl]</span>
+      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var b = document.querySelector('.menu-btn'), n = document.getElementById('mobile-nav');
+  if (!b || !n) return;
+  function set(open) {
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+    n.classList.toggle('open', open);
+  }
+  b.addEventListener('click', function () { set(b.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+})();
+</script>
+<script>window.PIAZ_PAGE={v:4,page:'menu'}</script>
+<script src="../_shared/switcher.js" defer></script>
+</body>
+</html>

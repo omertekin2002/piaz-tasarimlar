@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Hikâyemiz</title>
+<meta name="description" content="Esnaf lokantası geleneğini bugünün masasına taşıyan PIAZ’ın hikâyesi.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.idea{display:grid;grid-template-columns:5fr 7fr;gap:var(--s16);align-items:start}
+.idea-mark{background:var(--raised);border-radius:var(--r-panel);padding:var(--s12) var(--s10)}
+.idea-mark img{width:min(280px,100%);height:auto;margin:0 auto}
+.idea-mark p{margin-top:var(--s8);text-align:center}
+.idea .body + .body{margin-top:var(--s4)}
+.idea h2{margin-bottom:var(--s5)}
+.idea .facts{margin-top:var(--s8);padding-top:var(--s6);border-top:1px solid var(--line)}
+.idea .todo{margin-top:var(--s5)}
+.mats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s10) var(--s6)}
+.mat.big{grid-column:span 2}
+.mat figure{margin:0 0 var(--s4);border-radius:var(--r-card);overflow:hidden;background:var(--raised);aspect-ratio:4/3}
+.mat.big figure{aspect-ratio:16/10}
+.mat img{width:100%;height:100%;object-fit:cover}
+.mat .small{margin-top:var(--s1)}
+.note{display:grid;grid-template-columns:6fr 5fr;border-radius:var(--r-panel);overflow:hidden;background:var(--tint)}
+.note-copy{padding:var(--s16) var(--s12);display:flex;flex-direction:column;justify-content:center}
+.note-copy blockquote{margin:0;font:500 32px/1.25 var(--display);letter-spacing:-.01em;color:var(--ink)}
+.note-copy .sign{margin-top:var(--s8);display:flex;align-items:center;gap:var(--s4)}
+.note-copy .sign img{height:32px;width:auto}
+.note-img{position:relative;min-height:420px}
+.note-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (max-width:960px){
+  .idea{grid-template-columns:1fr;gap:var(--s8)}
+  .idea-mark{padding:var(--s10) var(--s6);border-radius:var(--r-card)}
+  .mats{grid-template-columns:1fr 1fr;gap:var(--s8) var(--s4)}
+  .mat.big{grid-column:1/-1}
+  .note{grid-template-columns:1fr;border-radius:var(--r-card)}
+  .note-copy{padding:var(--s10) var(--s6)}
+  .note-copy blockquote{font-size:26px}
+  .note-img{min-height:240px;order:-1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 4.5-5.2 9.4-6.6 10.6a.6.6 0 0 1-.8 0C10.2 19.4 5 14.5 5 10a7 7 0 0 1 14 0"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.5v2.6a1.8 1.8 0 0 1-2 1.8 17.6 17.6 0 0 1-7.7-2.7 17.3 17.3 0 0 1-5.3-5.3A17.6 17.6 0 0 1 3.2 5 1.8 1.8 0 0 1 5 3h2.6a1.8 1.8 0 0 1 1.8 1.5c.1.9.3 1.7.6 2.5a1.8 1.8 0 0 1-.4 1.9L8.5 10a14 14 0 0 0 5.3 5.3l1.1-1.1a1.8 1.8 0 0 1 1.9-.4c.8.3 1.6.5 2.5.6a1.8 1.8 0 0 1 1.7 2.1z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="84" height="40"></a>
+    <nav aria-label="Ana menü">
+      <ul class="nav-links">
+        <li><a href="menu.html">Menü</a></li>
+        <li><a href="kahvalti.html">Kahvaltı</a></li>
+        <li><a href="hikayemiz.html" aria-current="page">Hikâyemiz</a></li>
+        <li><a href="mekan.html">Mekân</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="iletisim.html">Rezervasyon</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menüyü aç">
+      <svg class="ico ico-m"><use href="#i-menu"/></svg><svg class="ico ico-x"><use href="#i-x"/></svg>
+    </button>
+  </div>
+  <div class="mnav" id="mnav" data-open="false">
+    <ul>
+      <li><a href="menu.html">Menü</a></li>
+      <li><a href="kahvalti.html">Kahvaltı</a></li>
+      <li><a href="hikayemiz.html" aria-current="page">Hikâyemiz</a></li>
+      <li><a href="mekan.html">Mekân</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+      <li><a class="btn btn-primary" href="iletisim.html">Rezervasyon</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="icerik">
+<section class="page-head">
+    <div class="wrap">
+      <div class="ph-copy" style="max-width:52rem">
+        <p class="kicker rise">Hikâyemiz</p>
+        <h1 class="page-title rise rise-2">Esnaf lokantası, bugünün masasında</h1>
+        <p class="lead rise rise-3">Köfte, tavuk ve çorba. Bir lokantanın sofrasına yıllardır ne getirdiyse biz de onu getiriyoruz; sadece masayı biraz ferahlattık.</p>
+      </div>
+      <figure class="wide-img"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Uzun ceviz masa ve salon" width="1600" height="900" fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="h-idea">
+    <div class="wrap idea">
+      <figure class="idea-mark" style="margin:0">
+        <img src="../assets/logo/piaz-logo-tagline.png" alt="PIAZ logosu ve Köfte, Tavuk, Çorba yazısı" width="981" height="542">
+        <p class="small">Üç kavanoz: köfte, tavuk, çorba. Gerisi bunların etrafında.</p>
+      </figure>
+      <div>
+        <h2 class="h2" id="h-idea">Fikir</h2>
+        <p class="body">Esnaf lokantası bu şehrin en dürüst sofralarından biri: erken açılır, ocak gün boyu yanar, tabak çabuk gelir. PIAZ bu geleneği bugüne taşıma fikriyle doğdu. Menüyü üç şeyin etrafında kurduk: köfte, tavuk ve çorba.</p>
+        <p class="body">Mekânı da aynı sadelikle düşündük. Kırmızı karo, ceviz, opal lambalar ve duvar boyu turşu kavanozları. Tanıdık bir lokanta hissi, ama ferah ve aydınlık.</p>
+        <dl class="facts">
+          <dt>Kuruluş</dt><dd class="num">[Kuruluş yılı]</dd>
+          <dt>Kurucu</dt><dd>[Kurucu adı]</dd>
+        </dl>
+        <p class="meta todo">[Kuruluş hikâyesi işletmeden gelecek: nasıl başladı, ilk tencere, ilk kâse.]</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="h-mats">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker" style="margin-bottom:var(--s3)">Mekânın malzemeleri</p>
+          <h2 class="h2" id="h-mats">Altı malzeme, bir lokanta hissi</h2>
+        </div>
+        <a class="link" href="mekan.html">Galeriye bak <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ul class="mats"><li class="mat big"><figure><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Kırmızı karo kaplı mutfak duvarı" width="1600" height="900" loading="lazy" style="object-position:50% 50%"></figure><h3 class="h4">Kırmızı karo</h3><p class="small">Mutfak duvarında, eski lokantaların silinip parlayan karosu.</p></li><li class="mat big"><figure><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy" style="object-position:40% 50%"></figure><h3 class="h4">Ceviz</h3><p class="small">Lambride ve uzun masalarda. Sıcak, koyu, dokunulası.</p></li><li class="mat"><figure><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Opal glob lambalar ve çerçeveli duvar" width="1600" height="900" loading="lazy" style="object-position:50% 40%"></figure><h3 class="h4">Opal lamba</h3><p class="small">Süt beyazı glob lambalar. Akşam ışığı yumuşak ve sarı.</p></li><li class="mat"><figure><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfakta bakır kazanlar" width="1600" height="900" loading="lazy" style="object-position:78% 60%"></figure><h3 class="h4">Bakır kazan</h3><p class="small">Açık mutfakta, göz önünde. Çorbanın kaynadığı yer.</p></li><li class="mat"><figure><img src="../assets/renders/salon-kasa.jpg" alt="Çizgili mermer zemin ve kasa tezgâhı" width="1600" height="900" loading="lazy" style="object-position:50% 70%"></figure><h3 class="h4">Çizgili mermer</h3><p class="small">Zeminde iki renk, uzun çizgiler. Salonu boydan boya bağlıyor.</p></li><li class="mat"><figure><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Renkli turşu kavanozlarıyla dolu duvar" width="1600" height="900" loading="lazy" style="object-position:25% 50%"></figure><h3 class="h4">Turşu kavanozu</h3><p class="small">Duvar boyu renkli kavanozlar. Bu sitenin renkleri de oradan.</p></li></ul>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="h-do">
+    <div class="wrap split">
+      <div class="split-intro"><h2 class="h2" id="h-do">Ne yapıyoruz?</h2></div>
+      <ol class="rows">
+        <li><span class="n">1</span><div><h3>Güne çorbayla başlarız</h3><p class="body">Kapı açıldığında ilk kâseler hazırdır. Sabah çorbası bizim için bir alışkanlık.</p></div></li>
+        <li><span class="n">2</span><div><h3>Üç şeye odaklanırız</h3><p class="body">Köfte, tavuk, çorba. Mezeler, tatlılar ve içecekler bu üçünü tamamlamak için orada.</p></div></li>
+        <li><span class="n">3</span><div><h3>Lokanta sofrasını bugüne taşırız</h3><p class="body">Sade, hızlı ve sıcak. Tanıdık tabaklar, ferah bir salonda.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <figure class="note" style="margin:0">
+        <div class="note-copy">
+          <blockquote>“[Kurucunun kısa notu işletmeden gelecek.]”</blockquote>
+          <figcaption class="sign"><img src="../assets/logo/imza.png" alt="İmza" width="687" height="108"><span class="small">[İmza sahibi]</span></figcaption>
+        </div>
+        <div class="note-img"><img src="../assets/renders/teras.jpg" alt="Bitkilerle çevrili teras" width="1600" height="900" loading="lazy"></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="h-cta">
+    <div class="wrap">
+      <div class="panel cta-row">
+        <div>
+          <h2 class="h2" id="h-cta">Hikâyenin kalanı sofrada</h2>
+          <p class="body">Bir kâse çorba, bir tabak köfte. Gel, kendin gör.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt <svg class="ico ico-16"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer on-dark">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="101" height="48">
+        <p>Köfte, tavuk ve çorba lokantası. Sabahları kahvaltı.</p>
+        <a class="btn btn-primary btn-sm" href="iletisim.html">Masanı ayırt</a>
+      </div>
+      <div class="f-col">
+        <h2>Ziyaret</h2>
+        <ul><li>[Adres]</li><li>[Telefon]</li><li>[E-posta]</li></ul>
+      </div>
+      <div class="f-col">
+        <h2>Saatler</h2>
+        <ul><li>Her gün <span class="num">[00:00 – 00:00]</span></li><li>Kahvaltı <span class="num">[00:00 – 00:00]</span></li></ul>
+      </div>
+      <div class="f-col">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+          <li><a href="mekan.html">Mekân</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+          <li><a class="row" href="#"><svg class="ico ico-16"><use href="#i-ig"/></svg>[Instagram]</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© PIAZ [Yıl] · Köfte, tavuk, çorba</span>
+      <span>Köşeli parantezli alanlar işletme bilgileriyle doldurulacak</span>
+      <a href="#">KVKK Aydınlatma Metni</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-btn');
+  var panel = document.getElementById('mnav');
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+    panel.setAttribute('data-open', open ? 'true' : 'false');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { btn.click(); btn.focus(); }
+  });
+  var nav = document.getElementById('nav');
+  function onScroll() { nav.classList.toggle('is-stuck', window.scrollY > 4); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+<script>window.PIAZ_PAGE={v:2,page:'hikayemiz'}</script><script src="../_shared/switcher.js" defer></script>
+</body>
+</html>

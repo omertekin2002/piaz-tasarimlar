@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Mekân</title>
+<meta name="description" content="PIAZ mekânı: kırmızı karo, ceviz lambri, opal lambalar, açık mutfak ve şemsiyeli teras.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="84" height="40"></a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="menu.html">Menü</a>
+      <a href="kahvalti.html">Kahvaltı</a>
+      <a href="hikayemiz.html">Hikâyemiz</a>
+      <a href="mekan.html" aria-current="page">Mekân</a>
+      <a href="blog.html">Blog</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menüyü aç">
+        <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil menü">
+    <ul>
+      <li><a href="menu.html">Menü</a></li>
+      <li><a href="kahvalti.html">Kahvaltı</a></li>
+      <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+      <li><a href="mekan.html" aria-current="page">Mekân</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+    </ul>
+    <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-head" aria-labelledby="m-baslik">
+    <div class="wrap">
+      <div class="head-text">
+        <h1 class="h1" id="m-baslik">Mekân</h1>
+        <p class="lead">Kırmızı karo, ceviz lambri, krem duvarlar ve opal glob lambalar. Açık mutfakta bakır kazanlar, zeminde çizgili mermer, dışarıda şemsiyeli bir teras.</p>
+        <p class="meta">Bu sayfadaki görseller iç mimari konsept renderlarıdır.</p>
+      </div>
+      <figure class="head-media">
+        <img src="../assets/renders/teras-on.jpg" alt="PIAZ’ın şemsiyeli terası, önden" width="1600" height="900" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="galeri-baslik">
+    <div class="wrap">
+      <div class="sec-head with-link">
+        <h2 class="h2" id="galeri-baslik">On iki kare</h2>
+        <div class="filters" role="group" aria-label="Galeriyi süz">
+          <button type="button" data-f="all" aria-pressed="true">Tümü <span class="c">12</span></button>
+          <button type="button" data-f="Salon" aria-pressed="false">Salon <span class="c">7</span></button>
+          <button type="button" data-f="Açık mutfak" aria-pressed="false">Açık mutfak <span class="c">2</span></button>
+          <button type="button" data-f="Teras" aria-pressed="false">Teras <span class="c">3</span></button>
+        </div>
+      </div>
+      <div class="photo-grid" aria-live="polite">
+        <figure data-a="Salon"><img src="../assets/renders/salon-servis.jpg" alt="Servis tezgâhı ve opal glob lambalar" width="1600" height="900" loading="lazy"><figcaption>Servis tezgâhı<span>Salon</span></figcaption></figure>
+        <figure data-a="Açık mutfak"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfak, bakır kazanlar, kırmızı karo ve turşu kavanozu duvarı" width="1600" height="900" loading="lazy"><figcaption>Bakır kazanlar<span>Açık mutfak</span></figcaption></figure>
+        <figure data-a="Teras"><img src="../assets/renders/teras-on.jpg" alt="Şemsiyeli teras, önden" width="1600" height="900" loading="lazy"><figcaption>Şemsiyeli teras<span>Teras</span></figcaption></figure>
+        <figure data-a="Salon"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar ve opal lambalar" width="1600" height="900" loading="lazy"><figcaption>Çerçeveli duvar<span>Salon</span></figcaption></figure>
+        <figure data-a="Salon"><img src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"><figcaption>Cam cephe<span>Salon</span></figcaption></figure>
+        <figure data-a="Açık mutfak"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="ÇORBA yazılı renkli kavanoz duvarı ve giriş kapısı" width="1600" height="900" loading="lazy"><figcaption>Çorba duvarı<span>Açık mutfak</span></figcaption></figure>
+        <figure data-a="Salon"><img src="../assets/renders/salon-kasa.jpg" alt="KASA tezgâhı ve uzun masa" width="1600" height="900" loading="lazy"><figcaption>Kasa<span>Salon</span></figcaption></figure>
+        <figure data-a="Teras"><img src="../assets/renders/teras.jpg" alt="Teras, yandan, bitkilerle" width="1600" height="900" loading="lazy"><figcaption>Teras ve bitkiler<span>Teras</span></figcaption></figure>
+        <figure data-a="Salon"><img src="../assets/renders/salon-bar.jpg" alt="Salondaki bar tezgâhı" width="1600" height="900" loading="lazy"><figcaption>Bar<span>Salon</span></figcaption></figure>
+        <figure data-a="Salon"><img src="../assets/renders/salon-pencere-genis.jpg" alt="Geniş açıdan pencere önü ve salon" width="1600" height="900" loading="lazy"><figcaption>Pencere önü<span>Salon</span></figcaption></figure>
+        <figure data-a="Teras"><img src="../assets/renders/teras-giris.jpg" alt="Teras ve giriş" width="1600" height="900" loading="lazy"><figcaption>Giriş<span>Teras</span></figcaption></figure>
+        <figure data-a="Salon"><img src="../assets/renders/salon-uzun-masa.jpg" alt="Salonda uzun ceviz masa" width="1600" height="900" loading="lazy"><figcaption>Uzun masa<span>Salon</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="plan-baslik">
+    <div class="wrap plan">
+      <figure style="margin:0"><img src="../assets/renders/kat-plani.jpg" alt="PIAZ kat planı, üstten görünüm" width="1600" height="900" loading="lazy"></figure>
+      <div class="split-text">
+        <p class="label">Yerleşim</p>
+        <h2 class="h2" id="plan-baslik">Kat planı</h2>
+        <p class="body-2">Üstten bakınca: giriş, uzun masalı salon, açık mutfak ve servis tezgâhı, dışarıda teras.</p>
+        <dl class="facts">
+          <div><dt>İç salon</dt><dd>[İç salon: 00 kişi]</dd></div>
+          <div><dt>Teras</dt><dd>[Teras: 00 kişi]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="toplu-baslik">
+    <div class="wrap">
+      <div class="cta">
+        <div class="cta-text">
+          <h2 class="h2" id="toplu-baslik">Toplu yemek ve özel gün</h2>
+          <p class="lead">Bir kutlama, bir iş yemeği ya da kalabalık bir aile sofrası için önceden yaz. Kişi sayısını ve tarihi bildir, seni arayalım.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="iletisim.html">Talep gönder</a>
+          <a class="btn btn-secondary" href="iletisim.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>[Telefon]</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı</p>
+      </div>
+      <div class="footer-col">
+        <h2>İletişim</h2>
+        <p>[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
+      </div>
+      <div class="footer-col">
+        <h2>Saatler</h2>
+        <p>Her gün [00:00 – 00:00]<br>Kahvaltı [00:00 – 00:00]</p>
+      </div>
+      <nav class="footer-col" aria-label="Sayfalar">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+          <li><a href="mekan.html">Mekân</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© PIAZ [Yıl]</span>
+      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var b = document.querySelector('.menu-btn'), n = document.getElementById('mobile-nav');
+  if (!b || !n) return;
+  function set(open) {
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+    n.classList.toggle('open', open);
+  }
+  b.addEventListener('click', function () { set(b.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+})();
+</script>
+<script>
+(function () {
+  var bs = document.querySelectorAll('.filters button'), fs = document.querySelectorAll('.photo-grid figure');
+  bs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-f');
+      bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      fs.forEach(function (el) { el.hidden = f !== 'all' && el.getAttribute('data-a') !== f; });
+    });
+  });
+})();
+</script>
+<script>window.PIAZ_PAGE={v:4,page:'mekan'}</script>
+<script src="../_shared/switcher.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Blog</title>
+<meta name="description" content="PIAZ defteri: çorba, köfte ve sofra üzerine notlar.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+a.chip { display: inline-flex; align-items: center; }
+a.chip[aria-current] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.cats { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.feat { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px 48px; align-items: end; border-top: 1px solid var(--rule); padding-top: 20px; }
+.feat img { width: 100%; height: 480px; object-fit: cover; }
+.feat__body { display: flex; flex-direction: column; gap: 16px; }
+.feat__body .post__top { justify-content: flex-start; gap: 12px; }
+.feat h2 { font-size: clamp(40px, 5vw, 64px); line-height: 0.9; }
+.feat .body-2 { font-size: 17px; line-height: 26px; }
+@media (max-width: 860px) {
+  .feat { grid-template-columns: 1fr; gap: 20px; }
+  .feat img { height: 220px; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+</svg>
+
+<header>
+  <div class="strip">
+    <div class="wrap">
+      <span class="meta meta--on">Köfte, tavuk, çorba</span>
+      <span class="meta meta--addr">[Adres]</span>
+      <span class="meta meta--addr">[Telefon]</span>
+      <span class="meta meta--on">Bugün açık · [00:00 – 00:00]</span>
+    </div>
+  </div>
+  <div class="nav">
+    <div class="wrap">
+      <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53"></a>
+      <nav class="nav__links" aria-label="Ana menü">
+        <a href="menu.html">Menü</a>
+        <a href="kahvalti.html">Kahvaltı</a>
+        <a href="hikayemiz.html">Hikâyemiz</a>
+        <a href="mekan.html">Mekân</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <div class="nav__end">
+        <a class="btn btn--accent btn--sm" href="iletisim.html">Rezervasyon</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+          <svg class="i"><use href="#i-menu"/></svg><span>Menü</span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__panel" id="nav-panel">
+      <ul class="wrap">
+        <li><a href="menu.html">Menü <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="kahvalti.html">Kahvaltı <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="hikayemiz.html">Hikâyemiz <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="mekan.html">Mekân <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="blog.html" aria-current="page">Blog <svg class="i"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="iletisim.html">İletişim ve rezervasyon <svg class="i"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="phead wrap">
+    <div class="phead__meta">
+      <span class="meta">9 yazı · 5 kategori</span>
+      <span class="meta">Sayfa 1 / 3</span>
+    </div>
+    <h1 class="display display--xl enter">Defter</h1>
+    <div class="phead__row">
+      <p class="head__label">Notlar</p>
+      <p class="lead enter enter--2">Çorba, köfte ve sofra üzerine notlar. Mutfaktan, salondan ve sabahın ilk saatinden.</p>
+    </div>
+  </section>
+
+  <section class="wrap" style="margin-top:48px">
+    <nav class="cats" aria-label="Kategoriler">
+      <span class="meta">Kategori</span>
+      <div class="chips chips--scroll"><a class="chip" href="blog.html" aria-current="page">Tümü<span class="n">9</span></a><a class="chip" href="blog-kategori.html">Çorba defteri<span class="n">4</span></a><a class="chip" href="blog-kategori.html">Köfte haritası<span class="n">1</span></a><a class="chip" href="blog-kategori.html">Kahvaltı<span class="n">1</span></a><a class="chip" href="blog-kategori.html">Mekândan<span class="n">1</span></a><a class="chip" href="blog-kategori.html">Sofra kültürü<span class="n">2</span></a></div>
+    </nav>
+  </section>
+
+  <section class="wrap" style="margin-top:48px" aria-label="Öne çıkan yazı">
+    <article class="feat">
+      <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/corba-kavanoz-duvari.jpg" alt="" width="1600" height="900" fetchpriority="high"></a>
+      <div class="feat__body post">
+        <div class="post__top" style="padding:0"><span class="meta">Öne çıkan</span><a href="blog-kategori.html">Çorba defteri</a><span class="meta">[Tarih] · 4 dk</span></div>
+        <h2 class="display"><a href="blog-yazi.html">Güne çorbayla başlamak</a></h2>
+        <p class="body-2">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
+        <div><a class="btn btn--ink" href="blog-yazi.html">Yazıyı oku <svg class="i"><use href="#i-arrow"/></svg></a></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="section wrap" aria-labelledby="r-h">
+    <div class="head">
+      <p class="head__label">Son yazılar</p>
+      <div class="head__main"><h2 class="display display--l" id="r-h">Defterin<br>geri kalanı</h2></div>
+    </div>
+    <div class="plist">
+      <article class="prow">
+        <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/acik-mutfak-bakir.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <div class="prow__body">
+          <div class="post__top"><a href="blog-kategori.html">Köfte haritası</a><span class="meta">[Tarih] · 5 dk</span></div>
+          <h3><a href="blog-yazi.html">Tire, Akçaabat, Manisa: özel gün köftelerinin izinde</a></h3>
+          <p class="body-2">Menümüzdeki beş özel gün köftesinin her biri bir şehrin sofrasından geliyor. Haritada kısa bir tur.</p>
+        </div>
+        <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="prow">
+        <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-pencere.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <div class="prow__body">
+          <div class="post__top"><a href="blog-kategori.html">Kahvaltı</a><span class="meta">[Tarih] · 3 dk</span></div>
+          <h3><a href="blog-yazi.html">Balkan Kahvaltısı’na yakından bakış</a></h3>
+          <p class="body-2">Kahvaltı tabağımızın arkasındaki fikir ve sabah masasının sırası.</p>
+        </div>
+        <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="prow">
+        <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-servis.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <div class="prow__body">
+          <div class="post__top"><a href="blog-kategori.html">Mekândan</a><span class="meta">[Tarih] · 4 dk</span></div>
+          <h3><a href="blog-yazi.html">Kırmızı karo, ceviz ve opal lambalar</a></h3>
+          <p class="body-2">PIAZ’ın iç mekânı nasıl düşünüldü? Malzemeler, renkler ve lokanta hissi.</p>
+        </div>
+        <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="prow">
+        <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-bar.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <div class="prow__body">
+          <div class="post__top"><a href="blog-kategori.html">Sofra kültürü</a><span class="meta">[Tarih] · 3 dk</span></div>
+          <h3><a href="blog-yazi.html">Turşulu ayran ve reyhan şerbeti</a></h3>
+          <p class="body-2">Sofranın serin tarafı: yemeğin yanına ne içilir?</p>
+        </div>
+        <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="prow">
+        <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-cerceve-duvar.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <div class="prow__body">
+          <div class="post__top"><a href="blog-kategori.html">Sofra kültürü</a><span class="meta">[Tarih] · 3 dk</span></div>
+          <h3><a href="blog-yazi.html">Kalburabastı mı, şekerpare mi?</a></h3>
+          <p class="body-2">Şerbetli tatlıların ikisi, iki ayrı karakter. Yemeğin sonunu nasıl bağlamalı?</p>
+        </div>
+        <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="prow">
+        <a href="blog-yazi.html" tabindex="-1" aria-hidden="true"><img src="../assets/renders/salon-uzun-masa.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <div class="prow__body">
+          <div class="post__top"><a href="blog-kategori.html">Çorba defteri</a><span class="meta">[Tarih] · 3 dk</span></div>
+          <h3><a href="blog-yazi.html">Ezogelin’in adı nereden geliyor?</a></h3>
+          <p class="body-2">Bir çorbaya adını veren gelinin hikâyesi ve kâsedeki karşılığı.</p>
+        </div>
+        <a class="link" href="blog-yazi.html">Oku <svg class="i"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+    <nav class="pager" aria-label="Sayfalar" style="margin-top:48px">
+      <span class="link is-off" aria-disabled="true"><svg class="i"><use href="#i-left"/></svg> Önceki</span>
+      <div class="pager__nums">
+        <a href="blog.html" aria-current="page">1</a>
+        <a href="blog.html">2</a>
+        <a href="blog.html">3</a>
+      </div>
+      <a class="link" href="blog.html">Sonraki <svg class="i"><use href="#i-arrow"/></svg></a>
+    </nav>
+  </section>
+</main>
+
+<footer class="foot on-night">
+  <div class="wrap">
+    <div class="foot__top">
+      <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="128" height="61" loading="lazy">
+      <span class="meta">Köfte, tavuk ve çorba. Sabahları kahvaltı</span>
+    </div>
+    <div class="foot__grid">
+      <div>
+        <p class="foot__label">Rezervasyon</p>
+        <p class="foot__list">Formdan ya da telefonla: [Telefon]</p>
+      </div>
+      <div>
+        <p class="foot__label">İletişim</p>
+        <p class="foot__list">[Adres]<br>[Telefon]<br>[E-posta]<br>[Instagram]</p>
+      </div>
+      <div class="foot__hours">
+        <p class="foot__label">Saatler</p>
+        <div><span>Her gün</span><span class="meta">[00:00 – 00:00]</span></div>
+        <div><span>Kahvaltı</span><span class="meta">[00:00 – 00:00]</span></div>
+      </div>
+      <nav aria-label="Alt menü">
+        <p class="foot__label">Dizin</p>
+        <ul class="foot__list">
+          <li><a href="./">Ana sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+          <li><a href="mekan.html">Mekân</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot__bottom">
+      <span class="meta">© PIAZ [Yıl]</span>
+      <span class="meta">Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+      <span class="meta" id="kvkk">[KVKK aydınlatma metni]</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var t = document.querySelector('.nav__toggle');
+  var p = document.getElementById('nav-panel');
+  if (!t || !p) return;
+  t.addEventListener('click', function () {
+    var open = p.classList.toggle('is-open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    t.querySelector('use').setAttribute('href', open ? '#i-close' : '#i-menu');
+    t.querySelector('span').textContent = open ? 'Kapat' : 'Menü';
+  });
+})();
+</script>
+
+<script>window.PIAZ_PAGE={v:3,page:'blog'}</script><script src="../_shared/switcher.js" defer></script>
+</body>
+</html>

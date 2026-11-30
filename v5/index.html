@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Köfte, tavuk, çorba</title>
+<meta name="description" content="Köfte, tavuk ve çorba üzerine kurulu bir lokanta. Sabah çorbayla açılıyor, gün boyu ızgaranın başında devam ediyoruz.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="../assets/renders/salon-servis.jpg" fetchpriority="high">
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+</svg>
+
+<header class="nav nav--over" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="84" height="40"></a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <a href="menu.html">Menü</a>
+      <a href="kahvalti.html">Kahvaltı</a>
+      <a href="hikayemiz.html">Hikâyemiz</a>
+      <a href="mekan.html">Mekân</a>
+      <a href="blog.html">Blog</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <div class="nav__end">
+      <a class="btn btn-primary btn-sm" href="iletisim.html">Rezervasyon</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Menüyü aç">
+        <svg class="i i-18 i-menu"><use href="#i-menu"/></svg>
+        <svg class="i i-18 i-x"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav__panel" id="nav-panel">
+    <a href="menu.html">Menü</a>
+    <a href="kahvalti.html">Kahvaltı</a>
+    <a href="hikayemiz.html">Hikâyemiz</a>
+    <a href="mekan.html">Mekân</a>
+    <a href="blog.html">Blog</a>
+    <a href="iletisim.html">İletişim</a>
+    <a class="btn btn-primary" href="iletisim.html">Rezervasyon</a>
+  </div>
+</header>
+
+<main id="icerik">
+
+  <!-- Açılış -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__img">
+      <img class="evening" src="../assets/renders/salon-servis.jpg" alt="PIAZ salonu: servis tezgâhı ve opal glob lambalar" width="1600" height="900" fetchpriority="high">
+    </div>
+    <div class="wrap hero__body">
+      <div class="hero__text rise">
+        <h1 class="display" id="hero-title">Lamba yanık,<br>ocak sıcak</h1>
+        <p class="lead">Köfte, tavuk ve çorba üzerine kurulu bir lokanta. Sabah çorbayla açılıyor, gün boyu ızgaranın başında devam ediyoruz.</p>
+        <div class="hero__acts">
+          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
+          <a class="btn btn-secondary" href="menu.html">Menüye bak</a>
+        </div>
+        <div class="hero__status">
+          <p class="open"><span class="dot" aria-hidden="true"></span><b>Bugün açık</b> <span class="num">[00:00 – 00:00]</span></p>
+          <p class="meta">Köfte · tavuk · çorba</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Üç ayak -->
+  <section class="section" aria-labelledby="ayak-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 class="title" id="ayak-title">Menü üç şeyin üstünde durur</h2>
+          <p class="lead">Esnaf lokantası geleneğinin bugünkü hali: az ama iyi bilinen işler, her gün aynı ocakta.</p>
+        </div>
+      </div>
+      <div class="pillars">
+        <div class="shot">
+          <img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfak, bakır kazanlar ve kırmızı karo duvar" width="1600" height="900" loading="lazy">
+        </div>
+        <div>
+          <article class="pillar">
+            <h3>Köfte</h3>
+            <span class="meta num">11 çeşit</span>
+            <p>Altı klasik, beş özel gün köftesi. Kaşarlı, bademli ve fıstıklı sarmalar da burada.</p>
+            <a class="link" href="menu.html#kofteler">Köfteler <svg class="i"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="pillar">
+            <h3>Tavuk</h3>
+            <span class="meta">Izgara</span>
+            <p>Harbiye Tavuk Izgara ve Izgara Tavuk Kanat. Çorbada da var: Tavuk Suyu, Tavuklu Tarhana.</p>
+            <a class="link" href="menu.html#ana-yemek">Ana yemekler <svg class="i"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="pillar">
+            <h3>Çorba</h3>
+            <span class="meta num">10 çeşit</span>
+            <p>Sabahın ilk saatinden ocakta. Süzme mercimekten kelle paçaya on çeşit.</p>
+            <a class="link" href="menu.html#corbalar">Çorbalar <svg class="i"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kahvaltı -->
+  <section class="section" aria-labelledby="sabah-title">
+    <div class="wrap">
+      <div class="morning__band">
+        <img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba kavanozu duvarı ve giriş kapısı" width="1600" height="900" loading="lazy">
+        <h2 class="title" id="sabah-title">Sabah, bir kâse çorbayla başlar</h2>
+      </div>
+      <div class="morning__list">
+        <div class="morning__aside">
+          <p class="open"><svg class="i"><use href="#i-clock"/></svg>Kahvaltı saatleri <span class="num">[00:00 – 00:00]</span></p>
+          <a class="btn btn-secondary" href="kahvalti.html">Kahvaltı sayfasına git</a>
+        </div>
+        <ul class="rows">
+          <li class="row">
+            <h3 class="row__name">10 Çeşit Sabah Çorbası</h3>
+            <span class="row__price">000 ₺</span>
+            <p class="row__note">Lebeniye'den Beyran'a, on çorbanın hepsi sabah ocakta</p>
+          </li>
+          <li class="row">
+            <h3 class="row__name">Balkan Kahvaltısı</h3>
+            <span class="row__price">000 ₺</span>
+          </li>
+          <li class="row">
+            <h3 class="row__name">Baharatlı Kemik Suyu Shot</h3>
+            <span class="row__price">000 ₺</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Özel gün köfteleri -->
+  <section class="section" aria-labelledby="ozel-title">
+    <div class="wrap">
+      <div class="special">
+        <div class="special__intro">
+          <h2 class="title" id="ozel-title">Özel gün köfteleri</h2>
+          <p class="lead">Menümüzdeki beş özel gün köftesinin her biri bir şehrin sofrasından geliyor.</p>
+          <a class="link" href="menu.html">Tüm menü <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+        <ul class="rows">
+          <li class="row"><h3 class="row__name">Manisa Kebabı</h3><span class="row__price">000 ₺</span></li>
+          <li class="row"><h3 class="row__name">Tire Köfte</h3><span class="row__price">000 ₺</span></li>
+          <li class="row"><h3 class="row__name">Akçaabat Köfte</h3><span class="row__price">000 ₺</span></li>
+          <li class="row"><h3 class="row__name">Pideli Köfte</h3><span class="row__price">000 ₺</span></li>
+          <li class="row"><h3 class="row__name">Vişneli Köfte</h3><span class="row__price">000 ₺</span></li>
+        </ul>
+      </div>
+
+      <!-- Menü, rakamlarla -->
+      <div class="counts" role="group" aria-labelledby="sayi-title">
+        <h2 id="sayi-title">Menü, rakamlarla</h2>
+        <ul>
+          <li><strong>11</strong><span>çeşit köfte</span></li>
+          <li><strong>10</strong><span>çeşit çorba</span></li>
+          <li><strong>8</strong><span>meze</span></li>
+          <li><strong>5</strong><span>tatlı</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mekân -->
+  <section class="section" aria-labelledby="mekan-title">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="title" id="mekan-title">Kırmızı karo, ceviz,<br>opal ışık</h2>
+        <a class="link" href="mekan.html">Galeriye git <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="place">
+        <figure>
+          <div class="shot"><img class="evening" src="../assets/renders/salon-pencere-genis.jpg" alt="Cam cephe boyunca uzanan salon" width="1600" height="900" loading="lazy"></div>
+          <figcaption>Cam cephe <span>Salon</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Bakır kazanlı açık mutfak" width="1600" height="900" loading="lazy" style="object-position:70% 50%"></div>
+          <figcaption>Bakır kazanlar <span>Açık mutfak</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img class="evening" src="../assets/renders/salon-cerceve-duvar.jpg" alt="Çerçeveli duvar ve opal lambalar" width="1600" height="900" loading="lazy"></div>
+          <figcaption>Çerçeveli duvar <span>Salon</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img class="evening" src="../assets/renders/teras.jpg" alt="Bitkilerle çevrili teras" width="1600" height="900" loading="lazy"></div>
+          <figcaption>Teras <span>Dış alan</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Defter -->
+  <section class="section" aria-labelledby="defter-title">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="title" id="defter-title">Lokanta defterinden</h2>
+        <a class="link" href="blog.html">Tüm yazılar <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="journal">
+        <a class="post post--lead" href="blog-yazi.html">
+          <div class="shot"><img class="evening" src="../assets/renders/corba-kavanoz-duvari.jpg" alt="Çorba kavanozu duvarı" width="1600" height="900" loading="lazy"></div>
+          <span class="label">Çorba defteri</span>
+          <h3>Güne çorbayla başlamak</h3>
+          <p class="dim">Sabahın ilk saatinde bir kâse sıcak çorba: lokanta geleneğinin en eski alışkanlıklarından biri ve bizim güne başlama şeklimiz.</p>
+          <span class="meta">[Tarih] · 4 dk</span>
+        </a>
+        <div class="journal__side">
+          <a class="post post--row" href="blog-yazi.html">
+            <div class="shot"><img class="evening" src="../assets/renders/acik-mutfak-bakir.jpg" alt="Açık mutfak ve bakır kazanlar" width="1600" height="900" loading="lazy"></div>
+            <div>
+              <span class="label">Köfte haritası</span>
+              <h3>Tire, Akçaabat, Manisa: Özel gün köftelerinin izinde</h3>
+              <p class="dim">Menümüzdeki beş özel gün köftesinin her biri bir şehrin sofrasından geliyor. Haritada kısa bir tur.</p>
+              <span class="meta">[Tarih] · 5 dk</span>
+            </div>
+          </a>
+          <a class="post post--row" href="blog-yazi.html">
+            <div class="shot"><img class="evening" src="../assets/renders/salon-pencere.jpg" alt="Cam cephe önünde uzun ceviz masa" width="1600" height="900" loading="lazy"></div>
+            <div>
+              <span class="label">Kahvaltı</span>
+              <h3>Balkan Kahvaltısı’na yakından bakış</h3>
+              <p class="dim">Kahvaltı tabağımızın arkasındaki fikir ve sabah masasının sırası.</p>
+              <span class="meta">[Tarih] · 3 dk</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rezervasyon -->
+  <section class="section" aria-labelledby="masa-title">
+    <div class="wrap">
+      <div class="book">
+        <div>
+          <h2 class="title" id="masa-title">Bu akşam için bir masa?</h2>
+          <p class="lead">Rezervasyon talebini bırak, seni arayıp onaylayalım. Kalabalık sofralar için de buradayız.</p>
+        </div>
+        <div class="acts">
+          <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
+          <a class="btn btn-secondary" href="tel:+90"><svg class="i"><use href="#i-phone"/></svg>[Telefon]</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__band">
+    <img class="evening" src="../assets/renders/teras-on.jpg" alt="PIAZ terası, şemsiyeli masalar" width="1600" height="900" loading="lazy">
+    <div class="wrap">
+      <div>
+        <p class="title">Akşam da açığız</p>
+        <p class="dim">Çalışma saatleri <span class="num">[00:00 – 00:00]</span></p>
+      </div>
+      <div class="acts">
+        <a class="btn btn-secondary" href="iletisim.html"><svg class="i"><use href="#i-pin"/></svg>Yol tarifi</a>
+        <a class="btn btn-primary" href="iletisim.html">Masanı ayırt</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="93" height="44" loading="lazy">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı, gün boyu lokanta sofrası.</p>
+      </div>
+      <div>
+        <h2>Ziyaret</h2>
+        <ul>
+          <li>[Adres]</li>
+          <li><a href="tel:+90">[Telefon]</a></li>
+          <li><a href="mailto:ornek@piaz">[E-posta]</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Saatler</h2>
+        <ul>
+          <li>Lokanta<span class="num">[00:00 – 00:00]</span></li>
+          <li>Kahvaltı<span class="num">[00:00 – 00:00]</span></li>
+        </ul>
+      </div>
+      <nav aria-label="Alt menü">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+          <li><a href="mekan.html">Mekân</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Takip et</h2>
+        <ul class="foot__social">
+          <li><a href="#"><svg class="i"><use href="#i-insta"/></svg>[Instagram]</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__base">
+      <div>
+        <span>© [Yıl] PIAZ</span>
+        <span>Köfte · tavuk · çorba</span>
+        <a href="#">[KVKK aydınlatma metni]</a>
+      </div>
+      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var nav = document.getElementById('nav');
+  var btn = nav.querySelector('.nav__toggle');
+  function set(open) {
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+  }
+  btn.addEventListener('click', function () { set(!nav.classList.contains('is-open')); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
+})();
+</script>
+<script>window.PIAZ_PAGE={v:5,page:'index'}</script>
+<script src="../_shared/switcher.js" defer></script>
+</body>
+</html>

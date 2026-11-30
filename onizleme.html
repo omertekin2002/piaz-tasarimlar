@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PIAZ · Mobil önizleme</title>
+<link rel="icon" href="favicon.png">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#efe9df;color:#1f1b16;font:400 14px/20px system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;align-items:center}
+.bar{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px}
+.bar a{color:#5e554a;text-decoration:none;display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-radius:8px;transition:background-color .15s cubic-bezier(.22,1,.36,1)}
+.bar a:hover{background:#f7f4ee;color:#1f1b16}
+.bar a:focus-visible{outline:2px solid #1f1b16;outline-offset:1px}
+.vs{display:flex;gap:4px}
+.vs a.on{background:#1f1b16;color:#f7f4ee}
+.n{font-variant-numeric:tabular-nums;opacity:.6}
+.vs a.on .n{opacity:1}
+.stage{flex:1;display:flex;align-items:flex-start;justify-content:center;padding:8px 24px 32px;min-height:0}
+.phone{width:390px;height:min(844px,calc(100vh - 96px));border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 0 0 8px #1f1b16,0 24px 48px rgba(31,27,22,.18)}
+iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:640px){.vs .nm{display:none}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a id="back" href="./">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+    Masaüstü görünüm
+  </a>
+  <nav class="vs" aria-label="Tasarım seçimi"></nav>
+</div>
+<div class="stage"><div class="phone"><iframe id="f" title="Mobil önizleme"></iframe></div></div>
+<script>
+(function () {
+  var names = ['Karo', 'Taze', 'Endeks', 'Geometri', 'Gece'];
+  var q = new URLSearchParams(location.search);
+  // Yollar sitenin köküne göre görelidir (ör. "v1/menu.html"), böylece alt klasörde (GitHub Pages) de çalışır.
+  var base = location.pathname.replace(/[^\/]*$/, '');
+  var u = (q.get('u') || 'v1/').replace(/^\/+/, '');
+  if (!/^v[1-5]\/[\w.\-]*(#[\w\-]*)?$/.test(u)) u = 'v1/';
+  var f = document.getElementById('f');
+  var back = document.getElementById('back');
+  var nav = document.querySelector('.vs');
+  function cur() {
+    try {
+      var p = f.contentWindow.location.pathname;
+      if (p.indexOf(base) === 0) p = p.slice(base.length);
+      return p + f.contentWindow.location.hash;
+    } catch (e) { return u; }
+  }
+  function render(path) {
+    var m = path.match(/^v([1-5])\/(.*)$/);
+    var v = m ? +m[1] : 1, rest = m ? m[2] : '';
+    nav.innerHTML = names.map(function (n, i) {
+      var on = i + 1 === v;
+      return '<a class="' + (on ? 'on' : '') + '" href="?u=' + encodeURIComponent('v' + (i + 1) + '/' + rest) + '"' + (on ? ' aria-current="true"' : '') + '><span class="n">' + (i + 1) + '</span><span class="nm">' + n + '</span></a>';
+    }).join('');
+    back.href = path;
+    history.replaceState(null, '', '?u=' + encodeURIComponent(path));
+  }
+  f.addEventListener('load', function () { render(cur()); });
+  f.src = u;
+  render(u);
+})();
+</script>
+</body>
+</html>
