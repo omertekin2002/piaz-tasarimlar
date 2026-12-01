@@ -14,14 +14,18 @@ body{margin:0;background:#efe9df;color:#1f1b16;font:400 14px/20px system-ui,-app
 .bar a{color:#5e554a;text-decoration:none;display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-radius:8px;transition:background-color .15s cubic-bezier(.22,1,.36,1)}
 .bar a:hover{background:#f7f4ee;color:#1f1b16}
 .bar a:focus-visible{outline:2px solid #1f1b16;outline-offset:1px}
-.vs{display:flex;gap:4px}
+.vs{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+.vs a{min-width:32px;justify-content:center;padding:0 10px}
+.vs .nm{display:none}
+.vs a.on{padding:0 12px}
+.vs a.on .nm{display:inline}
 .vs a.on{background:#1f1b16;color:#f7f4ee}
 .n{font-variant-numeric:tabular-nums;opacity:.6}
 .vs a.on .n{opacity:1}
 .stage{flex:1;display:flex;align-items:flex-start;justify-content:center;padding:8px 24px 32px;min-height:0}
 .phone{width:390px;height:min(844px,calc(100vh - 96px));border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 0 0 8px #1f1b16,0 24px 48px rgba(31,27,22,.18)}
 iframe{display:block;width:100%;height:100%;border:0}
-@media (max-width:640px){.vs .nm{display:none}}
+@media (max-width:640px){.vs a.on .nm{display:none}}
 </style>
 </head>
 <body>
@@ -35,7 +39,7 @@ iframe{display:block;width:100%;height:100%;border:0}
 <div class="stage"><div class="phone"><iframe id="f" title="Mobil önizleme"></iframe></div></div>
 <script>
 (function () {
-  var names = ['Karo', 'Taze', 'Endeks', 'Geometri', 'Gece'];
+  var names = ['Karo', 'Taze', 'Endeks', 'Geometri', 'Gece', 'Limon', 'Safran', 'Sabah', 'Bostan', 'Etiket', 'Gül', 'Afiş'];
   var q = new URLSearchParams(location.search);
   // Yollar sitenin köküne göre görelidir (ör. "v1/menu.html"), böylece alt klasörde (GitHub Pages) de çalışır.
   var base = location.pathname.replace(/[^\/]*$/, '');
@@ -52,11 +56,11 @@ iframe{display:block;width:100%;height:100%;border:0}
     } catch (e) { return u; }
   }
   function render(path) {
-    var m = path.match(/^v([1-5])\/(.*)$/);
+    var m = path.match(/^v(1[0-2]|[1-9])\/(.*)$/);
     var v = m ? +m[1] : 1, rest = m ? m[2] : '';
     nav.innerHTML = names.map(function (n, i) {
       var on = i + 1 === v;
-      return '<a class="' + (on ? 'on' : '') + '" href="?u=' + encodeURIComponent('v' + (i + 1) + '/' + rest) + '"' + (on ? ' aria-current="true"' : '') + '><span class="n">' + (i + 1) + '</span><span class="nm">' + n + '</span></a>';
+      return '<a class="' + (on ? 'on' : '') + '" href="?u=' + encodeURIComponent('v' + (i + 1) + '/' + rest) + '" title="' + (i + 1) + ' · ' + n + '" aria-label="' + (i + 1) + ' · ' + n + '"' + (on ? ' aria-current="true"' : '') + '><span class="n">' + (i + 1) + '</span><span class="nm">' + n + '</span></a>';
     }).join('');
     back.href = path;
     history.replaceState(null, '', '?u=' + encodeURIComponent(path));
