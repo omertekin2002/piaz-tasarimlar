@@ -40,7 +40,7 @@ iframe{display:block;width:100%;height:100%;border:0}
   // Yollar sitenin köküne göre görelidir (ör. "v1/menu.html"), böylece alt klasörde (GitHub Pages) de çalışır.
   var base = location.pathname.replace(/[^\/]*$/, '');
   var u = (q.get('u') || 'v1/').replace(/^\/+/, '');
-  if (!/^v[1-5]\/[\w.\-]*(#[\w\-]*)?$/.test(u)) u = 'v1/';
+  if (!/^v(?:[1-9]|1[0-2])\/[\w.\-]*(#[\w\-]*)?$/.test(u)) u = 'v1/';
   var f = document.getElementById('f');
   var back = document.getElementById('back');
   var nav = document.querySelector('.vs');

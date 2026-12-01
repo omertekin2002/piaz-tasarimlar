@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>İletişim ve rezervasyon · PIAZ</title>
+<meta name="description" content="PIAZ’da masanı ayırt: rezervasyon talebi, adres, telefon ve çalışma saatleri.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300&family=Plus+Jakarta+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="./" aria-label="PIAZ ana sayfa"><img src="../assets/logo/piaz-logo.png" alt="PIAZ" width="84" height="40"></a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <a href="menu.html">Menü</a>
+      <a href="kahvalti.html">Kahvaltı</a>
+      <a href="hikayemiz.html">Hikâyemiz</a>
+      <a href="mekan.html">Mekân</a>
+      <a href="blog.html">Blog</a>
+      <a href="iletisim.html" aria-current="page">İletişim</a>
+    </nav>
+    <div class="nav__end">
+      <a class="btn btn-sm" href="iletisim.html">Rezervasyon</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Menüyü aç">
+        <svg class="i i-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="i i-x" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav__panel" id="nav-panel">
+      <a href="menu.html">Menü</a>
+      <a href="kahvalti.html">Kahvaltı</a>
+      <a href="hikayemiz.html">Hikâyemiz</a>
+      <a href="mekan.html">Mekân</a>
+      <a href="blog.html">Blog</a>
+      <a href="iletisim.html" aria-current="page">İletişim</a>
+    <a class="btn" href="iletisim.html">Rezervasyon</a>
+  </div>
+</header>
+
+<main id="icerik">
+<section class="phead" aria-labelledby="page-t">
+  <div class="wrap">
+    <h1 id="page-t">Masanı ayırt</h1>
+    <div class="phead__row">
+      <p class="lead">Formu doldur, talebin bize ulaşsın. Seni arayıp onaylayacağız.</p>
+      <div class="phead__side"><p class="muted">Acelen varsa doğrudan ara: <a class="ul" href="tel:+90" style="color:var(--text)">[Telefon]</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:80px" aria-label="Rezervasyon ve iletişim">
+  <div class="wrap contact">
+    <div>
+      <h2 class="d3" id="form-t">Rezervasyon talebi</h2>
+      <p class="muted" style="margin-top:12px">Yıldızlı alanlar zorunlu.</p>
+      <form class="form" id="rez" aria-labelledby="form-t" novalidate>
+        <div class="f f--half"><label for="r-ad">Ad Soyad *</label><input class="input" id="r-ad" name="ad" type="text" autocomplete="name" required placeholder="Adın ve soyadın"></div>
+        <div class="f f--half"><label for="r-tel">Telefon *</label><input class="input" id="r-tel" name="telefon" type="tel" autocomplete="tel" required placeholder="05xx xxx xx xx"></div>
+        <div class="f f--third f--pair"><label for="r-tarih">Tarih *</label><input class="input" id="r-tarih" name="tarih" type="date" required></div>
+        <div class="f f--third f--pair"><label for="r-saat">Saat *</label><input class="input" id="r-saat" name="saat" type="time" required></div>
+        <div class="f f--third"><label for="r-kisi">Kişi sayısı *</label><select class="input" id="r-kisi" name="kisi" required><option value="">Seç</option><option>1 kişi</option><option>2 kişi</option><option>3 kişi</option><option>4 kişi</option><option>5 kişi</option><option>6 kişi</option><option>7 kişi</option><option>8 kişi ve üzeri</option></select></div>
+        <p class="f" style="margin-top:-12px"><small>Çalışma saatleri: [00:00 – 00:00]</small></p>
+        <fieldset class="f">
+          <legend>Alan</legend>
+          <div class="seg">
+            <label><input type="radio" name="alan" value="ic-salon" checked><span>İç salon</span></label>
+            <label><input type="radio" name="alan" value="teras"><span>Teras</span></label>
+          </div>
+        </fieldset>
+        <div class="f"><label for="r-not">Not</label><textarea class="input" id="r-not" name="not" rows="4" placeholder="Doğum günü, bebek sandalyesi, alerji bilgisi…"></textarea></div>
+        <div class="f"><div class="check"><input id="r-kvkk" name="kvkk" type="checkbox" required><label for="r-kvkk"><a href="#">[KVKK aydınlatma metnini]</a> okudum; bilgilerimin rezervasyon için kullanılmasını onaylıyorum. *</label></div></div>
+        <div class="form-end">
+          <button class="btn" type="submit">Rezervasyon talebi gönder</button>
+          <p>Talebin bize ulaşınca seni arayıp onaylayacağız.</p>
+        </div>
+        <p class="form-ok" role="status" aria-live="polite">Talebin alındı. Kısa süre içinde seni arayacağız.</p>
+      </form>
+    </div>
+
+    <div class="side">
+      <div>
+        <h2 class="d3">İletişim</h2>
+        <dl class="info">
+          <div><dt>Adres</dt><dd>[Adres]</dd></div>
+          <div><dt>Telefon</dt><dd><a href="tel:+90">[Telefon]</a></dd></div>
+          <div><dt>E-posta</dt><dd><a href="mailto:ornek@piaz">[E-posta]</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="#">[Instagram]</a></dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2 class="d3" id="saat-t">Çalışma saatleri</h2>
+        <table class="hours" aria-labelledby="saat-t">
+          <caption class="sr">Haftalık çalışma saatleri</caption>
+          <tbody>
+            <tr><th scope="row">Pazartesi</th><td>00:00 – 00:00</td></tr>
+            <tr><th scope="row">Salı</th><td>00:00 – 00:00</td></tr>
+            <tr><th scope="row">Çarşamba</th><td>00:00 – 00:00</td></tr>
+            <tr><th scope="row">Perşembe</th><td>00:00 – 00:00</td></tr>
+            <tr><th scope="row">Cuma</th><td>00:00 – 00:00</td></tr>
+            <tr><th scope="row">Cumartesi</th><td>00:00 – 00:00</td></tr>
+            <tr><th scope="row">Pazar</th><td>00:00 – 00:00</td></tr>
+            <tr class="sep"><th scope="row">Kahvaltı</th><td>[00:00 – 00:00]</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="stack">
+        <h2 class="d3">Yol tarifi</h2>
+        <p>[Adres]</p>
+        <p>[Ulaşım notu: en yakın durak, otopark bilgisi]</p>
+        <a class="tlink" href="#">[Harita bağlantısı] <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="stack">
+        <h2 class="d3">Kalabalık bir sofra mı?</h2>
+        <p>Doğum günü, iş yemeği ya da aile buluşması. Formdaki nota kişi sayısını ve tarihi yaz; masa düzenini ve menüyü birlikte planlayalım. Kapasite: [00 kişi].</p>
+        <a class="tlink" href="mekan.html">Mekânı gör <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <img src="../assets/logo/piaz-logo-light.png" alt="PIAZ" width="104" height="49" loading="lazy">
+        <p>Köfte, tavuk ve çorba. Sabahları kahvaltı, gün boyu lokanta sofrası.</p>
+      </div>
+      <div>
+        <h2>Ziyaret</h2>
+        <ul>
+          <li>[Adres]</li>
+          <li><a href="tel:+90">[Telefon]</a></li>
+          <li><a href="mailto:ornek@piaz">[E-posta]</a></li>
+          <li><a href="#">[Instagram]</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Saatler</h2>
+        <ul>
+          <li>Lokanta<span>[00:00 – 00:00]</span></li>
+          <li>Kahvaltı<span>[00:00 – 00:00]</span></li>
+        </ul>
+      </div>
+      <nav aria-label="Alt menü">
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="hikayemiz.html">Hikâyemiz</a></li>
+          <li><a href="mekan.html">Mekân</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot__base">
+      <span>© [Yıl] PIAZ</span>
+      <a href="#">[KVKK aydınlatma metni]</a>
+      <span>Köşeli parantezli alanlar işletmeden gelecek bilgilerle doldurulacak</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var nav = document.getElementById('nav');
+  var btn = nav.querySelector('.nav__toggle');
+  function set(open) {
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+  }
+  btn.addEventListener('click', function () { set(!nav.classList.contains('is-open')); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
+})();
+</script>
+<script>
+(function () {
+  var f = document.getElementById('rez');
+  var ok = f.querySelector('.form-ok');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.checkValidity()) { f.reportValidity(); return; }
+    ok.classList.add('is-on');
+    f.querySelector('[type="submit"]').disabled = true;
+    ok.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+})();
+</script>
+<script>window.PIAZ_PAGE={v:7,page:'iletisim'}</script>
+<script src="../_shared/switcher.js" defer></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /* PIAZ tasarım değiştirici
    Sayfa, <script>window.PIAZ_PAGE = { v: 1, page: 'index' }</script> tanımlar ve bu dosyayı yükler.
-   Aynı sayfada kalarak 5 tasarım arasında geçiş ve mobil önizleme. Önizleme çerçevesi içinde görünmez. */
+   Aynı sayfada kalarak tüm tasarımlar arasında geçiş ve mobil önizleme. Önizleme çerçevesi içinde görünmez. */
 (function () {
   'use strict';
   var P = window.PIAZ_PAGE;
@@ -11,7 +11,14 @@
     { v: 2, name: 'Taze' },
     { v: 3, name: 'Endeks' },
     { v: 4, name: 'Geometri' },
-    { v: 5, name: 'Gece' }
+    { v: 5, name: 'Gece' },
+    { v: 6, name: 'Limon' },
+    { v: 7, name: 'Safran' },
+    { v: 8, name: 'Sabah' },
+    { v: 9, name: 'Bostan' },
+    { v: 10, name: 'Etiket' },
+    { v: 11, name: 'Gül' },
+    { v: 12, name: 'Afiş' }
   ];
   var KEY_MIN = 'piaz-switcher-min';
 
@@ -38,8 +45,13 @@
     '#pzs .n{font-variant-numeric:tabular-nums;color:inherit;opacity:.6}' +
     '#pzs .sep{width:1px;height:16px;background:rgba(239,233,222,.12);margin:0 4px}' +
     '#pzs .ic{width:32px;padding:0}' +
-    '#pzs.min > :not(.tog){display:none}' +
-    '@media (max-width:860px){#pzs .nm{display:none}#pzs .n{opacity:1}#pzs a.v{width:32px;padding:0}#pzs{left:auto;right:12px;transform:none;bottom:12px}}';
+    '#pzs a.v{box-sizing:border-box;min-width:32px;padding:0 8px}' +
+    '#pzs a.v .nm{display:none}' +
+    '#pzs a.v.on{padding:0 12px}' +
+    '#pzs a.v.on .nm{display:inline}' +
+    '#pzs .pn{display:none}' +
+    '#pzs.min > :not(.tog){display:none !important}' +
+    '@media (max-width:860px){#pzs a.v:not(.on),#pzs .mob{display:none}#pzs .pn{display:inline-flex}#pzs{left:auto;right:12px;transform:none;bottom:12px}}';
 
   function svg(d) {
     return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
@@ -48,6 +60,8 @@
   var IC_MOB = svg('<rect x="7" y="2.5" width="10" height="19" rx="2"></rect><path d="M11 18.5h2"></path>');
   var IC_MIN = svg('<path d="M6 12h12"></path>');
   var IC_OPEN = svg('<path d="M4 7h16M4 12h16M4 17h16"></path>');
+  var IC_PREV = svg('<path d="M15 6l-6 6 6 6"></path>');
+  var IC_NEXT = svg('<path d="M9 6l6 6-6 6"></path>');
 
   function build() {
     var st = document.createElement('style');
@@ -58,14 +72,20 @@
     bar.id = 'pzs';
     bar.setAttribute('aria-label', 'Tasarım seçimi');
 
+    var i = 0;
+    VERSIONS.forEach(function (x, k) { if (x.v === P.v) i = k; });
+    var prev = VERSIONS[(i + VERSIONS.length - 1) % VERSIONS.length];
+    var next = VERSIONS[(i + 1) % VERSIONS.length];
     var h = '<a href="' + ROOT + '" class="ic" title="Tüm tasarımlar" aria-label="Tüm tasarımlar">' + IC_GRID + '</a>';
+    h += '<a class="ic pn" href="' + url(prev.v, P.page) + '" title="Önceki: ' + prev.name + '" aria-label="Önceki tasarım: ' + prev.name + '">' + IC_PREV + '</a>';
     VERSIONS.forEach(function (x) {
       var on = x.v === P.v;
-      h += '<a class="v' + (on ? ' on' : '') + '" href="' + url(x.v, P.page) + '" title="' + x.v + ' · ' + x.name + '"' +
+      h += '<a class="v' + (on ? ' on' : '') + '" href="' + url(x.v, P.page) + '" title="' + x.v + ' · ' + x.name + '" aria-label="' + x.v + ' · ' + x.name + '"' +
         (on ? ' aria-current="true"' : '') + '><span class="n">' + x.v + '</span><span class="nm">' + x.name + '</span></a>';
     });
-    h += '<span class="sep" aria-hidden="true"></span>';
-    h += '<a class="ic" href="' + ROOT + 'onizleme.html?u=' + encodeURIComponent(rel(P.v, P.page) + location.hash) + '" title="Mobil önizleme" aria-label="Mobil önizleme">' + IC_MOB + '</a>';
+    h += '<a class="ic pn" href="' + url(next.v, P.page) + '" title="Sonraki: ' + next.name + '" aria-label="Sonraki tasarım: ' + next.name + '">' + IC_NEXT + '</a>';
+    h += '<span class="sep mob" aria-hidden="true"></span>';
+    h += '<a class="ic mob" href="' + ROOT + 'onizleme.html?u=' + encodeURIComponent(rel(P.v, P.page) + location.hash) + '" title="Mobil önizleme" aria-label="Mobil önizleme">' + IC_MOB + '</a>';
     h += '<button type="button" class="ic tog" aria-expanded="true">' + IC_MIN + '</button>';
     bar.innerHTML = h;
     document.body.appendChild(bar);

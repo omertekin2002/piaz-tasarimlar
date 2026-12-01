@@ -29,9 +29,8 @@ h1{margin:32px 0 0;font-size:36px;line-height:1.15;font-weight:500;letter-spacin
 .dev button:hover{color:var(--text)}
 .dev button[aria-pressed="true"]{background:var(--card);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.05)}
 .dev button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
-.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:40px}
-.card{grid-column:span 2;display:flex;flex-direction:column;background:var(--card);border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 0 0 1px var(--line);transition:box-shadow .18s var(--ease)}
-.card:nth-child(-n+2){grid-column:span 3}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.card{display:flex;flex-direction:column;background:var(--card);border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 0 0 1px var(--line);transition:box-shadow .18s var(--ease)}
 .card:hover{box-shadow:0 0 0 1px var(--line-2),0 8px 24px rgba(0,0,0,.06)}
 .card:focus-visible{outline:2px solid var(--text);outline-offset:4px}
 .shot{aspect-ratio:16/10;overflow:hidden;background:var(--raised)}
@@ -46,7 +45,7 @@ h1{margin:32px 0 0;font-size:36px;line-height:1.15;font-weight:500;letter-spacin
 .sw{display:flex;gap:4px}
 .sw span{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
 footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:20px;max-width:44rem}
-@media (max-width:960px){.grid{grid-template-columns:1fr 1fr}.card,.card:nth-child(-n+2){grid-column:auto}}
+@media (max-width:960px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.wrap{padding:32px 20px 64px}h1{font-size:28px}.grid{grid-template-columns:1fr;gap:16px}}
 </style>
 </head>
@@ -56,7 +55,7 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:v
   <div>
     <img src="assets/logo/piaz-logo.png" alt="PIAZ" width="112" height="53">
     <h1>Web sitesi tasarımları</h1>
-    <p class="lead">Aynı içerik, beş tasarım dili. Bir tasarımı açtıktan sonra alttaki bardan aynı sayfada kalarak diğer tasarımlara ve mobil önizlemeye geçebilirsin</p>
+    <p class="lead">Aynı içerik, on iki tasarım dili. Bir tasarımı açtıktan sonra alttaki bardan aynı sayfada kalarak diğer tasarımlara ve mobil önizlemeye geçebilirsin</p>
   </div>
   <div class="dev" role="group" aria-label="Görünüm">
     <button type="button" data-dev="d">Masaüstü</button>
@@ -103,6 +102,62 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:v
       <div class="row"><h2>Gece</h2><span class="n">5</span></div>
       <p>Akşam ışıkları yanmış lokanta: koyu zemin, sinema karesi gibi renderlar, opal lamba ışığı</p>
       <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#15110E"></span><span style="background:#2A221D"></span><span style="background:#FFD9A0"></span><span style="background:#F3EBE1"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="6" href="v6/">
+    <div class="shot"><img src="thumbs/v6.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Limon</h2><span class="n">6</span></div>
+      <p>Limon sarısı tek vurgu: yeşil-siyah zemin, orman yeşili plakalar ve geniş harf aralıklı tabela başlıkları</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#0F1912"></span><span style="background:#FCF9F0"></span><span style="background:#F7EA48"></span><span style="background:#103B15"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="7" href="v7/">
+    <div class="shot"><img src="thumbs/v7.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Safran</h2><span class="n">7</span></div>
+      <p>Mum ışığında bej bir duvar: incecik büyük harfli serif başlıklar, kıl çizgiler ve tek bir safran dokunuşu</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#D8CBB8"></span><span style="background:#2C2925"></span><span style="background:#D49653"></span><span style="background:#292622"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="8" href="v8/">
+    <div class="shot"><img src="thumbs/v8.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Sabah</h2><span class="n">8</span></div>
+      <p>Pas rengi bir sabah: tek serif ses, saat ve fiyatlarda daktilo harfi, elle çizilmiş çorba kâsesi ve çay bardağı</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#F8F3E8"></span><span style="background:#2B211C"></span><span style="background:#B4492E"></span><span style="background:#5C1E18"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="9" href="v9/">
+    <div class="shot"><img src="thumbs/v9.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Bostan</h2><span class="n">9</span></div>
+      <p>Pazar tezgâhı tahtası: krem zemin, koyu yeşil panolar, sıkı dev başlıklar ve tek limon yeşili düğme</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#F4F3E7"></span><span style="background:#0E150E"></span><span style="background:#E6FF55"></span><span style="background:#00473C"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="10" href="v10/">
+    <div class="shot"><img src="thumbs/v10.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Etiket</h2><span class="n">10</span></div>
+      <p>Galeri duvarındaki künye: beyaz zemin, dev siyah PIAZ, tek ağırlıkta yazı; renk yalnızca renderlardan</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#1C1A18"></span><span style="background:#000000"></span><span style="background:#E6E2DD"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="11" href="v11/">
+    <div class="shot"><img src="thumbs/v11.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Gül</h2><span class="n">11</span></div>
+      <p>Basılı bir lokanta kitapçığı: gül kurusu açılış ve kapanış, hardal bölüm araları, Caslon başlıklar ve çizgiyle çizilmiş bir tezgâh</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#C9A9B5"></span><span style="background:#3A0B18"></span><span style="background:#AE9E53"></span><span style="background:#F8F3EF"></span></div></div>
+    </div>
+  </a>
+  <a class="card" data-v="12" href="v12/">
+    <div class="shot"><img src="thumbs/v12.jpg" alt="" loading="lazy"></div>
+    <div class="body">
+      <div class="row"><h2>Afiş</h2><span class="n">12</span></div>
+      <p>Her bölüm bir afiş: dar ve ağır başlıklar, tek kırmızı, eğik kareler ve kareli masa örtüsü şeridi</p>
+      <div class="row" style="margin-top:12px"><div class="sw" aria-hidden="true"><span style="background:#FBF8F2"></span><span style="background:#25211E"></span><span style="background:#D42A2F"></span><span style="background:#F2ECE2"></span></div></div>
     </div>
   </a>
 </main>
